@@ -21,13 +21,22 @@ inline(
     '<link rel="stylesheet" href="assets/theme.css">',
     "<style>" + (ROOT / "assets/theme.css").read_text() + "</style>",
 )
-for name in ["favicon", "logo-light", "mark-dark"]:
+for name in ["favicon", "logo-light"]:
     f = "assets/" + name + ".svg"
     inline(
         f,
         "data:image/svg+xml;base64,"
         + base64.b64encode((ROOT / f).read_bytes()).decode(),
     )
+# The overview and examples also work when the HTML file is opened offline.
+for image in (
+    "assets/readme/omep-fracture.png", "assets/readme/omep-dictionary.png",
+    "assets/readme/rdactor-mask.png", "assets/readme/med-code-boss.webp",
+    "assets/readme/rdactor.webp", "assets/integrations/drug-identity.png",
+    "assets/integrations/labels-approvals.png", "assets/integrations/pharmacy-cost.png",
+):
+    mime = "webp" if image.endswith(".webp") else "png"
+    inline(image, f"data:image/{mime};base64," + base64.b64encode((ROOT / image).read_bytes()).decode())
 core = (ROOT / "js/core.mjs").read_text()
 
 
@@ -55,5 +64,11 @@ elif (ROOT / "index.html").read_text() != site:
     raise SystemExit("Run python scripts/build_demo.py --write to refresh index.html")
 dest = ROOT / "dist"
 dest.mkdir(exist_ok=True)
-for name in ("index.html", "dictionary.html", "LICENSING.md"):
+for name in ("index.html", "dictionary.html", "LICENSING.md", "plugins.html"):
     (dest / name).write_bytes((ROOT / name).read_bytes())
+
+for path in [ROOT / "assets/favicon.svg", ROOT / "assets/logo-light.svg",
+             ROOT / "assets/readme/med-code-boss.webp", *sorted((ROOT / "assets/integrations").glob("*"))]:
+    target = dest / path.relative_to(ROOT)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(path.read_bytes())

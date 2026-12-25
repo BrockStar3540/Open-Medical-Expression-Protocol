@@ -2,7 +2,7 @@
 
 The English control includes 29 teaching examples. The other 17 packs can render selected teaching labels and provide contribution templates. They contain zero translated entries for the large English reference library. Check every output with a qualified reviewer.
 
-[Contribute](contributions.md) · [Optional integrations](commercial.md)
+[Browse the plugin gallery](../PLUGINS.md) · [Contribute](contributions.md) · [Optional integrations](commercial.md)
 
 | Language | Folder |
 |---|---|
@@ -24,4 +24,3 @@ The English control includes 29 teaching examples. The other 17 packs can render
 | sw | [OMEP English/Swahili Plugin](../english-swahili-dictionary-pluggin/) |
 | ta | [OMEP English/Tamil Plugin](../english-tamil-dictionary-pluggin/) |
 | tr | [OMEP English/Turkish Plugin](../english-turkish-dictionary-pluggin/) |
-| en | [OMEP English Plugin](../english-dictionary-pluggin/) |

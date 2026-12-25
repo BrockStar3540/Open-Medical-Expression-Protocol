@@ -9,10 +9,10 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
 OCR = "ocr-engine/7.0.0/"
-FILES = ["index.html", "review.css", "open.js", "local-image-review.js", "serve.py", "README.md"]
+FILES = ["index.html", "rdactor-logo.png", "review.css", "open.js", "local-image-review.js", "serve.py", "README.md"]
 THIRD_PARTY = ["VENDOR.json", "NOTICE.txt", "eng.traineddata", "local-worker.js",
                "tesseract-core-lstm.wasm.js", "tesseract.min.js", "worker.min.js"]
-TYPES = {".html": "text/html", ".js": "text/javascript", ".css": "text/css",
+TYPES = {".png": "image/png", ".html": "text/html", ".js": "text/javascript", ".css": "text/css",
          ".txt": "text/plain", ".json": "application/json", ".py": "text/plain", ".md": "text/plain"}
 
 
@@ -51,7 +51,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Security-Policy",
-                         "default-src 'none'; img-src data:; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; "
+                         "default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; "
                          "worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
         self.end_headers()
         self.wfile.write(body)

@@ -2,6 +2,8 @@
 
 These are optional integrations by inquiry. Confirm availability, supported data, licensing and implementation with the team before relying on any listing. Each integration is scoped independently. The [free SDK and local tools](../README.md#free-tools-and-paid-integrations) work without a subscription.
 
+[See the illustrated plugin gallery](../PLUGINS.md) · [Return to OMEP](../README.md)
+
 ## Which integration fits your project?
 
 | If your team is building… | Start with this example | Prepare a request |

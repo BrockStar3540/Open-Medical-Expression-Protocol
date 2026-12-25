@@ -8,3 +8,7 @@
 - [可选付费集成](https://medcodeboss.com/plugins/) 和[联系团队](https://brockstarmedia.com/contact)。
 
 参见[使用说明](README.md)和[许可证](LICENSING.md)。
+
+[插件目录](PLUGINS.md) · [Rdactor 图像遮盖工具](rdactor/) · [引用方式](CITATION.cff) · [许可说明](LICENSING.md)
+
+由 Carl B. Brock（BrockStar Media Corp.）设计。原创项目内容版权 © 2026 Carl B. Brock, BrockStar Media Corp.

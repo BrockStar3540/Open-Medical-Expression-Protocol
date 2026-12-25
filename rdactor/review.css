@@ -2,7 +2,11 @@
 :root{font:16px/1.5 system-ui,sans-serif;color:#10283f;background:#f5f8fa;--green:#006b5b}
 body{max-width:1200px;margin:auto;padding:0 4%}header,footer,.row,.start,.controls{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 header{padding:22px 0;color:#385267;font-weight:600;font-size:.86rem}
-.logo{font-size:1.46rem;color:#10283f;letter-spacing:-1px}.logo span,a,summary,.eyebrow{color:var(--green)}
+.identity{display:flex;align-items:center;gap:12px}
+.identity b{font-size:1.65rem;color:#10283f;letter-spacing:-.04em;line-height:1.15}
+.identity small{display:block;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-size:.68rem}
+@media(max-width:540px){header>span{display:none}.identity img{width:62px;height:62px}}
+a,summary,.eyebrow{color:var(--green)}
 .start,aside{background:white;padding:clamp(18px,3vw,36px);border:1px solid #d3e2e0;border-radius:18px}
 .start{border-top:5px solid var(--green)}.start>div:first-child{flex:1;min-width:min(100%,310px)}.pick{width:min(100%,352px);background:#eef8f5;padding:18px;border-radius:12px}
 p{margin:.4em 0;color:#40556b}h1,h2,h3{line-height:1.15;letter-spacing:-.035em;margin:.25em 0}

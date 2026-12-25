@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Open Medical Expression Protocol | Python and JavaScript SDK demo</title>
-<meta name="description" content="Express medical statements as structured records. Keep qualifications, relationships and evidence together across languages, software and AI with OMEP.">
+<title>OMEP | Preserving medical meaning across software, languages and AI</title>
+<meta name="description" content="See how OMEP checks which finding was confirmed, denied or uncertain. Run a fictional example, look up medical terms, or build with the free SDKs and Rdactor.">
 <meta name="author" content="Carl B. Brock, BrockStar Media Corp.">
 <meta property="og:title" content="OMEP · The Open Medical Expression Protocol">
 <meta property="og:type" content="website">
@@ -49,15 +49,25 @@ textarea{width:100%;display:block;min-height:68px;margin:8px 0}
 footer{border-top:1px solid #d5e4e3;padding:25px 0 36px;font-size:14px;color:var(--omep-slate)}.brand{font-size:14px}
 @media(max-width:950px){.orbit{right:0;width:155px;top:58px}header p{max-width:68%}.controls{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){nav{justify-content:center;gap:12px;padding:16px 0}nav img{width:265px}.orbit{display:none}header{padding:34px 0 89px}header p{max-width:none;font-size:16px}.grid,.steps{grid-template-columns:1fr}.controls{gap:10px}.result{padding:15px}.controls select{font-size:15px}.line{padding:6px 0 10px}.eyebrow{font-size:11px}section{margin:37px 0}.below{justify-content:start}.box{padding:15px}nav a{font-size:12px}nav div{gap:10px;justify-content:center}}
-</style>
-</head>
+nav img{width:196px}nav a[aria-current]{border-bottom:3px solid #00756e}header{display:grid;grid-template-columns:1.05fr 1.2fr;gap:36px;align-items:center;padding:46px 0 100px}h1{font-size:clamp(36px,4.2vw,56px)}header p{max-width:50ch;font-size:17px}header a{color:#73efcc}.paths{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px;font-weight:650}.paths a:first-child{background:#62e5c3;color:#09283c;padding:10px 15px;border-radius:8px;text-decoration:none}figure{margin:0;min-width:0}figure img{display:block;width:100%;border-radius:14px}figcaption{font-size:14px;margin:10px 0;line-height:1.5;color:#536b76}header figcaption{color:#d1e7ea}
+.story{display:flex;align-items:center;gap:26px}.story img{flex-shrink:0}#about,.extras{max-width:960px;margin-inline:auto}.story p,#free p,#rdactor p,.extras p{margin:.75em 0;max-width:76ch;color:#344f61}main a{color:#006960;font-weight:650}.examples{display:flex;flex-wrap:wrap;gap:24px;margin:22px 0}.examples a{display:flex;gap:12px;align-items:center}.examples img{width:66px}.hero figure img{border:1px solid #2d5663}#rdactor .grid,#free .grid{align-items:center;gap:28px;margin-top:18px}
+@media(max-width:840px){header{grid-template-columns:1fr;gap:25px}header figure{max-width:570px}nav{justify-content:center}.story{align-items:flex-start}.story img{width:90px}}
+@media(max-width:680px){.story{display:block}.story img{width:82px}header{padding:28px 0 82px}nav div{font-size:14px;gap:10px 16px}.examples{gap:12px}.examples a{width:100%}.examples img{width:48px}}
+.semantic{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:18px;align-items:start}.semantic .step{padding:13px 10px;text-align:left;display:flex;align-items:center;background:#f3f7f7;color:#183445;border:1px solid #ccdfdd;font-size:15px;line-height:1.23}.semantic .step b{padding:4px;min-width:40px}.semantic .step[aria-pressed="true"]{background:#0a2940;color:white}.semantic .step[aria-pressed="true"] b{background:#65e3c9;color:#10313f}#explain{background:#e8f7f3;border-radius:14px;padding:21px;min-width:0}#explain h3{font-size:24px;margin:9px 0}#explain p{margin:9px 0}#boxLive{font-weight:650;color:#014f4d;border-block:1px solid #aed4ca;padding:12px 0}#boxData{max-height:300px}#relink{background:white;color:#095d59}
+@media(max-width:980px){.semantic{grid-template-columns:1fr}}@media(max-width:620px){.semantic .step{font-size:13px;display:block;padding:8px;overflow-wrap:anywhere}.semantic .step b{display:block;margin-bottom:5px}.semantic .step strong{display:block}.semantic .steps{grid-template-columns:1fr 1fr;gap:6px}}
+@media(max-width:620px){nav div,.nav nav>div{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 16px;text-align:center;align-items:center;width:100%;font-size:14px}nav div a{justify-self:center;white-space:nowrap}nav{padding:14px 0;gap:12px}nav img{width:180px}}
+</style></head>
 <body>
-<div class="nav"><nav><img src="assets/logo-light.svg" alt="Open Medical Expression Protocol"><div><a href="#expression">Expression</a><a href="dictionary.html">Practice dictionary</a><a href="#architecture">Categories</a><a href="#start">Integrate</a><a href="https://medcodeboss.com/plugins/">Integrations ↗</a><a class="git" href="#free">Free tools</a></div></nav></div>
-<div class="hero"><header><div class="eyebrow">The Open Medical Expression Protocol &nbsp; / &nbsp; Developer preview</div><h1>One word or ten.<br><span>Keep the meaning.</span></h1><p>Express a medical statement once. Keep its meaning, relationships and evidence together as it moves between applications, AI models and languages.</p><div class="orbit"><img src="assets/mark-dark.svg" alt=""></div></header></div>
+<div class="nav"><nav aria-label="OMEP"><a href="index.html"><img src="assets/logo-light.svg" alt="Open Medical Expression Protocol"></a><div><a href="index.html" aria-current="page">Overview</a><a href="#expression">Try OMEP</a><a href="#architecture">T1–T10</a><a href="dictionary.html">Dictionary</a><a href="plugins.html">Plugins</a><a href="#rdactor">Rdactor</a></div></nav></div>
+<div class="hero"><header><div><div class="eyebrow">Open Medical Expression Protocol</div><h1>Keep the words.<br><span>Check the meaning.</span></h1>
+<p>Which injury was confirmed? The word appears in the record. The answer depends on which injury it describes.</p>
+<div class="paths"><a href="#expression">Swap two sites ↓</a><a href="#free">Get started locally</a></div></div>
+<figure><img src="assets/readme/omep-fracture.png" alt="The fictional record confirms a left wrist fracture. It lists a right hand fracture as possible."><figcaption>Two findings. Only the wrist fracture was confirmed. <a href="https://openmedicalexpressionprotocol.com/demo/">Explore this case online ↗</a></figcaption></figure>
+</header></div>
 <main>
 <section id="expression" class="box">
 <div class="row"><small>01 &nbsp; / &nbsp; The expression</small><span class="tag">Synthetic example · review required</span></div>
-<h2>Same words. Different meaning.</h2>
+<h2>Which joint hurts?</h2>
 <p class="lede">Someone reports pain at one site and denies it at another. Move the two site links. The words stay the same, but the record now makes different claims.</p>
 <label style="max-width:340px;margin:14px 0">Display language<select id="display"></select></label><div class="grid" id="bindings"></div>
 <div class="row below">
@@ -67,7 +77,14 @@ footer{border-top:1px solid #d5e4e3;padding:25px 0 36px;font-size:14px;color:var
 <details><summary>Inspect T9 relationships and T10 evidence</summary><pre id="graph"></pre></details>
 <p class="note">This comparison checks the received record against a separate original. It cannot establish what happened to a patient. Change the display language to render the same record with different labels.</p>
 </section>
-<section id="demo" class="box"><small>02 &nbsp; / &nbsp; OMEP Dictionary</small><h2>Inspect a statement across language packs.</h2><div class="row"><h3>Choose a controlled expression</h3><span class="tag">Unreviewed translations</span></div>
+<section id="architecture" class="box"><small>02 &nbsp; / &nbsp; OMEP Dictionary · T1–T10</small><h2>Follow one finding through the ten categories</h2>
+<p class="lede">Select any category to inspect the data behind the pain example above. An empty category means this record supplied no item of that kind. You can use one category more than once.</p>
+<div class="semantic"><div class="steps" id="steps" role="group" aria-label="Semantic categories"></div>
+<div id="explain"><small id="boxLabel"></small><h3 id="boxTitle"></h3><p id="boxQuestion"></p><p id="boxExample"></p><p id="boxLive" aria-live="polite"></p>
+<button type="button" id="relink">Swap the sites</button>
+<details><summary>See the actual entries</summary><pre id="boxData"></pre></details></div></div>
+<p class="note">T1–T8 name the pieces. T9 says how they fit together. T10 lets you trace a statement to its source. That trail does not guarantee that the statement is true.</p></section>
+<section id="demo" class="box"><small>03 &nbsp; / &nbsp; OMEP Dictionary</small><h2>Inspect a statement across language packs.</h2><div class="row"><h3>Choose a controlled expression</h3><span class="tag">Unreviewed translations</span></div>
 <p class="note">English supplies the reference vocabulary. Other languages use contribution templates. Untranslated dictionary entries fall back to the English control or require review.</p><div id="startup" class="note">Loading the local teaching examples.</div>
 <div id="panel" hidden>
 <div class="controls">
@@ -84,9 +101,9 @@ footer{border-top:1px solid #d5e4e3;padding:25px 0 36px;font-size:14px;color:var
 </div>
 <p class="note"><b class="warn">Human review required.</b> Examples can be wrong. Test them with qualified bilingual readers before relying on them. Do not use this preview for patient care, dosing or autonomous decisions.</p>
 </section>
-<section id="architecture"><small>03 &nbsp; / &nbsp; Input and output</small><h2>Ten categories keep context attached.</h2>
-<p class="lede">A suspected diagnosis and a confirmed diagnosis may share a name. OMEP keeps the status attached to the correct occurrence and records the evidence behind it. These distinctions also matter when training or evaluating a model.</p>
-<div id="steps" class="steps"></div></section>
+<section id="about" class="story"><img src="assets/readme/med-code-boss.webp" width="134" alt="Med Code Boss"><div><small>Who we are</small><h2>Why we’re giving this away</h2>
+<p>Carl B. Brock designed OMEP at BrockStar Media Corp. while we were building medical software for <a href="https://medcodeboss.com/">Med Code Boss</a>. We wanted a way to check whether a statement still meant the same thing after it reached another program, a different language or an AI system.</p>
+<p>That check is more useful when people on both sides of an exchange can run it. We publish the protocol, code and fictional examples so you can test them yourself, find mistakes and help improve them. You can build locally without an account or subscription.</p></div></section>
 <section id="start"><small>04 &nbsp; / &nbsp; Developer quick start</small><h2>Run it in your own software.</h2>
 <p class="lede">From the source checkout, install the Python package with <code>python -m pip install .</code> or run the JavaScript example with Node. Use the record in examples/expression.jsonl as input. Transfer the packet as JSON between the two examples. No API key is required.</p>
 <div class="grid"><div class="box"><h3>Python</h3><pre>from omep_dictionary import express
@@ -101,24 +118,19 @@ if (view.status === "needs_review") {
   console.log(view.lines)
 }</pre></div></div>
 <p class="note">Route held requests to a person with the original text. Keep English controls alongside every translated line. The plugin has no unrestricted clinical narrative reader.</p></section>
-<section id="free" class="box"><small>Local toolkit</small><h2>Try the free tools</h2>
-<div class="grid">
-<div class="result"><strong>Search a medical name</strong><p>Run the following in the extracted folder. Look up names and identifiers across 12 sources.</p><pre>python3 python-bot/browse.py</pre><p>For 29 short examples, <a href="dictionary.html">open the practice dictionary</a>.</p></div>
-<div class="result"><strong>Mask a sample image</strong><p>Launch Rdactor, open the local address it prints and choose a fictional PNG or JPEG. Check every visible detail before exporting.</p><pre>python3 rdactor/serve.py</pre></div>
-</div>
-<p>Both commands need Python 3.11 or later. The examples here run offline. The product websites below use the internet.</p>
-<h3>Optional integrations</h3>
-<p><a href="https://medcodeboss.com/plugins/">Browse all 21 Med Code Boss integrations</a> or <a href="https://brockstarmedia.com/contact">ask about access and pricing</a>.</p>
-<p><a href="https://celldeployed.com/">Cell Deployed</a> · <a href="https://pdactor.com/">Pdactor</a> · <a href="https://careform.app/">CareForm</a> · <a href="https://wrongcode.app/">Wrong Code</a></p>
-</section>
-<section class="box"><small>Why we built it</small><h2>Where a single detail matters</h2>
-<p>At <a href="https://www.BrockStarMedia.com/">BrockStar Media Corp.</a> we designed OMEP while developing medical software. A suspected condition can become a confirmed diagnosis on screen if one qualification is lost. We felt this work was too important to keep to ourselves.</p>
-<div class="grid">
-<div class="result"><strong>Evidence</strong><p>Read the source before accepting a claim.</p></div>
-<div class="result"><strong>Uncertainty</strong><p>Keep an unanswered question distinct from a negative answer.</p></div>
-</div>
-<p class="note">We welcome testing and language improvements. Our other products and proprietary research and development remain separate.</p></section>
-</main><footer class="row"><div>Designed by Carl B. Brock, BrockStar Media Corp (2026).</div><div><a href="https://www.BrockStarMedia.com">BrockStar Media</a> &nbsp; · &nbsp; <a href="https://brockstarmedia.com/contact">Contact</a> &nbsp; · &nbsp; <a href="LICENSING.md">Licensing</a></div></footer>
+<section id="free" class="box"><small>Free tools · Python 3.11 or later</small><h2>Look up a name. Then check the wording.</h2>
+<div class="grid"><div><p>The full English library contains 574,120 publisher IDs and preferred names from 12 sources. Run these commands in the extracted project folder.</p><pre>python3 library.py --check
+python3 library.py "heart"
+python3 python-bot/browse.py</pre>
+<p>The <a href="dictionary.html">practice dictionary</a> covers 29 English examples and selected labels in 17 other languages. Try changing insulin from prescribed to administered. What did the original record establish?</p><p><a href="#start">Use the SDKs</a> · <a href="#architecture">See the categories</a></p></div>
+<figure><img src="assets/readme/omep-dictionary.png" loading="lazy" alt="Teaching dictionary showing the status administered for insulin"><figcaption>Practice dictionary · Fictional teaching material, for review.</figcaption></figure></div></section>
+<section id="rdactor" class="box"><div class="story"><img src="assets/readme/rdactor.webp" width="124" alt="Rdactor by Med Code Boss"><div><small>Free standalone tool</small><h2>Share a bill with the IDs covered</h2><p>Rdactor is a Med Code Boss image review tool. Load a fictional PNG or JPEG, choose what to hide, inspect the whole image and save a separate PNG. The original stays unchanged. Text detection can miss handwriting and other identifiers.</p></div></div>
+<div class="grid"><figure><img src="assets/readme/rdactor-mask.png" loading="lazy" alt="A fictional bill with its two identifying fields masked and amounts preserved"><figcaption>The web app with two identifiers covered.</figcaption></figure><div><h3>Run it on your device</h3><pre>python3 rdactor/serve.py --port 0</pre><p>Open the local address printed in your terminal. Stop the server with Control-C. Developers can use the review component in their own interface under the applicable license terms.</p><p><a href="https://rdactor.app/">Try Rdactor online ↗</a> · <a href="https://github.com/BrockStar3540/Open-Medical-Expression-Protocol/tree/main/rdactor">Integration guide ↗</a></p></div></div></section>
+<section class="extras"><small>Optional paid services</small><h2>When a name lookup is only the first step</h2><p>A pharmacy tool may need to connect a name to the right package, check a label and compare a dated price. Choose a product below to see the Med Code Boss listing online.</p>
+<div class="examples"><a href="https://medcodeboss.com/plugins/#drug-identity"><img src="assets/integrations/drug-identity.png" alt="">Drug identity</a><a href="https://medcodeboss.com/plugins/#labels-approvals"><img src="assets/integrations/labels-approvals.png" alt="">Labels and approvals</a><a href="https://medcodeboss.com/plugins/#pharmacy-cost"><img src="assets/integrations/pharmacy-cost.png" alt="">Pharmacy cost</a></div>
+<p>Talk to us about data access, hosting or integration support. Availability, pricing and licensing depend on the project. Please use fictional examples when contacting us.</p>
+<p><a href="plugins.html">View the plugin gallery →</a> · <a href="https://openmedicalexpressionprotocol.app/">Hosting ↗</a> · <a href="https://brockstarmedia.com/contact">Contact the team ↗</a></p></section>
+</main><footer class="row"><div><b>Designed by Carl B. Brock, BrockStar Media Corp. (2026).</b><br>Copyright © 2026 Carl B. Brock, BrockStar Media Corp., for original project work.</div><div><a href="https://brockstarmedia.com/">BrockStar Media</a> · <a href="https://medcodeboss.com/">Med Code Boss</a> · <a href="LICENSING.md">Licensing</a></div></footer>
 <script type="module">
 import {loadOMEP} from "./js/browser.mjs";
 const $=id=>document.getElementById(id);
@@ -129,12 +141,29 @@ function init(api){
  for(const [key,v] of Object.entries(en.terms))$('concept').add(new Option(v.label,key));
  $('concept').value='headache';
  const descriptions=['Where in the body?','Which condition is named?','What symptom or finding is described?','Which action is planned or performed?','Which substance is named?','Which device or instrument?','What is the setting?','Which cell or organism?','Which item does each detail qualify?','Where did the wording come from and was it reviewed?'];
- for(const [k,v] of Object.entries(en.categories)){
-   const row=document.createElement('div');row.className='step';
-   const id=document.createElement('b');id.textContent=k;
-   const col=document.createElement('div'),title=document.createElement('strong'),note=document.createElement('p');
-   title.textContent=v;note.textContent=descriptions[Number(k.slice(1))-1];col.append(title,note);row.append(id,col);$('steps').append(row);
+ let boxKey='T9',activePacket;
+ const examples=['knee','asthma','pain','blood_transfusion','insulin','infusion_pump','home_care','erythrocyte'];
+ function inspectBox(){
+  const n=Number(boxKey.slice(1))-1,entries=activePacket.boxes[boxKey];
+  for(const b of $('steps').children)b.setAttribute('aria-pressed',String(b.dataset.box===boxKey));
+  $('boxLabel').textContent=boxKey+'  /  '+entries.length+(entries.length===1?' entry':' entries');
+  $('boxTitle').textContent=en.categories[boxKey];
+  $('boxQuestion').textContent=descriptions[n];
+  $('boxExample').textContent=n<8?'Dictionary example · '+en.terms[examples[n]].label:n===8?'The word “reported” belongs to one pain entry. Its location is a separate link.':'Each entry points back to the record and field that supplied it.';
+  const labels=new Map(Object.values(activePacket.boxes).flat().filter(x=>x.concept).map(x=>[x.ref,x.concept]));
+  const quals=new Map(activePacket.boxes.T9.filter(x=>x.predicate==='qualified_by').map(x=>[x.subjectRef,x.value]));
+  const name=ref=>[quals.get(ref),labels.get(ref)].filter(Boolean).join(' ');
+  $('boxLive').textContent=n===8?entries.filter(x=>x.predicate==='located_at').map(x=>name(x.subjectRef)+' → '+name(x.targetRef)).join('  ·  '):n===9?entries[0].origin.source+' / '+entries[0].origin.id+' · release '+entries[0].origin.release+' · '+entries[0].method+' · '+entries[0].verification:entries.length?entries.map(x=>name(x.ref)).join('  ·  '):'No entry in this example.';
+  $('boxData').textContent=JSON.stringify(entries,null,2);
+  $('relink').hidden=n!==8;
+  $('relink').textContent=swapped?'Restore the original':'Swap the sites';
  }
+ for(const [k,v] of Object.entries(en.categories)){
+  const row=document.createElement('button');row.type='button';row.className='step';row.dataset.box=k;
+  const id=document.createElement('b'),title=document.createElement('strong');id.textContent=k;title.textContent=v;
+  row.append(id,title);row.onclick=()=>{boxKey=k;inspectBox()};$('steps').append(row);
+ }
+ $('relink').onclick=()=>$('switch').click();
  const record={origin:{source:'demo',release:'1',id:'sample'},items:[{id:'a',concept:'pain',qualifier:'reported'},{id:'b',concept:'pain',qualifier:'denied'},{id:'k',concept:'knee',qualifier:'left'},{id:'e',concept:'elbow',qualifier:'right'}],links:[{subject:'a',predicate:'located_at',target:'k'},{subject:'b',predicate:'located_at',target:'e'}]};
  $('display').value='es';
  $('display').onchange=()=>{$('target').value=$('display').value;show()};
@@ -163,7 +192,7 @@ function init(api){
   $('judgement').textContent=check.status==='hold'?'Hold · the site links changed':'Original links preserved · review required';
   $('switch').textContent=swapped?'Restore the original':'Swap the sites';
   $('switch').setAttribute('aria-pressed',String(swapped));
-  $('graph').textContent=JSON.stringify({check,packet},null,2)
+  $('graph').textContent=JSON.stringify({check,packet},null,2);activePacket=packet;inspectBox()
  }
  $('switch').onclick=()=>{swapped=!swapped;drawExpression()};
 

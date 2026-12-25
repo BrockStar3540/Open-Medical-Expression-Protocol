@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 795" width="920" height="795" role="img" aria-labelledby="title desc">
+<title id="title">How OMEP carries a reported pain in the left knee</title>
+<desc id="desc">T1 through T8 name the kinds of concept. T9 places reported on pain, left on knee and links pain to knee. T10 records the source, version, method and review status.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#102f44}.title{font-size:28px;font-weight:700}.name{font-size:21px;font-weight:700}.ex{font-size:19px;fill:#455d68}.tag{font:bold 19px monospace;fill:#026957}.tiny{font:bold 15px monospace;letter-spacing:1px;fill:#176f69}.inv{fill:white}.mint{fill:#7af2d8}.lit{fill:#cee1ec}.amber{fill:#ffcd7b}</style>
+<rect width="920" height="795" rx="24" fill="#f0f6f6"/>
+<text class="tiny" x="36" y="39">OMEP   /   THE TEN SEMANTIC CATEGORIES</text>
+<text class="title" x="36" y="82">T1–T8   ·   What does the record name?</text>
+<g transform="translate(34 107)"><rect width="420" height="55" rx="10" fill="#d3f6ed" stroke="#329e8c"/><text x="14" y="35" class="tag">T1</text><text x="56" y="35" class="name">Anatomy</text><text x="404" y="35" text-anchor="end" class="ex">knee</text></g>
+<g transform="translate(467 107)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T2</text><text x="56" y="35" class="name">Pathology</text><text x="404" y="35" text-anchor="end" class="ex">asthma</text></g>
+<g transform="translate(34 172)"><rect width="420" height="55" rx="10" fill="#d3f6ed" stroke="#329e8c"/><text x="14" y="35" class="tag">T3</text><text x="56" y="35" class="name">Observation</text><text x="404" y="35" text-anchor="end" class="ex">pain</text></g>
+<g transform="translate(467 172)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T4</text><text x="56" y="35" class="name">Intervention</text><text x="404" y="35" text-anchor="end" class="ex">blood transfusion</text></g>
+<g transform="translate(34 237)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T5</text><text x="56" y="35" class="name">Substance</text><text x="404" y="35" text-anchor="end" class="ex">insulin</text></g>
+<g transform="translate(467 237)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T6</text><text x="56" y="35" class="name">Technology</text><text x="404" y="35" text-anchor="end" class="ex">infusion pump</text></g>
+<g transform="translate(34 302)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T7</text><text x="56" y="35" class="name">Context</text><text x="404" y="35" text-anchor="end" class="ex">home care</text></g>
+<g transform="translate(467 302)"><rect width="420" height="55" rx="10" fill="#fff" stroke="#d7e7e8"/><text x="14" y="35" class="tag">T8</text><text x="56" y="35" class="name">Biological entity</text><text x="404" y="35" text-anchor="end" class="ex">erythrocyte</text></g>
+<rect x="22" y="384" width="876" height="386" rx="18" fill="#092f44"/>
+<text x="50" y="428" class="title inv">T9   ·   Logic and relationships</text>
+<text x="50" y="460" class="ex lit">One fictional statement uses just two of the categories above.</text>
+<rect x="50" y="486" rx="10" width="275" height="91" fill="#d3f6ed"/>
+<text x="70" y="519" class="tiny">T3   OBSERVATION</text>
+<text x="70" y="555" class="title">Reported pain</text>
+<path d="M345 540H571m-12 -10 12 10-12 10" stroke="#78efd4" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="460" y="524" text-anchor="middle" class="name mint">located at</text>
+<rect x="595" y="486" rx="10" width="275" height="91" fill="#d3f6ed"/>
+<text x="615" y="519" class="tiny">T1   ANATOMY</text>
+<text x="615" y="555" class="title">Left knee</text>
+<path d="M50 605H870" stroke="#3d5868"/>
+<text x="50" y="653" class="title inv">T10   ·   Evidence and provenance</text>
+<text x="51" y="692" class="ex lit">Each concept, qualifier and link points back to its source.</text>
+<text x="51" y="731" class="name mint">example / sample</text>
+<text x="287" y="731" class="name inv">Release 1</text>
+<text x="452" y="731" class="name lit">Declared</text>
+<text x="633" y="731" class="name amber">Unreviewed</text></svg>
