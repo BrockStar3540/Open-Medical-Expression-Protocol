@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Greek Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "el",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Greek Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "Ανατομία"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "Παθολογία"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "Παρατήρηση"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "Παρέμβαση"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "Ουσία"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "Τεχνολογία"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "Πλαίσιο"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "Βιολογική οντότητα"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "Λογική και σχέσεις"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "Τεκμηρίωση και προέλευση"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "el": "../omep_dictionary/packs/el.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

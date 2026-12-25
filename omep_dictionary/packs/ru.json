@@ -1,0 +1,323 @@
+{
+  "profile": "omep/ten-1",
+  "language": "ru",
+  "name": "Русский",
+  "role": "overlay",
+  "version": "0.1.0",
+  "masterVersion": "0.1.0",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Russian Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "review": "unreviewed",
+  "categories": {
+    "T1": "Анатомия",
+    "T2": "Патология",
+    "T3": "Наблюдение",
+    "T4": "Вмешательство",
+    "T5": "Вещество",
+    "T6": "Технология",
+    "T7": "Контекст",
+    "T8": "Биологический объект",
+    "T9": "Логика и связи",
+    "T10": "Доказательства и происхождение данных"
+  },
+  "terms": {
+    "knee": {
+      "label": "колено",
+      "aliases": [],
+      "english": "knee",
+      "definition": "The joint between the thigh and lower leg."
+    },
+    "elbow": {
+      "label": "локоть",
+      "aliases": [],
+      "english": "elbow",
+      "definition": "The joint between the upper arm and forearm."
+    },
+    "heart": {
+      "label": "сердце",
+      "aliases": [],
+      "english": "heart",
+      "definition": "The organ that pumps blood."
+    },
+    "kidney": {
+      "label": "почка",
+      "aliases": [],
+      "english": "kidney",
+      "definition": "An organ that filters blood and produces urine."
+    },
+    "asthma": {
+      "label": "астма",
+      "aliases": [],
+      "english": "asthma",
+      "definition": "An airway condition in which breathing can become difficult."
+    },
+    "pneumonia": {
+      "label": "пневмония",
+      "aliases": [],
+      "english": "pneumonia",
+      "definition": "An infection affecting the lungs."
+    },
+    "migraine": {
+      "label": "мигрень",
+      "aliases": [],
+      "english": "migraine",
+      "definition": "A neurological disorder that can cause recurrent attacks of headache."
+    },
+    "appendicitis": {
+      "label": "аппендицит",
+      "aliases": [],
+      "english": "appendicitis",
+      "definition": "Inflammation of the appendix."
+    },
+    "tuberculosis": {
+      "label": "туберкулёз",
+      "aliases": [],
+      "english": "tuberculosis",
+      "definition": "An infectious disease also known as TB."
+    },
+    "influenza": {
+      "label": "грипп",
+      "aliases": [],
+      "english": "influenza",
+      "definition": "The viral illness commonly called flu."
+    },
+    "cough": {
+      "label": "кашель",
+      "aliases": [],
+      "english": "cough",
+      "definition": "A cough as a reported or observed symptom."
+    },
+    "headache": {
+      "label": "головная боль",
+      "aliases": [],
+      "english": "headache",
+      "definition": "Pain in the head."
+    },
+    "pain": {
+      "label": "боль",
+      "aliases": [],
+      "english": "pain",
+      "definition": "Pain as a symptom, without a specified location."
+    },
+    "electrocardiography": {
+      "label": "электрокардиография",
+      "aliases": [],
+      "english": "electrocardiography",
+      "definition": "Recording the electrical activity of the heart."
+    },
+    "blood_transfusion": {
+      "label": "переливание крови",
+      "aliases": [],
+      "english": "blood transfusion",
+      "definition": "Giving blood or blood components to a person."
+    },
+    "ibuprofen": {
+      "label": "ибупрофен",
+      "aliases": [],
+      "english": "ibuprofen",
+      "definition": "The substance ibuprofen, with no dose or formulation specified."
+    },
+    "amoxicillin": {
+      "label": "амоксициллин",
+      "aliases": [],
+      "english": "amoxicillin",
+      "definition": "The substance amoxicillin, with no dose or formulation specified."
+    },
+    "metformin": {
+      "label": "метформин",
+      "aliases": [],
+      "english": "metformin",
+      "definition": "The substance metformin, with no dose or formulation specified."
+    },
+    "insulin": {
+      "label": "инсулин",
+      "aliases": [],
+      "english": "insulin",
+      "definition": "Insulin, with no particular preparation specified."
+    },
+    "wheelchair": {
+      "label": "кресло-коляска",
+      "aliases": [],
+      "english": "wheelchair",
+      "definition": "A wheeled chair used for mobility."
+    },
+    "infusion_pump": {
+      "label": "инфузионный насос",
+      "aliases": [],
+      "english": "infusion pump",
+      "definition": "A device that delivers fluid at a controlled rate."
+    },
+    "syringe": {
+      "label": "шприц",
+      "aliases": [],
+      "english": "syringe",
+      "definition": "A device used to draw in or expel fluid."
+    },
+    "home_care": {
+      "label": "помощь на дому",
+      "aliases": [],
+      "english": "home care",
+      "definition": "Care in a home setting."
+    },
+    "outpatient_care": {
+      "label": "амбулаторная помощь",
+      "aliases": [],
+      "english": "outpatient care",
+      "definition": "Care in an outpatient setting."
+    },
+    "erythrocyte": {
+      "label": "эритроцит",
+      "aliases": [
+        "красная клетка крови"
+      ],
+      "english": "erythrocyte",
+      "definition": "A red blood cell."
+    },
+    "neuron": {
+      "label": "нейрон",
+      "aliases": [
+        "нервная клетка"
+      ],
+      "english": "neuron",
+      "definition": "A nerve cell."
+    },
+    "t_cell": {
+      "label": "Т-лимфоцит",
+      "aliases": [],
+      "english": "T cell",
+      "definition": "A T lymphocyte."
+    },
+    "e_coli": {
+      "label": "Escherichia coli",
+      "aliases": [],
+      "english": "Escherichia coli",
+      "definition": "The organism Escherichia coli, without a specified strain."
+    },
+    "s_aureus": {
+      "label": "Staphylococcus aureus",
+      "aliases": [],
+      "english": "Staphylococcus aureus",
+      "definition": "The organism Staphylococcus aureus, without a specified strain."
+    }
+  },
+  "qualifiers": {
+    "left": {
+      "label": "слева",
+      "english": "left",
+      "definition": "Left side only."
+    },
+    "right": {
+      "label": "справа",
+      "english": "right",
+      "definition": "Right side only."
+    },
+    "unilateral": {
+      "label": "одностороннее",
+      "english": "unilateral",
+      "definition": "One side, unspecified."
+    },
+    "bilateral": {
+      "label": "двустороннее",
+      "english": "bilateral",
+      "definition": "Both sides."
+    },
+    "suspected": {
+      "label": "подозрение на заболевание",
+      "english": "suspected",
+      "definition": "Suspected, without confirmation."
+    },
+    "confirmed": {
+      "label": "диагноз подтверждён",
+      "english": "confirmed",
+      "definition": "Recorded as confirmed."
+    },
+    "ruled_out": {
+      "label": "диагноз исключён",
+      "english": "ruled out",
+      "definition": "Recorded as ruled out."
+    },
+    "reported": {
+      "label": "сообщает о симптоме",
+      "english": "reported",
+      "definition": "The symptom is reported."
+    },
+    "denied": {
+      "label": "отрицает симптом",
+      "english": "denied",
+      "definition": "The symptom is denied."
+    },
+    "planned": {
+      "label": "процедура запланирована",
+      "english": "planned",
+      "definition": "Planned. Completion is unspecified."
+    },
+    "performed": {
+      "label": "процедура выполнена",
+      "english": "performed",
+      "definition": "Recorded as performed."
+    },
+    "prescribed": {
+      "label": "препарат назначен",
+      "english": "prescribed",
+      "definition": "Prescribed. Administration is unspecified."
+    },
+    "administered": {
+      "label": "препарат введён",
+      "english": "administered",
+      "definition": "Recorded as given."
+    },
+    "requested": {
+      "label": "устройство запрошено",
+      "english": "requested",
+      "definition": "Requested. Delivery is unspecified."
+    },
+    "delivered": {
+      "label": "устройство доставлено",
+      "english": "delivered",
+      "definition": "Recorded as delivered."
+    },
+    "previous": {
+      "label": "предыдущая помощь",
+      "english": "previous care",
+      "definition": "Earlier care setting."
+    },
+    "current": {
+      "label": "текущая помощь",
+      "english": "current care",
+      "definition": "Current care setting."
+    },
+    "detected": {
+      "label": "в посеве обнаружено",
+      "english": "culture positive for",
+      "definition": "Detected in a culture."
+    },
+    "undetected": {
+      "label": "в посеве не обнаружено",
+      "english": "culture negative for",
+      "definition": "Not detected in a culture."
+    },
+    "not_known": {
+      "label": "пациент не знает",
+      "english": "patient does not know",
+      "definition": "The patient does not know."
+    },
+    "no_recall": {
+      "label": "пациент не помнит",
+      "english": "patient cannot recall",
+      "definition": "The patient cannot remember."
+    },
+    "not_recorded": {
+      "label": "не задокументировано",
+      "english": "not recorded",
+      "definition": "No entry was recorded."
+    }
+  },
+  "masterSha256": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"
+}

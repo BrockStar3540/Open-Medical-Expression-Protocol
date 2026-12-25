@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please credit Carl B. Brock, BrockStar Media Corp. when citing this project."
+type: software
+title: "The Open Medical Expression Protocol (OMEP) | OMEP Dictionary"
+version: "0.1.0"
+license:
+  - AGPL-3.0-only
+  - MIT
+authors:
+  - family-names: Brock
+    given-names: Carl B.
+    affiliation: BrockStar Media Corp.
+url: "https://www.BrockStarMedia.com"
+keywords:
+  - medical terminology
+  - multilingual translation
+  - OMEP
+repository-code: "https://github.com/BrockStar3540/Open-Medical-Expression-Protocol"

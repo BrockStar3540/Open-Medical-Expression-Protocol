@@ -1,0 +1,323 @@
+{
+  "profile": "omep/ten-1",
+  "language": "de",
+  "name": "Deutsch",
+  "role": "overlay",
+  "version": "0.1.0",
+  "masterVersion": "0.1.0",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/German Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "review": "unreviewed",
+  "categories": {
+    "T1": "Anatomie",
+    "T2": "Pathologie",
+    "T3": "Beobachtung",
+    "T4": "Intervention",
+    "T5": "Substanz",
+    "T6": "Technik",
+    "T7": "Kontext",
+    "T8": "Biologische Entität",
+    "T9": "Logik und Beziehungen",
+    "T10": "Evidenz und Herkunft"
+  },
+  "terms": {
+    "knee": {
+      "label": "Knie",
+      "aliases": [],
+      "english": "knee",
+      "definition": "The joint between the thigh and lower leg."
+    },
+    "elbow": {
+      "label": "Ellbogen",
+      "aliases": [],
+      "english": "elbow",
+      "definition": "The joint between the upper arm and forearm."
+    },
+    "heart": {
+      "label": "Herz",
+      "aliases": [],
+      "english": "heart",
+      "definition": "The organ that pumps blood."
+    },
+    "kidney": {
+      "label": "Niere",
+      "aliases": [],
+      "english": "kidney",
+      "definition": "An organ that filters blood and produces urine."
+    },
+    "asthma": {
+      "label": "Asthma",
+      "aliases": [],
+      "english": "asthma",
+      "definition": "An airway condition in which breathing can become difficult."
+    },
+    "pneumonia": {
+      "label": "Pneumonie",
+      "aliases": [],
+      "english": "pneumonia",
+      "definition": "An infection affecting the lungs."
+    },
+    "migraine": {
+      "label": "Migräne",
+      "aliases": [],
+      "english": "migraine",
+      "definition": "A neurological disorder that can cause recurrent attacks of headache."
+    },
+    "appendicitis": {
+      "label": "Appendizitis",
+      "aliases": [],
+      "english": "appendicitis",
+      "definition": "Inflammation of the appendix."
+    },
+    "tuberculosis": {
+      "label": "Tuberkulose",
+      "aliases": [],
+      "english": "tuberculosis",
+      "definition": "An infectious disease also known as TB."
+    },
+    "influenza": {
+      "label": "Influenza",
+      "aliases": [],
+      "english": "influenza",
+      "definition": "The viral illness commonly called flu."
+    },
+    "cough": {
+      "label": "Husten",
+      "aliases": [],
+      "english": "cough",
+      "definition": "A cough as a reported or observed symptom."
+    },
+    "headache": {
+      "label": "Kopfschmerzen",
+      "aliases": [],
+      "english": "headache",
+      "definition": "Pain in the head."
+    },
+    "pain": {
+      "label": "Schmerz",
+      "aliases": [],
+      "english": "pain",
+      "definition": "Pain as a symptom, without a specified location."
+    },
+    "electrocardiography": {
+      "label": "Elektrokardiographie",
+      "aliases": [],
+      "english": "electrocardiography",
+      "definition": "Recording the electrical activity of the heart."
+    },
+    "blood_transfusion": {
+      "label": "Bluttransfusion",
+      "aliases": [],
+      "english": "blood transfusion",
+      "definition": "Giving blood or blood components to a person."
+    },
+    "ibuprofen": {
+      "label": "Ibuprofen",
+      "aliases": [],
+      "english": "ibuprofen",
+      "definition": "The substance ibuprofen, with no dose or formulation specified."
+    },
+    "amoxicillin": {
+      "label": "Amoxicillin",
+      "aliases": [],
+      "english": "amoxicillin",
+      "definition": "The substance amoxicillin, with no dose or formulation specified."
+    },
+    "metformin": {
+      "label": "Metformin",
+      "aliases": [],
+      "english": "metformin",
+      "definition": "The substance metformin, with no dose or formulation specified."
+    },
+    "insulin": {
+      "label": "Insulin",
+      "aliases": [],
+      "english": "insulin",
+      "definition": "Insulin, with no particular preparation specified."
+    },
+    "wheelchair": {
+      "label": "Rollstuhl",
+      "aliases": [],
+      "english": "wheelchair",
+      "definition": "A wheeled chair used for mobility."
+    },
+    "infusion_pump": {
+      "label": "Infusionspumpe",
+      "aliases": [],
+      "english": "infusion pump",
+      "definition": "A device that delivers fluid at a controlled rate."
+    },
+    "syringe": {
+      "label": "Spritze",
+      "aliases": [],
+      "english": "syringe",
+      "definition": "A device used to draw in or expel fluid."
+    },
+    "home_care": {
+      "label": "häusliche Pflege",
+      "aliases": [],
+      "english": "home care",
+      "definition": "Care in a home setting."
+    },
+    "outpatient_care": {
+      "label": "ambulante Versorgung",
+      "aliases": [],
+      "english": "outpatient care",
+      "definition": "Care in an outpatient setting."
+    },
+    "erythrocyte": {
+      "label": "Erythrozyt",
+      "aliases": [
+        "rotes Blutkörperchen"
+      ],
+      "english": "erythrocyte",
+      "definition": "A red blood cell."
+    },
+    "neuron": {
+      "label": "Neuron",
+      "aliases": [
+        "Nervenzelle"
+      ],
+      "english": "neuron",
+      "definition": "A nerve cell."
+    },
+    "t_cell": {
+      "label": "T-Zelle",
+      "aliases": [],
+      "english": "T cell",
+      "definition": "A T lymphocyte."
+    },
+    "e_coli": {
+      "label": "Escherichia coli",
+      "aliases": [],
+      "english": "Escherichia coli",
+      "definition": "The organism Escherichia coli, without a specified strain."
+    },
+    "s_aureus": {
+      "label": "Staphylococcus aureus",
+      "aliases": [],
+      "english": "Staphylococcus aureus",
+      "definition": "The organism Staphylococcus aureus, without a specified strain."
+    }
+  },
+  "qualifiers": {
+    "left": {
+      "label": "links",
+      "english": "left",
+      "definition": "Left side only."
+    },
+    "right": {
+      "label": "rechts",
+      "english": "right",
+      "definition": "Right side only."
+    },
+    "unilateral": {
+      "label": "einseitig",
+      "english": "unilateral",
+      "definition": "One side, unspecified."
+    },
+    "bilateral": {
+      "label": "beidseitig",
+      "english": "bilateral",
+      "definition": "Both sides."
+    },
+    "suspected": {
+      "label": "Verdacht auf",
+      "english": "suspected",
+      "definition": "Suspected, without confirmation."
+    },
+    "confirmed": {
+      "label": "Diagnose gesichert",
+      "english": "confirmed",
+      "definition": "Recorded as confirmed."
+    },
+    "ruled_out": {
+      "label": "Diagnose ausgeschlossen",
+      "english": "ruled out",
+      "definition": "Recorded as ruled out."
+    },
+    "reported": {
+      "label": "berichtet",
+      "english": "reported",
+      "definition": "The symptom is reported."
+    },
+    "denied": {
+      "label": "verneint",
+      "english": "denied",
+      "definition": "The symptom is denied."
+    },
+    "planned": {
+      "label": "geplant",
+      "english": "planned",
+      "definition": "Planned. Completion is unspecified."
+    },
+    "performed": {
+      "label": "durchgeführt",
+      "english": "performed",
+      "definition": "Recorded as performed."
+    },
+    "prescribed": {
+      "label": "verordnet",
+      "english": "prescribed",
+      "definition": "Prescribed. Administration is unspecified."
+    },
+    "administered": {
+      "label": "verabreicht",
+      "english": "administered",
+      "definition": "Recorded as given."
+    },
+    "requested": {
+      "label": "angefordert",
+      "english": "requested",
+      "definition": "Requested. Delivery is unspecified."
+    },
+    "delivered": {
+      "label": "geliefert",
+      "english": "delivered",
+      "definition": "Recorded as delivered."
+    },
+    "previous": {
+      "label": "vorher",
+      "english": "previous care",
+      "definition": "Earlier care setting."
+    },
+    "current": {
+      "label": "aktuell",
+      "english": "current care",
+      "definition": "Current care setting."
+    },
+    "detected": {
+      "label": "Kultur positiv für",
+      "english": "culture positive for",
+      "definition": "Detected in a culture."
+    },
+    "undetected": {
+      "label": "Kultur negativ für",
+      "english": "culture negative for",
+      "definition": "Not detected in a culture."
+    },
+    "not_known": {
+      "label": "Patient weiß es nicht",
+      "english": "patient does not know",
+      "definition": "The patient does not know."
+    },
+    "no_recall": {
+      "label": "Patient kann sich nicht erinnern",
+      "english": "patient cannot recall",
+      "definition": "The patient cannot remember."
+    },
+    "not_recorded": {
+      "label": "nicht dokumentiert",
+      "english": "not recorded",
+      "definition": "No entry was recorded."
+    }
+  },
+  "masterSha256": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"
+}

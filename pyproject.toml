@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omep-dictionary"
+version = "0.1.0"
+description = "OMEP Dictionary SDK for exchanging structured medical terminology, qualifiers and source evidence in Python and JavaScript. Includes offline teaching packs for developer evaluation."
+authors = [{name = "Carl B. Brock, BrockStar Media Corp."}]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSES/MIT.txt", "NOTICE"]
+requires-python = ">=3.10"
+keywords = ["medical dictionary","translation","medical terminology","semantics","OMEP","MCP"]
+classifiers = ["Development Status :: 3 - Alpha","Programming Language :: Python :: 3"]
+[project.optional-dependencies]
+mcp = ["mcp>=1.29,<2"]
+[project.scripts]
+omep-dictionary = "omep_dictionary.__main__:main"
+[project.urls]
+Homepage = "https://medcodeboss.com/plugins/"
+Repository = "https://github.com/BrockStar3540/Open-Medical-Expression-Protocol"
+[tool.setuptools]
+packages = ["omep_dictionary", "omep_dictionary.packs"]
+[tool.setuptools.package-data]
+omep_dictionary = ["packs/*.json"]

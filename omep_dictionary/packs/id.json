@@ -1,0 +1,323 @@
+{
+  "profile": "omep/ten-1",
+  "language": "id",
+  "name": "Bahasa Indonesia",
+  "role": "overlay",
+  "version": "0.1.0",
+  "masterVersion": "0.1.0",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Indonesian Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "review": "unreviewed",
+  "categories": {
+    "T1": "Anatomi",
+    "T2": "Patologi",
+    "T3": "Pengamatan",
+    "T4": "Intervensi",
+    "T5": "Zat",
+    "T6": "Teknologi",
+    "T7": "Konteks",
+    "T8": "Entitas biologis",
+    "T9": "Logika dan hubungan",
+    "T10": "Bukti dan asal data"
+  },
+  "terms": {
+    "knee": {
+      "label": "lutut",
+      "aliases": [],
+      "english": "knee",
+      "definition": "The joint between the thigh and lower leg."
+    },
+    "elbow": {
+      "label": "siku",
+      "aliases": [],
+      "english": "elbow",
+      "definition": "The joint between the upper arm and forearm."
+    },
+    "heart": {
+      "label": "jantung",
+      "aliases": [],
+      "english": "heart",
+      "definition": "The organ that pumps blood."
+    },
+    "kidney": {
+      "label": "ginjal",
+      "aliases": [],
+      "english": "kidney",
+      "definition": "An organ that filters blood and produces urine."
+    },
+    "asthma": {
+      "label": "asma",
+      "aliases": [],
+      "english": "asthma",
+      "definition": "An airway condition in which breathing can become difficult."
+    },
+    "pneumonia": {
+      "label": "pneumonia",
+      "aliases": [],
+      "english": "pneumonia",
+      "definition": "An infection affecting the lungs."
+    },
+    "migraine": {
+      "label": "migrain",
+      "aliases": [],
+      "english": "migraine",
+      "definition": "A neurological disorder that can cause recurrent attacks of headache."
+    },
+    "appendicitis": {
+      "label": "apendisitis",
+      "aliases": [],
+      "english": "appendicitis",
+      "definition": "Inflammation of the appendix."
+    },
+    "tuberculosis": {
+      "label": "tuberkulosis",
+      "aliases": [],
+      "english": "tuberculosis",
+      "definition": "An infectious disease also known as TB."
+    },
+    "influenza": {
+      "label": "influenza",
+      "aliases": [],
+      "english": "influenza",
+      "definition": "The viral illness commonly called flu."
+    },
+    "cough": {
+      "label": "batuk",
+      "aliases": [],
+      "english": "cough",
+      "definition": "A cough as a reported or observed symptom."
+    },
+    "headache": {
+      "label": "sakit kepala",
+      "aliases": [],
+      "english": "headache",
+      "definition": "Pain in the head."
+    },
+    "pain": {
+      "label": "nyeri",
+      "aliases": [],
+      "english": "pain",
+      "definition": "Pain as a symptom, without a specified location."
+    },
+    "electrocardiography": {
+      "label": "elektrokardiografi",
+      "aliases": [],
+      "english": "electrocardiography",
+      "definition": "Recording the electrical activity of the heart."
+    },
+    "blood_transfusion": {
+      "label": "transfusi darah",
+      "aliases": [],
+      "english": "blood transfusion",
+      "definition": "Giving blood or blood components to a person."
+    },
+    "ibuprofen": {
+      "label": "ibuprofen",
+      "aliases": [],
+      "english": "ibuprofen",
+      "definition": "The substance ibuprofen, with no dose or formulation specified."
+    },
+    "amoxicillin": {
+      "label": "amoksisilin",
+      "aliases": [],
+      "english": "amoxicillin",
+      "definition": "The substance amoxicillin, with no dose or formulation specified."
+    },
+    "metformin": {
+      "label": "metformin",
+      "aliases": [],
+      "english": "metformin",
+      "definition": "The substance metformin, with no dose or formulation specified."
+    },
+    "insulin": {
+      "label": "insulin",
+      "aliases": [],
+      "english": "insulin",
+      "definition": "Insulin, with no particular preparation specified."
+    },
+    "wheelchair": {
+      "label": "kursi roda",
+      "aliases": [],
+      "english": "wheelchair",
+      "definition": "A wheeled chair used for mobility."
+    },
+    "infusion_pump": {
+      "label": "pompa infus",
+      "aliases": [],
+      "english": "infusion pump",
+      "definition": "A device that delivers fluid at a controlled rate."
+    },
+    "syringe": {
+      "label": "alat suntik",
+      "aliases": [],
+      "english": "syringe",
+      "definition": "A device used to draw in or expel fluid."
+    },
+    "home_care": {
+      "label": "perawatan di rumah",
+      "aliases": [],
+      "english": "home care",
+      "definition": "Care in a home setting."
+    },
+    "outpatient_care": {
+      "label": "rawat jalan",
+      "aliases": [],
+      "english": "outpatient care",
+      "definition": "Care in an outpatient setting."
+    },
+    "erythrocyte": {
+      "label": "eritrosit",
+      "aliases": [
+        "sel darah merah"
+      ],
+      "english": "erythrocyte",
+      "definition": "A red blood cell."
+    },
+    "neuron": {
+      "label": "neuron",
+      "aliases": [
+        "sel saraf"
+      ],
+      "english": "neuron",
+      "definition": "A nerve cell."
+    },
+    "t_cell": {
+      "label": "sel T",
+      "aliases": [],
+      "english": "T cell",
+      "definition": "A T lymphocyte."
+    },
+    "e_coli": {
+      "label": "Escherichia coli",
+      "aliases": [],
+      "english": "Escherichia coli",
+      "definition": "The organism Escherichia coli, without a specified strain."
+    },
+    "s_aureus": {
+      "label": "Staphylococcus aureus",
+      "aliases": [],
+      "english": "Staphylococcus aureus",
+      "definition": "The organism Staphylococcus aureus, without a specified strain."
+    }
+  },
+  "qualifiers": {
+    "left": {
+      "label": "kiri",
+      "english": "left",
+      "definition": "Left side only."
+    },
+    "right": {
+      "label": "kanan",
+      "english": "right",
+      "definition": "Right side only."
+    },
+    "unilateral": {
+      "label": "satu sisi",
+      "english": "unilateral",
+      "definition": "One side, unspecified."
+    },
+    "bilateral": {
+      "label": "kedua sisi",
+      "english": "bilateral",
+      "definition": "Both sides."
+    },
+    "suspected": {
+      "label": "dugaan diagnosis",
+      "english": "suspected",
+      "definition": "Suspected, without confirmation."
+    },
+    "confirmed": {
+      "label": "diagnosis terkonfirmasi",
+      "english": "confirmed",
+      "definition": "Recorded as confirmed."
+    },
+    "ruled_out": {
+      "label": "diagnosis disingkirkan",
+      "english": "ruled out",
+      "definition": "Recorded as ruled out."
+    },
+    "reported": {
+      "label": "gejala yang dilaporkan",
+      "english": "reported",
+      "definition": "The symptom is reported."
+    },
+    "denied": {
+      "label": "gejala yang disangkal pasien",
+      "english": "denied",
+      "definition": "The symptom is denied."
+    },
+    "planned": {
+      "label": "tindakan direncanakan",
+      "english": "planned",
+      "definition": "Planned. Completion is unspecified."
+    },
+    "performed": {
+      "label": "tindakan telah dilakukan",
+      "english": "performed",
+      "definition": "Recorded as performed."
+    },
+    "prescribed": {
+      "label": "obat diresepkan",
+      "english": "prescribed",
+      "definition": "Prescribed. Administration is unspecified."
+    },
+    "administered": {
+      "label": "obat telah diberikan",
+      "english": "administered",
+      "definition": "Recorded as given."
+    },
+    "requested": {
+      "label": "alat diminta",
+      "english": "requested",
+      "definition": "Requested. Delivery is unspecified."
+    },
+    "delivered": {
+      "label": "alat telah diantar",
+      "english": "delivered",
+      "definition": "Recorded as delivered."
+    },
+    "previous": {
+      "label": "perawatan sebelumnya",
+      "english": "previous care",
+      "definition": "Earlier care setting."
+    },
+    "current": {
+      "label": "perawatan saat ini",
+      "english": "current care",
+      "definition": "Current care setting."
+    },
+    "detected": {
+      "label": "terdeteksi pada kultur",
+      "english": "culture positive for",
+      "definition": "Detected in a culture."
+    },
+    "undetected": {
+      "label": "tidak terdeteksi pada kultur",
+      "english": "culture negative for",
+      "definition": "Not detected in a culture."
+    },
+    "not_known": {
+      "label": "pasien tidak tahu",
+      "english": "patient does not know",
+      "definition": "The patient does not know."
+    },
+    "no_recall": {
+      "label": "pasien tidak ingat",
+      "english": "patient cannot recall",
+      "definition": "The patient cannot remember."
+    },
+    "not_recorded": {
+      "label": "tidak tercatat",
+      "english": "not recorded",
+      "definition": "No entry was recorded."
+    }
+  },
+  "masterSha256": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"
+}

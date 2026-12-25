@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Korean Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "ko",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Korean Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "해부 구조"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "병리"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "관찰 결과"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "중재"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "물질"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "기술 및 기기"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "맥락"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "생물학적 개체"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "논리와 관계"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "근거 및 출처"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "ko": "../omep_dictionary/packs/ko.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

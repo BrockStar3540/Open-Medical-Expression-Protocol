@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Medical Expression Protocol | Python and JavaScript SDK demo</title>
+<meta name="description" content="Express medical statements as structured records. Keep qualifications, relationships and evidence together across languages, software and AI with OMEP.">
+<meta name="author" content="Carl B. Brock, BrockStar Media Corp.">
+<meta property="og:title" content="OMEP · The Open Medical Expression Protocol">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Inspect a structured medical expression with the English control and 17 unreviewed language overlays.">
+<meta property="og:image" content="assets/social-preview.svg">
+<meta name="theme-color" content="#0A2940">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/theme.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"The Open Medical Expression Protocol","alternateName":"OMEP","description":"A ten-category protocol for medical expressions with a multilingual dictionary and review tools.","version":"0.1.0","programmingLanguage":["Python","JavaScript","TypeScript"],"license":"LICENSING.md","author":{"@type":"Person","name":"Carl B. Brock","affiliation":{"@type":"Organization","name":"BrockStar Media Corp.","url":"https://www.BrockStarMedia.com"}}}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--omep-ink);background:#f6faf9;font:16px/1.52 Arial,Helvetica,sans-serif}
+main,nav,header,footer{width:min(1100px,91vw);margin:auto}nav,nav div,.row,.controls,.languages,.badges{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav,.row{justify-content:space-between}
+nav .git{color:white;background:var(--omep-teal,#00756e);padding:9px 16px;border-radius:8px}.nav nav>div{justify-content:center}nav{padding:20px 0}nav img{width:min(319px,84vw);display:block}nav a{font-weight:600;font-size:14px;text-decoration:none}
+a{color:inherit}.nav{background:white}.nav a:hover,footer a:hover{text-decoration:underline}.hero{color:white;background:var(--omep-ink);overflow:hidden}
+header{padding:56px 0 104px;position:relative;isolation:isolate}h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.045em;line-height:1.06}
+h1{font-size:clamp(41px,5.3vw,70px);font-weight:690}h1 span{color:var(--omep-mint)}
+h2{font-size:clamp(29px,3vw,40px);margin:12px 0 17px}h3{font-size:19px;letter-spacing:-.025em}
+.eyebrow,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--omep-teal)}
+.eyebrow{color:var(--omep-mint);margin-bottom:20px}header p{max-width:630px;color:#d0e3eb;margin-top:18px;font-size:18px}
+.orbit{position:absolute;right:55px;top:57px;width:238px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;border:1px solid #355468;z-index:-1;box-shadow:0 0 0 40px #0a2940,0 0 0 41px #25475d,0 0 0 82px #0a2940,0 0 0 83px #1c4055,0 0 0 124px #0a2940,0 0 0 125px #143a4f}
+.orbit img{width:74%}.orbit:after{position:absolute;content:"";width:11px;height:11px;top:11%;left:15%;background:var(--omep-amber);border-radius:50%}
+section{margin:54px 0;scroll-margin-top:14px}.box{background:white;border:1px solid #d9e5e4;border-radius:18px;padding:clamp(16px,3vw,34px);min-width:0}
+#expression{position:relative;margin-top:-58px;box-shadow:0 8px 36px #0a294011}
+.tag{color:var(--omep-clay);background:#fff1d9;font-weight:650;padding:5px 11px;font-size:13px;border-radius:7px}
+select,button,textarea{font:inherit;border:1px solid #a6b9bf;border-radius:8px;background:white;color:var(--omep-ink);padding:9px 10px;max-width:100%}
+button{font-size:14px;cursor:pointer;font-weight:650}button:hover{background:var(--omep-fog)}.primary{background:var(--omep-teal);color:white;border-color:var(--omep-teal)}.primary:hover{background:#005f59}
+label{font-size:13px;font-weight:660;color:var(--omep-slate);display:block}
+select{display:block;font-weight:480;font-size:16px;width:100%;margin-top:6px}
+.controls{display:grid;grid-template-columns:repeat(4,1fr);margin:22px 0;align-items:end}.controls label{min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid>*{min-width:0}
+.result{background:var(--omep-fog);padding:22px;border-radius:12px;border:1px solid #d9e9e6}
+.result>div{overflow-wrap:anywhere}.result.output{background:#f0f6fc;border-color:#dae8f2}
+.line{font-size:clamp(23px,2.6vw,32px);font-weight:600;line-height:1.35;padding:9px 0 14px}
+.ref{padding-top:12px;border-top:1px solid #cedfdd;font-size:15px}.ref p{color:var(--omep-slate);margin-top:4px}
+.note,.below,.lede{color:var(--omep-slate);font-size:14px}.below{margin:18px 0 0}.lede{font-size:17px;max-width:740px;margin-bottom:20px}
+.note{margin-top:12px}.warn{color:var(--omep-clay);font-weight:650}details{margin-top:18px;border-top:1px solid #dde6e6;padding-top:15px}summary{cursor:pointer;font-weight:680;color:var(--omep-teal)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--omep-ink);color:#d8f8ef;padding:18px;border-radius:11px;font:14px/1.65 ui-monospace,monospace;margin:12px 0;max-height:385px;overflow:auto}
+textarea{width:100%;display:block;min-height:68px;margin:8px 0}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px}.step{padding:15px 17px;display:grid;grid-template-columns:46px auto;gap:8px;align-items:start;border-radius:11px;background:white;border:1px solid #d9e5e4}
+.step b{color:var(--omep-teal);font-family:monospace;background:var(--omep-fog);border-radius:6px;text-align:center;padding:4px}.step p{color:var(--omep-slate);font-size:14px}
+footer{border-top:1px solid #d5e4e3;padding:25px 0 36px;font-size:14px;color:var(--omep-slate)}.brand{font-size:14px}
+@media(max-width:950px){.orbit{right:0;width:155px;top:58px}header p{max-width:68%}.controls{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){nav{justify-content:center;gap:12px;padding:16px 0}nav img{width:265px}.orbit{display:none}header{padding:34px 0 89px}header p{max-width:none;font-size:16px}.grid,.steps{grid-template-columns:1fr}.controls{gap:10px}.result{padding:15px}.controls select{font-size:15px}.line{padding:6px 0 10px}.eyebrow{font-size:11px}section{margin:37px 0}.below{justify-content:start}.box{padding:15px}nav a{font-size:12px}nav div{gap:10px;justify-content:center}}
+</style>
+</head>
+<body>
+<div class="nav"><nav><img src="assets/logo-light.svg" alt="Open Medical Expression Protocol"><div><a href="#expression">Expression</a><a href="dictionary.html">Practice dictionary</a><a href="#architecture">Categories</a><a href="#start">Integrate</a><a href="https://medcodeboss.com/plugins/">Integrations ↗</a><a class="git" href="#free">Free tools</a></div></nav></div>
+<div class="hero"><header><div class="eyebrow">The Open Medical Expression Protocol &nbsp; / &nbsp; Developer preview</div><h1>One word or ten.<br><span>Keep the meaning.</span></h1><p>Express a medical statement once. Keep its meaning, relationships and evidence together as it moves between applications, AI models and languages.</p><div class="orbit"><img src="assets/mark-dark.svg" alt=""></div></header></div>
+<main>
+<section id="expression" class="box">
+<div class="row"><small>01 &nbsp; / &nbsp; The expression</small><span class="tag">Synthetic example · review required</span></div>
+<h2>Same words. Different meaning.</h2>
+<p class="lede">Someone reports pain at one site and denies it at another. Move the two site links. The words stay the same, but the record now makes different claims.</p>
+<label style="max-width:340px;margin:14px 0">Display language<select id="display"></select></label><div class="grid" id="bindings"></div>
+<div class="row below">
+<button class="primary" id="switch" aria-pressed="false">Swap the sites</button>
+<output id="judgement" aria-live="polite"></output>
+</div>
+<details><summary>Inspect T9 relationships and T10 evidence</summary><pre id="graph"></pre></details>
+<p class="note">This comparison checks the received record against a separate original. It cannot establish what happened to a patient. Change the display language to render the same record with different labels.</p>
+</section>
+<section id="demo" class="box"><small>02 &nbsp; / &nbsp; OMEP Dictionary</small><h2>Inspect a statement across language packs.</h2><div class="row"><h3>Choose a controlled expression</h3><span class="tag">Unreviewed translations</span></div>
+<p class="note">English supplies the reference vocabulary. Other languages use contribution templates. Untranslated dictionary entries fall back to the English control or require review.</p><div id="startup" class="note">Loading the local teaching examples.</div>
+<div id="panel" hidden>
+<div class="controls">
+<label>Source language<select id="source"></select></label><label>Concept<select id="concept"></select></label>
+<label>Qualification<select id="state"></select></label><label>Target language<select id="target"></select></label>
+</div>
+<div class="grid" aria-live="polite">
+<div class="result"><small id="sl"></small><div class="line" dir="auto" id="s"></div><div class="ref"><b>English control</b><p id="se"></p></div></div>
+<div class="result output"><small id="tl"></small><div class="line" dir="auto" id="t"></div><div class="ref"><b>English control</b><p id="te"></p></div></div>
+</div>
+<div class="row below"><span>29 English examples · 17 contribution templates</span><button id="swap">Swap languages ⇄</button></div>
+<details><summary>Check a proposed wording</summary><p class="note">Try removing a qualification or changing the side. Use invented examples only. The check accepts exact controlled expressions and listed aliases.</p><textarea dir="auto" aria-label="Proposed target expression" id="proposed" maxlength="512"></textarea><div class="row"><button class="primary" id="check">Compare meaning</button><output id="outcome" aria-live="polite"></output></div></details>
+<details><summary>Inspect the OMEP input and output</summary><pre id="packet"></pre></details>
+</div>
+<p class="note"><b class="warn">Human review required.</b> Examples can be wrong. Test them with qualified bilingual readers before relying on them. Do not use this preview for patient care, dosing or autonomous decisions.</p>
+</section>
+<section id="architecture"><small>03 &nbsp; / &nbsp; Input and output</small><h2>Ten categories keep context attached.</h2>
+<p class="lede">A suspected diagnosis and a confirmed diagnosis may share a name. OMEP keeps the status attached to the correct occurrence and records the evidence behind it. These distinctions also matter when training or evaluating a model.</p>
+<div id="steps" class="steps"></div></section>
+<section id="start"><small>04 &nbsp; / &nbsp; Developer quick start</small><h2>Run it in your own software.</h2>
+<p class="lede">From the source checkout, install the Python package with <code>python -m pip install .</code> or run the JavaScript example with Node. Use the record in examples/expression.jsonl as input. Transfer the packet as JSON between the two examples. No API key is required.</p>
+<div class="grid"><div class="box"><h3>Python</h3><pre>from omep_dictionary import express
+
+packet = express(record)
+if packet["status"] == "needs_review":
+    print(packet["boxes"]["T9"])</pre></div>
+<div class="box"><h3>JavaScript</h3><pre>import { render } from "./js/index.mjs"
+
+const view = render(packet, "es")
+if (view.status === "needs_review") {
+  console.log(view.lines)
+}</pre></div></div>
+<p class="note">Route held requests to a person with the original text. Keep English controls alongside every translated line. The plugin has no unrestricted clinical narrative reader.</p></section>
+<section id="free" class="box"><small>Local toolkit</small><h2>Try the free tools</h2>
+<div class="grid">
+<div class="result"><strong>Search a medical name</strong><p>Run the following in the extracted folder. Look up names and identifiers across 12 sources.</p><pre>python3 python-bot/browse.py</pre><p>For 29 short examples, <a href="dictionary.html">open the practice dictionary</a>.</p></div>
+<div class="result"><strong>Mask a sample image</strong><p>Launch Rdactor, open the local address it prints and choose a fictional PNG or JPEG. Check every visible detail before exporting.</p><pre>python3 rdactor/serve.py</pre></div>
+</div>
+<p>Both commands need Python 3.11 or later. The examples here run offline. The product websites below use the internet.</p>
+<h3>Optional integrations</h3>
+<p><a href="https://medcodeboss.com/plugins/">Browse all 21 Med Code Boss integrations</a> or <a href="https://brockstarmedia.com/contact">ask about access and pricing</a>.</p>
+<p><a href="https://celldeployed.com/">Cell Deployed</a> · <a href="https://pdactor.com/">Pdactor</a> · <a href="https://careform.app/">CareForm</a> · <a href="https://wrongcode.app/">Wrong Code</a></p>
+</section>
+<section class="box"><small>Why we built it</small><h2>Where a single detail matters</h2>
+<p>At <a href="https://www.BrockStarMedia.com/">BrockStar Media Corp.</a> we designed OMEP while developing medical software. A suspected condition can become a confirmed diagnosis on screen if one qualification is lost. We felt this work was too important to keep to ourselves.</p>
+<div class="grid">
+<div class="result"><strong>Evidence</strong><p>Read the source before accepting a claim.</p></div>
+<div class="result"><strong>Uncertainty</strong><p>Keep an unanswered question distinct from a negative answer.</p></div>
+</div>
+<p class="note">We welcome testing and language improvements. Our other products and proprietary research and development remain separate.</p></section>
+</main><footer class="row"><div>Designed by Carl B. Brock, BrockStar Media Corp (2026).</div><div><a href="https://www.BrockStarMedia.com">BrockStar Media</a> &nbsp; · &nbsp; <a href="https://brockstarmedia.com/contact">Contact</a> &nbsp; · &nbsp; <a href="LICENSING.md">Licensing</a></div></footer>
+<script type="module">
+import {loadOMEP} from "./js/browser.mjs";
+const $=id=>document.getElementById(id);
+function init(api){
+ const {translate,verify,languages,catalog}=api,en=catalog(),names=Object.fromEntries(languages.map(l=>[l,catalog(l).name]));
+ for(const lang of languages)for(const id of ['source','target','display'])$(id).add(new Option(names[lang],lang));
+ $('target').value='es';
+ for(const [key,v] of Object.entries(en.terms))$('concept').add(new Option(v.label,key));
+ $('concept').value='headache';
+ const descriptions=['Where in the body?','Which condition is named?','What symptom or finding is described?','Which action is planned or performed?','Which substance is named?','Which device or instrument?','What is the setting?','Which cell or organism?','Which item does each detail qualify?','Where did the wording come from and was it reviewed?'];
+ for(const [k,v] of Object.entries(en.categories)){
+   const row=document.createElement('div');row.className='step';
+   const id=document.createElement('b');id.textContent=k;
+   const col=document.createElement('div'),title=document.createElement('strong'),note=document.createElement('p');
+   title.textContent=v;note.textContent=descriptions[Number(k.slice(1))-1];col.append(title,note);row.append(id,col);$('steps').append(row);
+ }
+ const record={origin:{source:'demo',release:'1',id:'sample'},items:[{id:'a',concept:'pain',qualifier:'reported'},{id:'b',concept:'pain',qualifier:'denied'},{id:'k',concept:'knee',qualifier:'left'},{id:'e',concept:'elbow',qualifier:'right'}],links:[{subject:'a',predicate:'located_at',target:'k'},{subject:'b',predicate:'located_at',target:'e'}]};
+ $('display').value='es';
+ $('display').onchange=()=>{$('target').value=$('display').value;show()};
+ const trusted=api.express(record);
+ let swapped=false;
+ function drawExpression(){
+  const receive=JSON.parse(JSON.stringify(record));
+  if(swapped){receive.links[0].target='e';receive.links[1].target='k'}
+  const packet=api.express(receive);
+  const lang=$('target').value;$('display').value=lang;
+  const localized=api.render(packet,lang);
+  const check=api.checkExpression(trusted,packet);
+  const container=$('bindings');container.replaceChildren();
+  for(const [i,link] of receive.links.entries()){
+   const a=localized.lines.find(x=>x.id===link.subject),b=localized.lines.find(x=>x.id===link.target);
+   const tile=document.createElement('div');tile.className='result'+(i?' output':'');
+   const title=document.createElement('small');title.textContent='Finding '+(i+1)+' · '+names[lang];tile.append(title);
+   for(const line of [a,b]){
+    if(line===b){const hint=document.createElement('div');hint.className='note';hint.textContent='↓  located at';tile.append(hint)}
+    const label=document.createElement('div');label.lang=lang;label.dir='auto';label.style.cssText='font-size:22px;font-weight:650;overflow-wrap:anywhere';label.textContent=line.translation;tile.append(label);
+    const english=document.createElement('div');english.style.cssText='font-size:14px;color:var(--omep-slate)';english.textContent='English · '+line.englishControl.text+' · '+line.englishControl.definition;tile.append(english);
+   }
+   container.append(tile)
+  }
+  $('judgement').className=check.status==='hold'?'warn':'';
+  $('judgement').textContent=check.status==='hold'?'Hold · the site links changed':'Original links preserved · review required';
+  $('switch').textContent=swapped?'Restore the original':'Swap the sites';
+  $('switch').setAttribute('aria-pressed',String(swapped));
+  $('graph').textContent=JSON.stringify({check,packet},null,2)
+ }
+ $('switch').onclick=()=>{swapped=!swapped;drawExpression()};
+
+ let current;
+ function show(){
+   drawExpression();
+   const source=$('source').value,target=$('target').value,concept=$('concept').value,qualifier=$('state').value||null;
+   current={source,target,items:[{id:'item_1',concept,qualifier}]};
+   const r=translate(current);
+   $('packet').textContent=JSON.stringify({request:current,result:r},null,2);
+   $('outcome').textContent='';
+   const line=r.lines[0];
+   if(!line)throw new Error("Unsupported fixture");
+   const control=line.englishControl;
+   for(const [id,l,txt] of [['s',source,line.sourceText],['t',target,line.translation]]){
+     $(id).textContent=txt;$(id).lang=l;$(id+'l').textContent=(id==='s'?'Source  /  ':'Target  /  ')+names[l];
+     $(id+'e').textContent=[control.text,control.definition,control.qualification].filter(Boolean).join(' · ');
+   }
+   $('proposed').value=line.translation;
+ }
+ function states(){
+   $('state').replaceChildren(new Option("None specified",""));
+   for(const q of en.terms[$('concept').value].allowed)$('state').add(new Option(en.qualifiers[q].label,q));
+   show();
+ }
+ $('concept').onchange=states;
+ for(const id of ['source','target','state'])$(id).onchange=show;
+ $('swap').onclick=()=>{const a=$('source').value;$('source').value=$('target').value;$('target').value=a;show()};
+ $('proposed').oninput=()=>{$('outcome').textContent=''};
+ $('check').onclick=()=>{
+   const result=verify(current,[{id:'item_1',text:$('proposed').value}]);
+   $('outcome').textContent=result.status==='hold'?'Hold for review · '+result.reason.replaceAll('_',' '):'Controlled match · human review required';
+ };
+ states();$('panel').hidden=false;$('startup').hidden=true;
+}
+loadOMEP().then(init).catch(()=>{$('startup').textContent='Unable to verify the packs. Use the standalone demo or serve a complete checkout on localhost.'});
+</script>
+</body></html>

@@ -1,0 +1,319 @@
+{
+  "profile": "omep/ten-1",
+  "language": "sw",
+  "name": "Kiswahili",
+  "role": "overlay",
+  "version": "0.1.0",
+  "masterVersion": "0.1.0",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Swahili Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "review": "unreviewed",
+  "categories": {
+    "T1": "Anatomia",
+    "T2": "Patholojia",
+    "T3": "Uchunguzi",
+    "T4": "Hatua ya kitabibu",
+    "T5": "Dutu",
+    "T6": "Teknolojia",
+    "T7": "Muktadha",
+    "T8": "Kiumbe au kitengo cha kibayolojia",
+    "T9": "Mantiki na mahusiano",
+    "T10": "Ushahidi na chanzo"
+  },
+  "terms": {
+    "knee": {
+      "label": "goti",
+      "aliases": [],
+      "english": "knee",
+      "definition": "The joint between the thigh and lower leg."
+    },
+    "elbow": {
+      "label": "kiwiko cha mkono",
+      "aliases": [],
+      "english": "elbow",
+      "definition": "The joint between the upper arm and forearm."
+    },
+    "heart": {
+      "label": "moyo",
+      "aliases": [],
+      "english": "heart",
+      "definition": "The organ that pumps blood."
+    },
+    "kidney": {
+      "label": "figo",
+      "aliases": [],
+      "english": "kidney",
+      "definition": "An organ that filters blood and produces urine."
+    },
+    "asthma": {
+      "label": "pumu",
+      "aliases": [],
+      "english": "asthma",
+      "definition": "An airway condition in which breathing can become difficult."
+    },
+    "pneumonia": {
+      "label": "nimonia",
+      "aliases": [],
+      "english": "pneumonia",
+      "definition": "An infection affecting the lungs."
+    },
+    "migraine": {
+      "label": "kipandauso",
+      "aliases": [],
+      "english": "migraine",
+      "definition": "A neurological disorder that can cause recurrent attacks of headache."
+    },
+    "appendicitis": {
+      "label": "uvimbe wa kidole tumbo",
+      "aliases": [],
+      "english": "appendicitis",
+      "definition": "Inflammation of the appendix."
+    },
+    "tuberculosis": {
+      "label": "kifua kikuu",
+      "aliases": [],
+      "english": "tuberculosis",
+      "definition": "An infectious disease also known as TB."
+    },
+    "influenza": {
+      "label": "influenza",
+      "aliases": [],
+      "english": "influenza",
+      "definition": "The viral illness commonly called flu."
+    },
+    "cough": {
+      "label": "kikohozi",
+      "aliases": [],
+      "english": "cough",
+      "definition": "A cough as a reported or observed symptom."
+    },
+    "headache": {
+      "label": "maumivu ya kichwa",
+      "aliases": [],
+      "english": "headache",
+      "definition": "Pain in the head."
+    },
+    "pain": {
+      "label": "maumivu",
+      "aliases": [],
+      "english": "pain",
+      "definition": "Pain as a symptom, without a specified location."
+    },
+    "electrocardiography": {
+      "label": "kipimo cha umeme wa moyo",
+      "aliases": [],
+      "english": "electrocardiography",
+      "definition": "Recording the electrical activity of the heart."
+    },
+    "blood_transfusion": {
+      "label": "uongezaji damu",
+      "aliases": [],
+      "english": "blood transfusion",
+      "definition": "Giving blood or blood components to a person."
+    },
+    "ibuprofen": {
+      "label": "ibuprofeni",
+      "aliases": [],
+      "english": "ibuprofen",
+      "definition": "The substance ibuprofen, with no dose or formulation specified."
+    },
+    "amoxicillin": {
+      "label": "amoksisilini",
+      "aliases": [],
+      "english": "amoxicillin",
+      "definition": "The substance amoxicillin, with no dose or formulation specified."
+    },
+    "metformin": {
+      "label": "metformini",
+      "aliases": [],
+      "english": "metformin",
+      "definition": "The substance metformin, with no dose or formulation specified."
+    },
+    "insulin": {
+      "label": "insulini",
+      "aliases": [],
+      "english": "insulin",
+      "definition": "Insulin, with no particular preparation specified."
+    },
+    "wheelchair": {
+      "label": "kiti cha magurudumu",
+      "aliases": [],
+      "english": "wheelchair",
+      "definition": "A wheeled chair used for mobility."
+    },
+    "infusion_pump": {
+      "label": "pampu ya kuingiza dawa",
+      "aliases": [],
+      "english": "infusion pump",
+      "definition": "A device that delivers fluid at a controlled rate."
+    },
+    "syringe": {
+      "label": "sirinji",
+      "aliases": [],
+      "english": "syringe",
+      "definition": "A device used to draw in or expel fluid."
+    },
+    "home_care": {
+      "label": "huduma ya nyumbani",
+      "aliases": [],
+      "english": "home care",
+      "definition": "Care in a home setting."
+    },
+    "outpatient_care": {
+      "label": "huduma ya wagonjwa wa nje",
+      "aliases": [],
+      "english": "outpatient care",
+      "definition": "Care in an outpatient setting."
+    },
+    "erythrocyte": {
+      "label": "seli nyekundu ya damu",
+      "aliases": [],
+      "english": "erythrocyte",
+      "definition": "A red blood cell."
+    },
+    "neuron": {
+      "label": "seli ya neva",
+      "aliases": [],
+      "english": "neuron",
+      "definition": "A nerve cell."
+    },
+    "t_cell": {
+      "label": "seli T",
+      "aliases": [],
+      "english": "T cell",
+      "definition": "A T lymphocyte."
+    },
+    "e_coli": {
+      "label": "Escherichia coli",
+      "aliases": [],
+      "english": "Escherichia coli",
+      "definition": "The organism Escherichia coli, without a specified strain."
+    },
+    "s_aureus": {
+      "label": "Staphylococcus aureus",
+      "aliases": [],
+      "english": "Staphylococcus aureus",
+      "definition": "The organism Staphylococcus aureus, without a specified strain."
+    }
+  },
+  "qualifiers": {
+    "left": {
+      "label": "kushoto",
+      "english": "left",
+      "definition": "Left side only."
+    },
+    "right": {
+      "label": "kulia",
+      "english": "right",
+      "definition": "Right side only."
+    },
+    "unilateral": {
+      "label": "upande mmoja",
+      "english": "unilateral",
+      "definition": "One side, unspecified."
+    },
+    "bilateral": {
+      "label": "pande zote mbili",
+      "english": "bilateral",
+      "definition": "Both sides."
+    },
+    "suspected": {
+      "label": "ugonjwa unaoshukiwa",
+      "english": "suspected",
+      "definition": "Suspected, without confirmation."
+    },
+    "confirmed": {
+      "label": "utambuzi uliothibitishwa",
+      "english": "confirmed",
+      "definition": "Recorded as confirmed."
+    },
+    "ruled_out": {
+      "label": "ugonjwa ulioondolewa katika utambuzi",
+      "english": "ruled out",
+      "definition": "Recorded as ruled out."
+    },
+    "reported": {
+      "label": "dalili iliyoripotiwa",
+      "english": "reported",
+      "definition": "The symptom is reported."
+    },
+    "denied": {
+      "label": "dalili iliyokanushwa na mgonjwa",
+      "english": "denied",
+      "definition": "The symptom is denied."
+    },
+    "planned": {
+      "label": "utaratibu uliopangwa",
+      "english": "planned",
+      "definition": "Planned. Completion is unspecified."
+    },
+    "performed": {
+      "label": "utaratibu uliofanywa",
+      "english": "performed",
+      "definition": "Recorded as performed."
+    },
+    "prescribed": {
+      "label": "dawa iliyoandikwa",
+      "english": "prescribed",
+      "definition": "Prescribed. Administration is unspecified."
+    },
+    "administered": {
+      "label": "dawa iliyotolewa kwa mgonjwa",
+      "english": "administered",
+      "definition": "Recorded as given."
+    },
+    "requested": {
+      "label": "kifaa kilichoombwa",
+      "english": "requested",
+      "definition": "Requested. Delivery is unspecified."
+    },
+    "delivered": {
+      "label": "kifaa kilichowasilishwa",
+      "english": "delivered",
+      "definition": "Recorded as delivered."
+    },
+    "previous": {
+      "label": "huduma ya awali",
+      "english": "previous care",
+      "definition": "Earlier care setting."
+    },
+    "current": {
+      "label": "huduma ya sasa",
+      "english": "current care",
+      "definition": "Current care setting."
+    },
+    "detected": {
+      "label": "imepatikana kwenye uoteshaji",
+      "english": "culture positive for",
+      "definition": "Detected in a culture."
+    },
+    "undetected": {
+      "label": "haikupatikana kwenye uoteshaji",
+      "english": "culture negative for",
+      "definition": "Not detected in a culture."
+    },
+    "not_known": {
+      "label": "mgonjwa hajui",
+      "english": "patient does not know",
+      "definition": "The patient does not know."
+    },
+    "no_recall": {
+      "label": "mgonjwa hakumbuki",
+      "english": "patient cannot recall",
+      "definition": "The patient cannot remember."
+    },
+    "not_recorded": {
+      "label": "haikuandikwa",
+      "english": "not recorded",
+      "definition": "No entry was recorded."
+    }
+  },
+  "masterSha256": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"
+}

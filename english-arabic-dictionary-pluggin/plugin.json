@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Arabic Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "ar",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Arabic Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "التشريح"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "علم الأمراض"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "الملاحظة"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "التدخل"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "المادة"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "التقنية"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "السياق"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "الكيان البيولوجي"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "المنطق والعلاقات"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "الأدلة ومصدر المعلومات"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "ar": "../omep_dictionary/packs/ar.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

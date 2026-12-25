@@ -1,0 +1,323 @@
+{
+  "profile": "omep/ten-1",
+  "language": "ja",
+  "name": "日本語",
+  "role": "overlay",
+  "version": "0.1.0",
+  "masterVersion": "0.1.0",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Japanese Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "review": "unreviewed",
+  "categories": {
+    "T1": "解剖構造",
+    "T2": "病理",
+    "T3": "観察結果",
+    "T4": "介入",
+    "T5": "物質",
+    "T6": "技術・機器",
+    "T7": "状況",
+    "T8": "生物学的実体",
+    "T9": "論理と関係",
+    "T10": "根拠と来歴"
+  },
+  "terms": {
+    "knee": {
+      "label": "膝",
+      "aliases": [],
+      "english": "knee",
+      "definition": "The joint between the thigh and lower leg."
+    },
+    "elbow": {
+      "label": "肘",
+      "aliases": [],
+      "english": "elbow",
+      "definition": "The joint between the upper arm and forearm."
+    },
+    "heart": {
+      "label": "心臓",
+      "aliases": [],
+      "english": "heart",
+      "definition": "The organ that pumps blood."
+    },
+    "kidney": {
+      "label": "腎臓",
+      "aliases": [],
+      "english": "kidney",
+      "definition": "An organ that filters blood and produces urine."
+    },
+    "asthma": {
+      "label": "喘息",
+      "aliases": [],
+      "english": "asthma",
+      "definition": "An airway condition in which breathing can become difficult."
+    },
+    "pneumonia": {
+      "label": "肺炎",
+      "aliases": [],
+      "english": "pneumonia",
+      "definition": "An infection affecting the lungs."
+    },
+    "migraine": {
+      "label": "片頭痛",
+      "aliases": [],
+      "english": "migraine",
+      "definition": "A neurological disorder that can cause recurrent attacks of headache."
+    },
+    "appendicitis": {
+      "label": "虫垂炎",
+      "aliases": [],
+      "english": "appendicitis",
+      "definition": "Inflammation of the appendix."
+    },
+    "tuberculosis": {
+      "label": "結核症",
+      "aliases": [],
+      "english": "tuberculosis",
+      "definition": "An infectious disease also known as TB."
+    },
+    "influenza": {
+      "label": "インフルエンザ",
+      "aliases": [],
+      "english": "influenza",
+      "definition": "The viral illness commonly called flu."
+    },
+    "cough": {
+      "label": "咳",
+      "aliases": [],
+      "english": "cough",
+      "definition": "A cough as a reported or observed symptom."
+    },
+    "headache": {
+      "label": "頭痛",
+      "aliases": [
+        "頭の痛み"
+      ],
+      "english": "headache",
+      "definition": "Pain in the head."
+    },
+    "pain": {
+      "label": "痛み",
+      "aliases": [],
+      "english": "pain",
+      "definition": "Pain as a symptom, without a specified location."
+    },
+    "electrocardiography": {
+      "label": "心電図検査",
+      "aliases": [],
+      "english": "electrocardiography",
+      "definition": "Recording the electrical activity of the heart."
+    },
+    "blood_transfusion": {
+      "label": "輸血",
+      "aliases": [],
+      "english": "blood transfusion",
+      "definition": "Giving blood or blood components to a person."
+    },
+    "ibuprofen": {
+      "label": "イブプロフェン",
+      "aliases": [],
+      "english": "ibuprofen",
+      "definition": "The substance ibuprofen, with no dose or formulation specified."
+    },
+    "amoxicillin": {
+      "label": "アモキシシリン",
+      "aliases": [],
+      "english": "amoxicillin",
+      "definition": "The substance amoxicillin, with no dose or formulation specified."
+    },
+    "metformin": {
+      "label": "メトホルミン",
+      "aliases": [],
+      "english": "metformin",
+      "definition": "The substance metformin, with no dose or formulation specified."
+    },
+    "insulin": {
+      "label": "インスリン",
+      "aliases": [],
+      "english": "insulin",
+      "definition": "Insulin, with no particular preparation specified."
+    },
+    "wheelchair": {
+      "label": "車椅子",
+      "aliases": [],
+      "english": "wheelchair",
+      "definition": "A wheeled chair used for mobility."
+    },
+    "infusion_pump": {
+      "label": "輸液ポンプ",
+      "aliases": [],
+      "english": "infusion pump",
+      "definition": "A device that delivers fluid at a controlled rate."
+    },
+    "syringe": {
+      "label": "注射器",
+      "aliases": [],
+      "english": "syringe",
+      "definition": "A device used to draw in or expel fluid."
+    },
+    "home_care": {
+      "label": "在宅ケア",
+      "aliases": [],
+      "english": "home care",
+      "definition": "Care in a home setting."
+    },
+    "outpatient_care": {
+      "label": "外来診療",
+      "aliases": [],
+      "english": "outpatient care",
+      "definition": "Care in an outpatient setting."
+    },
+    "erythrocyte": {
+      "label": "赤血球",
+      "aliases": [],
+      "english": "erythrocyte",
+      "definition": "A red blood cell."
+    },
+    "neuron": {
+      "label": "ニューロン",
+      "aliases": [
+        "神経細胞"
+      ],
+      "english": "neuron",
+      "definition": "A nerve cell."
+    },
+    "t_cell": {
+      "label": "T細胞",
+      "aliases": [],
+      "english": "T cell",
+      "definition": "A T lymphocyte."
+    },
+    "e_coli": {
+      "label": "Escherichia coli",
+      "aliases": [],
+      "english": "Escherichia coli",
+      "definition": "The organism Escherichia coli, without a specified strain."
+    },
+    "s_aureus": {
+      "label": "Staphylococcus aureus",
+      "aliases": [],
+      "english": "Staphylococcus aureus",
+      "definition": "The organism Staphylococcus aureus, without a specified strain."
+    }
+  },
+  "qualifiers": {
+    "left": {
+      "label": "左側",
+      "english": "left",
+      "definition": "Left side only."
+    },
+    "right": {
+      "label": "右側",
+      "english": "right",
+      "definition": "Right side only."
+    },
+    "unilateral": {
+      "label": "片側",
+      "english": "unilateral",
+      "definition": "One side, unspecified."
+    },
+    "bilateral": {
+      "label": "両側",
+      "english": "bilateral",
+      "definition": "Both sides."
+    },
+    "suspected": {
+      "label": "疑い",
+      "english": "suspected",
+      "definition": "Suspected, without confirmation."
+    },
+    "confirmed": {
+      "label": "確定診断",
+      "english": "confirmed",
+      "definition": "Recorded as confirmed."
+    },
+    "ruled_out": {
+      "label": "否定された診断",
+      "english": "ruled out",
+      "definition": "Recorded as ruled out."
+    },
+    "reported": {
+      "label": "訴えあり",
+      "english": "reported",
+      "definition": "The symptom is reported."
+    },
+    "denied": {
+      "label": "本人が否定",
+      "english": "denied",
+      "definition": "The symptom is denied."
+    },
+    "planned": {
+      "label": "実施予定",
+      "english": "planned",
+      "definition": "Planned. Completion is unspecified."
+    },
+    "performed": {
+      "label": "実施済み",
+      "english": "performed",
+      "definition": "Recorded as performed."
+    },
+    "prescribed": {
+      "label": "処方済み",
+      "english": "prescribed",
+      "definition": "Prescribed. Administration is unspecified."
+    },
+    "administered": {
+      "label": "投与済み",
+      "english": "administered",
+      "definition": "Recorded as given."
+    },
+    "requested": {
+      "label": "依頼済み",
+      "english": "requested",
+      "definition": "Requested. Delivery is unspecified."
+    },
+    "delivered": {
+      "label": "納品済み",
+      "english": "delivered",
+      "definition": "Recorded as delivered."
+    },
+    "previous": {
+      "label": "以前",
+      "english": "previous care",
+      "definition": "Earlier care setting."
+    },
+    "current": {
+      "label": "現在",
+      "english": "current care",
+      "definition": "Current care setting."
+    },
+    "detected": {
+      "label": "培養で検出",
+      "english": "culture positive for",
+      "definition": "Detected in a culture."
+    },
+    "undetected": {
+      "label": "培養で検出されず",
+      "english": "culture negative for",
+      "definition": "Not detected in a culture."
+    },
+    "not_known": {
+      "label": "患者は知らない",
+      "english": "patient does not know",
+      "definition": "The patient does not know."
+    },
+    "no_recall": {
+      "label": "患者は思い出せない",
+      "english": "patient cannot recall",
+      "definition": "The patient cannot remember."
+    },
+    "not_recorded": {
+      "label": "記録なし",
+      "english": "not recorded",
+      "definition": "No entry was recorded."
+    }
+  },
+  "masterSha256": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"
+}

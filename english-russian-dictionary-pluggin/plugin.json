@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Russian Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "ru",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Russian Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "Анатомия"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "Патология"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "Наблюдение"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "Вмешательство"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "Вещество"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "Технология"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "Контекст"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "Биологический объект"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "Логика и связи"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "Доказательства и происхождение данных"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "ru": "../omep_dictionary/packs/ru.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

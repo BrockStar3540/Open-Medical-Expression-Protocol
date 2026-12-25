@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rdactor · Local image redaction | OMEP</title>
+<link rel="stylesheet" href="review.css"><link rel="icon" href="data:,">
+<script defer src="local-image-review.js"></script><script defer src="open.js"></script>
+</head>
+<body><header><span class="logo"><span aria-hidden="true">▰</span> Rdactor</span><span>OMEP &nbsp; / &nbsp; Rdactor</span></header>
+<main>
+<section class="start">
+<div><p class="eyebrow">Free · On this device</p><h1>Hide details on a bill image</h1>
+<p>Select a photo or scan. Cover private details, then save a separate PNG. Your original stays unchanged.</p></div>
+<div class="pick">
+<label for="choose">Choose an image</label><input type="file" id="choose" accept=".jpg,.jpeg,.png,image/png,image/jpeg">
+<small>PNG or JPEG · Up to 8 megapixels, 4,096 px per side and 32 MiB</small>
+<button id="openImageReview" hidden>Open image</button>
+<p id="imageReviewNotice" role="alert" hidden></p>
+</div></section>
+<section id="imageReview" hidden>
+<div class="row"><h2 id="imageReviewTitle" tabindex="-1">Review your copy</h2><button class="secondary" id="closeImageReview">Clear image</button></div>
+<p id="imageReviewStatus" role="status" aria-live="polite"></p>
+<div class="desk"><div><div class="art"><canvas id="billMaskCanvas" aria-label="Draw rectangular masks on the image or use the position controls"></canvas></div>
+<p class="tip">Drag across the image to cover a detail. Check names, dates, addresses, account numbers, barcodes and handwritten notes.</p></div>
+<aside>
+<h3>Find text</h3><p>Detect lines of English text locally. Select a line to cover it. Detection can miss details.</p>
+<div class="controls"><button id="findImageText">Find text</button><button id="undoImageMask" class="secondary" disabled>Undo mask</button></div>
+<ul id="imageTextSuggestions" hidden></ul>
+<details><summary>Enter mask position</summary><p>Use percentages measured from the top left.</p>
+<div class="pos"><label>Left %<input id="maskLeft" type="number" min="0" max="99.99" step="any" required></label>
+<label>Top %<input id="maskTop" type="number" min="0" max="99.99" step="any" required></label>
+<label>Width %<input id="maskWidth" type="number" min="0.01" max="100" step="any" required></label>
+<label>Height %<input id="maskHeight" type="number" min="0.01" max="100" step="any" required></label></div>
+<button class="secondary" id="addCoordinateMask">Add mask</button></details>
+<p id="nativeImageExportNote" hidden>Saving is unavailable in this app.</p>
+<div id="maskedImageExport" hidden>
+<h3>Save a masked copy</h3>
+<label class="approve"><input id="confirmImageMasks" type="checkbox">I reviewed the entire image and the areas I covered.</label>
+<p id="maskedImageExportHint">This copy may still contain sensitive information. Check where you save it.</p>
+<button id="downloadMaskedImage" disabled>Save masked PNG</button></div>
+</aside></div></section>
+<footer><span>Private developer preview · Use fictional examples for testing.</span><span><a href="/source.zip" download>Source code</a> · <a href="/license.txt">License</a> · <a href="/ocr-engine/7.0.0/NOTICE.txt">OCR credits</a></span></footer>
+</main></body></html>

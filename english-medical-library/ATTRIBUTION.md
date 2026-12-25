@@ -1,0 +1,26 @@
+# Publisher credits and terms
+
+OMEP is designed by Carl B. Brock, BrockStar Media Corp (2026). This credit identifies the software and the selection work. The originating projects below created and maintain their own terms. No affiliation or endorsement is implied.
+
+| Source | Publisher or contributors | Edition | Names | License and evidence |
+|---|---|---|---:|---|
+| MONDO | [Mondo Disease Ontology Consortium and contributors](https://github.com/monarch-initiative/mondo/releases/tag/v2026-12-01) | 2026-12-01 | 31,828 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://obofoundry.org/ontology/mondo.html) |
+| UBERON | [Uberon contributors](https://obophenotype.github.io/uberon/) | 2026-11-05 basic | 15,047 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [terms](https://obofoundry.org/ontology/uberon.html) |
+| CL | [Cell Ontology Consortium and contributors](https://obophenotype.github.io/cell-ontology/) | 2026-11-13 basic | 3,689 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://obofoundry.org/ontology/cl.html) |
+| DOID | [Human Disease Ontology, Disease Ontology team](https://disease-ontology.org/) | 2026-11-30 | 12,468 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [terms](https://obofoundry.org/ontology/doid.html) |
+| SYMP | [Symptom Ontology, Disease Ontology team](https://github.com/DiseaseOntology/SymptomOntology) | 2026-07-30 | 895 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [terms](https://obofoundry.org/ontology/symp.html) |
+| MAXO | [Medical Action Ontology, MAxO contributors](https://github.com/monarch-initiative/MAxO) | 2026-01-15 | 1,930 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://obofoundry.org/ontology/maxo.html) |
+| CHEBI | [Chemical Entities of Biological Interest (ChEBI), EMBL-EBI](https://www.ebi.ac.uk/chebi/) | 258 | 218,939 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://www.ebi.ac.uk/chebi/about/) |
+| GO | [Gene Ontology Consortium](https://geneontology.org/) | 2026-07-26 | 38,092 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [terms](https://geneontology.org/docs/go-citation-policy/) |
+| PATO | [Phenotype And Trait Ontology contributors](https://github.com/pato-ontology/pato) | 2026-10-01 | 1,943 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [terms](https://obofoundry.org/ontology/pato.html) |
+| NCBITaxon | [NCBI Taxonomy contributors and OBO NCBITaxon maintainers](https://github.com/obophenotype/ncbitaxon) | 2026-11-09 taxslim | 31,829 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [terms](https://obofoundry.org/ontology/ncbitaxon.html) |
+| HGNC | [HUGO Gene Nomenclature Committee (HGNC)](https://www.genenames.org/) | Complete set retrieved 2026-12-19 | 45,597 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [terms](https://www.genenames.org/about/license/) |
+| UNII | [US FDA, Global Substance Registration System via openFDA](https://open.fda.gov/apis/other/substance/) | 2026-12-16 | 171,863 | [Public domain / CC0](https://creativecommons.org/publicdomain/zero/1.0/) · [terms](https://open.fda.gov/data/unii/) |
+
+Each name file under `packs/` contains only identifier and preferred name pairs selected from the indicated upstream release. The pack converts the format to UTF-8 JSON Lines, sorts by ID and selects a subset against a fixed inventory. Text and identifiers in the selected pairs are unchanged. It excludes aliases, definitions, logical rules, crosswalks, commercial code sets, patient records, inferred equivalences, translations and local analysis. The HGNC file uses approved names. The openFDA file uses the standard name of the single display entry. No FDA endorsement, assessment of safety, approval, or medical recommendation follows from an identifier. [openFDA terms](https://open.fda.gov/terms/) and [license](https://open.fda.gov/license/).
+
+Retain this notice and the per-file manifest when redistributing. Attribute the original creators, supply the applicable license and material links, preserve source notices, indicate modifications and avoid implying endorsement. The license links above lead to the terms and disclaimer of warranties for each source. Copyright in original data remains with the respective creators where applicable. These data are provided as is, without warranties. The MIT license on OMEP code does not replace those terms.
+
+Gene Ontology data © Gene Ontology Consortium, release 2026-07-26. [GO resource citation and license](https://geneontology.org/docs/go-citation-policy/) and [GO publication list](https://geneontology.org/docs/go-citation-policy/#citing-the-gene-ontology). For ChEBI also see [EMBL-EBI terms](https://www.ebi.ac.uk/about/terms-of-use/). For taxonomy see [NCBI policies](https://www.ncbi.nlm.nih.gov/home/about/policies/). The underlying taxonomy and the OBO conversion are distinct resources. NCBI and other providers may contain contributed material. The review here is limited to the fields selected.
+
+The manifest provides the original download address and SHA-256 of every input, plus the output file and SHA-256. Some upstream URLs point to changing editions. Compare the digest before treating any fresh download as the same release.

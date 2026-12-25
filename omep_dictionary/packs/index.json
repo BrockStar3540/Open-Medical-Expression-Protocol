@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "master": "en",
+  "profile": "omep/ten-1",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "sha256": {
+    "en": "92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35",
+    "la": "48fa5e43a100d3b9ebae507824b16980c116b1742499b797565850929550ff2e",
+    "es": "86951f8d8bd6499d2c6848f4ba481d5527aa2138d91deb284a7dbe1cff702889",
+    "fr": "7376048cec7a18d23fbdd827a930853c8c5ab4279404c7ab191637c02ff6a51d",
+    "it": "55344e8c24d4928470a0a70bee7b6764786b72f850c895372eafac26557a2198",
+    "pt": "7bfa06cb42998ae0109d2e342aac5834a0ff127f53f991ed1d31c9aa3453f271",
+    "de": "29288a9869be1f573006b87e0daeb4ced75030882d1b3f00ea5ed839102ee0b2",
+    "ru": "4fd8852f34dc4b81cde6f07efff2ad3d6ff94cb12c4bc47f69ddb8b077027445",
+    "el": "37bccd05b552f829c705ba0e4c9e95d8004d96b9dff2bf80dd2be7bf4070fe7a",
+    "zh": "3a38892e8528cd6396b743591b635bae84d436472d870a7df63313e84a8c9e01",
+    "ja": "a423c0fd375f74810bd0726f47c69decec573cd0e321320477567fb5a25684eb",
+    "ar": "dc99b4118ec515b7299bbe92d8b1fcb72e8fd0d1f8a3e54f354a5f059d6fc0f8",
+    "hi": "9a454e157f82c27841a7dd06c63800dff12a51e2623b81a27d75a2f7995fad4a",
+    "ko": "94684579c41624e1a189a7fe042efd0bd22b976a3b78c7ff8eec0934f3a30a25",
+    "sw": "cd8de67cb411ae97d194745716184f4bac92de3628de30d7e23f44616a6b8c73",
+    "tr": "37bb5e08e4664f27f082c48493678b52452fd88d66dea7ceb9d9771e00d1abf1",
+    "id": "d82e8195573b64f49aa0a08de57f0aafc36280566389d0e04ae4d3c36f71316e",
+    "ta": "7cc9bf49c0c38c832dda7e9163ab0cf53309fb112528290b4655c18c1c6934e5"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Medical Expression Protocol · omep/ten-1 input record",
+  "description": "Validate structure first. Use the matching English master for vocabulary, owner, predicate and endpoint checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["origin", "items", "links"],
+  "properties": {
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "release", "id"],
+      "properties": {
+        "source": { "$ref": "#/$defs/token" },
+        "release": { "$ref": "#/$defs/token" },
+        "id": { "$ref": "#/$defs/token" }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "concept"],
+        "properties": {
+          "id": { "$ref": "#/$defs/token" },
+          "concept": { "$ref": "#/$defs/token" },
+          "qualifier": {
+            "anyOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }]
+          }
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "maxItems": 128,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject", "predicate", "target"],
+        "properties": {
+          "subject": { "$ref": "#/$defs/token" },
+          "predicate": {
+            "enum": [
+              "located_at",
+              "uses_device",
+              "care_setting",
+              "involves_substance",
+              "observed_in"
+            ]
+          },
+          "target": { "$ref": "#/$defs/token" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "token": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 48,
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "not": { "pattern": "[^A-Za-z0-9_-]" }
+    }
+  }
+}

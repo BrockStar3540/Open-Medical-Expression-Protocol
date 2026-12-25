@@ -1,0 +1,3 @@
+{"source":"en","target":"es","items":[{"id":"symptom","text":"headache"},{"id":"finding","concept":"asthma","qualifier":"suspected"}]}
+{"source":"en","target":"zh","items":[{"id":"first","text":"suspected: asthma"},{"id":"second","text":"confirmed: pneumonia"}]}
+{"source":"en","target":"es","items":[{"id":"unsupported","text":"headache and a detail outside the catalog"}]}

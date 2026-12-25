@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Swahili Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "sw",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Swahili Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "Anatomia"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "Patholojia"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "Uchunguzi"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "Hatua ya kitabibu"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "Dutu"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "Teknolojia"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "Muktadha"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "Kiumbe au kitengo cha kibayolojia"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "Mantiki na mahusiano"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "Ushahidi na chanzo"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "sw": "../omep_dictionary/packs/sw.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

@@ -1,0 +1,12 @@
+Open Medical Expression Protocol (OMEP)
+Designed by Carl B. Brock, BrockStar Media Corp. (2026)
+https://www.BrockStarMedia.com/  ·  https://github.com/BrockStar3540/Open-Medical-Expression-Protocol
+
+The Python library search tools and Rdactor application are licensed under GNU AGPL version
+3 only with the additional permission in LICENSES/application-exception.txt.
+The dictionary SDKs, language plugins and original teaching packs retain MIT
+terms in LICENSES/MIT.txt. Earlier MIT grants remain in effect.
+The English Medical Library retains its individual publisher terms.
+The OCR runtime and model retain the notices under rdactor/ocr-engine/.
+See LICENSING.md for the full component map. Commercial services are separate.
+No publisher endorsement, medical validation or right to use a brand is implied.

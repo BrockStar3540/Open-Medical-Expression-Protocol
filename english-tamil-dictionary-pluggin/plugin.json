@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Tamil Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "ta",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Tamil Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "உடற்கூறியல்"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "நோயியல்"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "கவனிப்பு"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "மருத்துவத் தலையீடு"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "பொருள்"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "தொழில்நுட்பம்"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "சூழல்"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "உயிரியல் அலகு"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "தர்க்கமும் உறவுகளும்"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "சான்றும் மூலமும்"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "ta": "../omep_dictionary/packs/ta.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

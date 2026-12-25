@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Indonesian Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "id",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Indonesian Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "Anatomi"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "Patologi"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "Pengamatan"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "Intervensi"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "Zat"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "Teknologi"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "Konteks"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "Entitas biologis"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "Logika dan hubungan"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "Bukti dan asal data"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "id": "../omep_dictionary/packs/id.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

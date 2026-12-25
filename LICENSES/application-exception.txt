@@ -1,0 +1,26 @@
+OMEP application permission under GNU AGPL version 3, section 7
+Copyright (c) 2026 Carl B. Brock, BrockStar Media Corp.
+
+For the portions of the OMEP Python bot and Rdactor licensed by the
+copyright holders under AGPL-3.0-only with this permission, the holders
+grant this additional permission.
+
+You may develop, run, distribute and provide network access to independent
+applications and plugins under terms of your choosing, including proprietary
+terms, when they interoperate with these programs solely through the
+documented interfaces. Those interfaces include the command line, Python
+entry points, local browser integration, SDKs, published APIs, plugin
+manifests, and the OMEP T1–T10 request, response and evidence formats.
+
+An independent application may bundle unmodified copies of the programs as
+separate components. The same permission applies to shells produced with
+the official OMEP integration tools. Comply with the license of each
+bundled component, including the corresponding source obligations for
+covered programs. Interoperability does not by itself subject the independent
+application to the AGPL.
+
+This permission does not cover code copied or adapted from a covered
+program into the application. Changes to the covered programs remain
+governed by the AGPL, including section 13 where applicable. Section 7
+allows removal of this permission. It conveys no license to third-party
+content, trademarks, paid services or proprietary modules.

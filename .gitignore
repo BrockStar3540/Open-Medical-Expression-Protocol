@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+node_modules/
+*.tgz
+.DS_Store
+.env
+
+# External dictionary editions and private review work
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.zip
+/local-data/
+
+# Local assignments can include licensed English controls.
+/draft.json
+/english-*-pluggin/draft.json
+/assignments/

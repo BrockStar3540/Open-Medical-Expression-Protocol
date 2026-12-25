@@ -1,0 +1,68 @@
+{
+  "name": "OMEP English/Italian Plugin",
+  "version": "0.1.0",
+  "master": "en",
+  "language": "it",
+  "about": {
+    "project": "OMEP Dictionary",
+    "plugin": "OMEP English/Italian Plugin",
+    "architecture": "The Open Medical Expression Protocol (OMEP)",
+    "credit": "Designed by Carl B. Brock, BrockStar Media Corp (2026).",
+    "website": "https://www.BrockStarMedia.com",
+    "github": "https://github.com/BrockStar3540",
+    "message": "Visit us for updates or more medical software solutions."
+  },
+  "profile": "omep/ten-1",
+  "categories": {
+    "T1": {
+      "english": "Anatomy",
+      "title": "Anatomia"
+    },
+    "T2": {
+      "english": "Pathology",
+      "title": "Patologia"
+    },
+    "T3": {
+      "english": "Observation",
+      "title": "Osservazione"
+    },
+    "T4": {
+      "english": "Intervention",
+      "title": "Intervento"
+    },
+    "T5": {
+      "english": "Substance",
+      "title": "Sostanza"
+    },
+    "T6": {
+      "english": "Technology",
+      "title": "Tecnologia"
+    },
+    "T7": {
+      "english": "Context",
+      "title": "Contesto"
+    },
+    "T8": {
+      "english": "Biological entity",
+      "title": "Entità biologica"
+    },
+    "T9": {
+      "english": "Logic and relationships",
+      "title": "Logica e relazioni"
+    },
+    "T10": {
+      "english": "Evidence and provenance",
+      "title": "Evidenze e provenienza"
+    }
+  },
+  "packs": {
+    "en": "../omep_dictionary/packs/en.json",
+    "it": "../omep_dictionary/packs/it.json"
+  },
+  "entrypoints": {
+    "python": "./plugin.py",
+    "javascript": "./index.mjs"
+  },
+  "reviewRequired": true,
+  "allowAutomaticUse": false
+}

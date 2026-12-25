@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMEP English Medical Dictionary | Open Medical Expression Protocol</title>
+<meta name="description" content="Try 29 English medical terms offline. Compare suspected and confirmed findings, inspect their source evidence and explore the OMEP Dictionary teaching vocabulary.">
+<link rel="icon" href="@@ICON@@">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f6;color:#0a2940;font:16px/1.5 system-ui,-apple-system,sans-serif}header{background:white;border-bottom:1px solid #d6e4e2}
+header>div,main,footer{max-width:1160px;margin:auto;padding:0 32px}header>div,.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header img{width:214px;max-width:52%;height:70px}header span{font-weight:600;font-size:13px;color:#486171}
+a,.accent{color:#006861}a{font-weight:600;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font:normal clamp(30px,4.5vw,48px)/1.12 Georgia,serif;letter-spacing:-1.5px}
+.hero{margin:28px 0 22px;padding:28px 32px 24px;border-radius:17px;background:#0a2940;color:white}
+.hero p{color:#c5d8df;font-size:14px;margin-top:8px}.mode{display:inline-flex;color:#7ff2d3;border:1px solid #437378;border-radius:40px;padding:6px 12px;font-size:12px;font-weight:600;white-space:nowrap}
+form{display:flex;align-items:stretch;gap:8px;margin:22px 0 12px}input,button,select{font:inherit;color:inherit;background:white;border:1px solid #d0dfdf;border-radius:9px;padding:11px 14px;min-width:0}
+input{flex:1;font-size:17px;background:white;color:#0a2940}select{max-width:100%;color:#0a2940;font-size:15px}button{cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid #dd9218;outline-offset:2px}
+form button{background:#62e5c3;color:#0a2940;border:none;padding:12px 26px}form button:hover{background:#adf9e4}
+.chips{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:13px}.chips button{padding:4px 10px;border:1px solid #486477;background:#12374f;color:white}.chips button:hover{border-color:#62e5c3}
+.grid{display:grid;grid-template-columns:minmax(240px,32%) minmax(0,1fr);gap:18px;align-items:start}
+section,article{background:#fff;border-radius:15px;border:1px solid #d6e3e4;min-width:0}
+section{overflow:hidden}section .row{padding:16px 17px;border-bottom:1px solid #dde8e7}section .row button{padding:2px 6px;font-size:12px}
+#count,.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#00756e;font-weight:750}
+#hits{max-height:464px;overflow:auto}.hit{width:100%;display:block;text-align:left;border:0;border-bottom:1px solid #e1e9e9;padding:12px 18px;border-radius:0;line-height:1.35;overflow-wrap:anywhere}
+.hit:focus-visible{outline-offset:-4px}.hit:hover{background:#f3faf9}.hit[aria-pressed=true]{background:#ddf7ef;box-shadow:inset 4px 0 #00756e}
+.hit small{display:block;font-size:12px;color:#496475;font-weight:500;margin-top:4px}
+article{padding:26px 30px;overflow-wrap:anywhere}article h2{font:normal clamp(29px,4vw,40px)/1.2 Georgia,serif;letter-spacing:-.6px;margin:10px 0}
+.lead{font-size:18px;line-height:1.6;margin-bottom:14px}.eyebrow{display:block;margin-bottom:6px}
+.group{margin:17px 0 0;padding-top:15px;border-top:1px solid #dbe9e7}.group p{margin:5px 0 10px}
+.hint,footer{font-size:13px;color:#4c6675}.callout{background:#edf9f6;padding:14px 16px;margin:14px 0 6px;border-radius:10px;border-left:3px solid #00756e}
+.warn{background:#fff5df;color:#754800;padding:10px 14px;border-radius:8px;margin:14px 0 5px;font-size:14px}
+#detail select{font-size:15px;font-weight:600;min-width:190px;padding:8px 10px}
+details{margin:16px 0 0}summary{font-weight:600;font-size:14px;color:#00756e;cursor:pointer}
+pre{white-space:pre-wrap;font-size:12px;background:#f1f6f6;padding:14px;max-height:380px;overflow:auto}
+footer{padding-top:22px;padding-bottom:32px}footer p{margin-bottom:10px}
+[hidden]{display:none!important}
+@media(max-width:740px){header>div,main,footer{padding-left:14px;padding-right:14px}header img{height:58px}header span{font-size:11px;text-align:right}.hero{margin:14px 0;padding:18px}.hero .row{display:block}.mode{margin-top:10px;padding:3px 8px}form{flex-wrap:wrap;gap:6px;margin-top:14px}input{flex:1 1 100%}form button,form select{flex:auto;padding:10px}.grid{grid-template-columns:minmax(0,1fr);gap:13px}#hits{max-height:164px}article{padding:20px}.hit{padding:10px 14px}.lead{font-size:17px}}
+</style></head>
+<body>
+<header><div><img src="@@LOGO@@" alt="OMEP · Open Medical Expression Protocol"><span>OMEP Dictionary &nbsp; / &nbsp; Developer preview</span></div></header>
+<main>
+<div class="hero">
+<div class="row"><h1>English medical dictionary</h1><span class="mode" id="edition">Loading English plugin</span></div>
+<p id="instructions">Find a term, then see how changing one qualifier affects its meaning.</p>
+<form id="finder"><input type="search" id="query" aria-label="Medical term or source ID" placeholder="Search a term, alias or definition" maxlength="240" autocomplete="off"><select id="mode" aria-label="Search mode" hidden><option value="prefix">Name starts with</option><option value="exact">Exact name</option><option value="symbol">Gene symbol</option><option value="definition">Definition words</option><option value="context">Review context</option><option value="chemical_text">Chemical wording</option><option value="id">Source ID</option></select><button>Search</button></form>
+<div class="chips" id="quick"><span>Try</span></div>
+</div>
+<div class="grid">
+<section aria-label="Search results"><div class="row"><span id="count" aria-live="polite"></span><div id="pages"></div></div><div id="hits"></div></section>
+<article id="detail" aria-live="polite"></article>
+</div>
+<footer><p>For terminology review. A match cannot confirm a diagnosis, treatment or translation. Use sample terms and keep patient details out of searches.</p>
+Designed by Carl B. Brock, <a href="https://www.BrockStarMedia.com/">BrockStar Media Corp.</a> (2026) &nbsp; · &nbsp; <a href="https://github.com/BrockStar3540">GitHub</a> &nbsp; · &nbsp; <a href="https://medcodeboss.com/">Med Code Boss</a> &nbsp; · &nbsp; <a href="https://medcodeboss.com/">Rdactor</a> &nbsp; · &nbsp; <a href="https://pdactor.com/">Pdactor</a></footer>
+</main>
+<script type="module">
+@@ENGINE@@
+const runtime=createTranslator(@@INDEX@@,{en:@@PACK@@}), en=runtime.catalog("en");
+const $=id=>document.getElementById(id),detail=$("detail"),input=$("query"),mode=$("mode");
+const mainReader=location.pathname==="/dictionary" && location.hostname==="127.0.0.1" && location.protocol==="http:";
+const all=Object.entries(en.terms).sort((a,b)=>a[1].label.localeCompare(b[1].label,"en"));
+const tag=k=>en.categories[k]?k+" · "+en.categories[k]:"Category pending";
+function add(el,type,text,cls){const x=document.createElement(type);if(text!=null)x.textContent=text;if(cls)x.className=cls;el.append(x);return x}
+function button(el,name,fn,cls){let b=add(el,"button",name,cls);b.type="button";b.onclick=fn;return b}
+function group(name){const el=add(detail,"div",null,"group");add(el,"div",name,"eyebrow");return el}
+function jsonPanel(result){const d=add(detail,"details");add(d,"summary","Inspect plugin output · JSON");add(d,"pre",JSON.stringify(result,null,2))}
+function msg(head,desc){detail.replaceChildren();add(detail,"h2",head);add(detail,"p",desc,"hint")}
+function selectHit(hit){for(const btn of $("hits").children)btn.setAttribute("aria-pressed",String(btn===hit))}
+function localTerm(key,qual=""){
+ const active=document.activeElement?.matches("#detail select");
+ const item=en.terms[key];detail.replaceChildren();
+ add(detail,"span",tag(item.category),"eyebrow");add(detail,"h2",item.label);
+ add(detail,"p",item.definition,"lead");if(item.aliases.length)add(detail,"p","Also indexed as "+item.aliases.join(", "),"hint");
+ const g=group("T9 · Logic and relationships");
+ if(item.allowed.length){
+   const sel=add(g,"select");sel.setAttribute("aria-label","Qualification");
+   sel.add(new Option("Unqualified",""));
+   for(const q of item.allowed)sel.add(new Option(en.qualifiers[q].label,q));
+   sel.value=qual;if(active)sel.focus({preventScroll:true});sel.onchange=()=>localTerm(key,sel.value);
+ }else add(g,"p","This practice entry has no qualification choices.");
+ const owner={id:"term1",concept:key};if(qual)owner.qualifier=qual;
+ const packet=runtime.translate({source:"en",target:"en",items:[owner]});
+ const box=add(g,"div",null,"callout");add(box,"strong",packet.text);
+ add(box,"p",qual?en.qualifiers[qual].definition:"The expression carries no added qualifier.");
+ add(box,"div","English control · "+item.definition,"hint");
+ const src=group("T10 · Evidence and provenance");add(src,"p","OMEP English practice pack "+en.version+" · demo:"+key,"hint");
+ add(src,"p","Unreviewed example. This offline edition contains "+all.length+" teaching entries.","hint");jsonPanel(packet)
+}
+const fold=s=>s.normalize("NFKD").replace(/\p{Mark}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]+/gu," ").trim();
+function demo(){
+ const q=fold(input.value);
+ const matches=all.map(([k,v])=>{
+ const names=[v.label,...v.aliases,k].map(fold);
+ const corpus=[...names,fold(v.definition),fold(tag(v.category))].join(" ");
+ const score=names.includes(q)?0:names.some(n=>n.startsWith(q))?1:corpus.includes(q)?2:q.split(" ").every(w=>corpus.includes(w))?3:9;
+ return {k,v,score}
+ }).filter(x=>x.score<9).sort((a,b)=>a.score-b.score);
+ $("count").textContent=matches.length+" "+(matches.length===1?"entry":"entries");
+ $("hits").replaceChildren();$("hits").scrollTop=0;
+ if(!matches.length){msg("No practice match","Try asthma, pain in the head or T5. A missing example says nothing about the full dictionary.");return}
+ for(const {k,v} of matches){const b=button($("hits"),v.label,()=>{selectHit(b);localTerm(k)},"hit");add(b,"small",tag(v.category))}
+ $("hits").firstChild.click()
+}
+async function ask(obj){
+ const response=await fetch("/request",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)});
+ if(!response.ok)throw Error();return response.json()
+}
+let ticket=0;
+async function showID(id){
+ const current=++ticket;
+ try{
+ const r=await ask({op:"entry",ref:id,language:"en"});
+ if(ticket!==current)return;
+ if(!r.englishControl){msg("Entry unavailable","Check the source ID and data edition.");return}
+ detail.replaceChildren();add(detail,"div",tag(r.categoryHint)+"  /  "+id,"eyebrow");
+ const w=r.definitionReview;
+ add(detail,"h2",w?.displayTitle||r.englishControl.text);add(detail,"p",w?.displayDefinition||r.englishControl.definition||"The source has no written definition.","lead");
+ if(r.status==="hold")add(detail,"p","Hold · "+r.reason.replaceAll("_"," "),"warn");
+ if(w){
+  const panel=add(detail,"div",null,"callout");
+  add(panel,"strong",w.wordingStatus==="needs_review"?"Wording review only":"Wording on hold");
+  if(w.classTrace){
+   add(panel,"p",w.classTrace.nodes.length>1?"The wording matches a broader class through "+(w.classTrace.nodes.length===2?"two":"three")+" recorded links.":"The wording matches a directly linked class.");
+   add(panel,"p",[id,...w.classTrace.nodes.map(n=>n.label+" ("+n.id+")")].join(" → "));
+   if(w.classAlias) add(panel,"p","Publisher’s exact class synonym · "+w.classAlias.text);
+   if(w.registryCheck){
+    const x=w.registryCheck;
+    add(panel,"p",x.route==="alternate"?"The original structure string could not be read. A second notation from the same source matched a registry record. The original warning stays visible.":"The class uses "+x.locant.phrase+" to describe position or ring size. A structure check supports this use.");
+    add(panel,"p",x.citations.map(c=>c.id+" · "+c.release).join(" / ")+" · Private wording review only. Stereochemistry remains on hold.");
+   }
+   if(w.independentRecord) add(panel,"p","Mixture wording only · "+w.independentRecord.id+" also describes a racemic mixture. Both structures stay on hold.");
+   add(panel,"p","Review evidence · "+w.classTrace.basis.map(x=>x.replaceAll("_"," ")).join(" · "),"hint");
+  }else if(w.wordingStatus==="needs_review")add(panel,"p","The opening matches the recorded class "+w.openingParents[0]+". Verify the full source text before reuse.");
+  if(w.reasons.length)add(panel,"p",w.reasons.map(x=>x.replaceAll("_"," ")).join(" · "));
+  add(panel,"p","Structure on hold · "+w.structureFlags.map(x=>x.replaceAll("_"," ")).join(" · "));
+  add(panel,"p","Source notation is available in the original English control below.","hint");
+ }
+ const card=r.englishSupport;
+ if(r.draftControl){
+  const note=add(detail,"div",null,"callout");
+  add(note,"strong","Provisional dictionary draft · "+tag(r.draftControl.category));
+  if(card.definitionSource)add(note,"p",r.draftControl.englishControl.definition+" ("+card.definitionSource+")")
+ }
+ if(card?.explanation)add(detail,"p",card.explanation);
+ if(card?.facts?.length||r.englishSummary?.facts?.length){
+ const facts=group("Source fields");for(const [k,v] of card?.facts||r.englishSummary.facts.map(x=>[x.field,x.value])){
+ const row=add(facts,"p");add(row,"strong",k+" · ");add(row,"span",v)}
+ }
+ if(card?.broaderTerm){const bt=card.broaderTerm;const g=group("Broader term · separate definition");add(g,"strong",bt.text);add(g,"p",bt.definition)}
+ const links=r.outgoing?.links||[];
+ if(links.length){const g=group("T9 · Relationships");for(const l of links.slice(0,6))add(g,"p",l.predicate.replaceAll("_"," ")+" → "+l.english+" ("+l.target+")")}
+ const src=group("T10 · Evidence and provenance");add(src,"p",[r.evidence.publisher.authority,r.evidence.edition].filter(Boolean).join(" · "),"hint");
+ add(src,"p","Review required. Original controls are preserved.","hint");jsonPanel(r)
+ }catch{if(current===ticket)msg("Reader unavailable","Keep the English reader running and try again.")}
+}
+async function lookup(offset=0){
+ if(!mainReader){demo();return}
+ const q=input.value.trim(),current=++ticket;
+ $("hits").replaceChildren();$("pages").replaceChildren();$("count").textContent="Search";
+ if(!q){msg("Enter a term","Choose a sample or search the English edition.");return}
+ if(mode.value==="id"){$("count").textContent="Source ID";add($("hits"),"div",q,"hit");return showID(q)}
+ msg("Searching…","Reading the local English index.");
+ try{
+ let r=await ask({op:"find",term:q,mode:mode.value,limit:20,offset});
+ if(current!==ticket)return;
+ if(!r.matches?.length){msg("No matches","Try a different search mode or a shorter phrase.");return}
+ $("count").textContent="Results "+(offset+1)+"–"+(offset+r.matches.length);
+ if(offset)button($("pages"),"Previous",()=>lookup(offset-20));
+ if(r.more)button($("pages"),"Next",()=>lookup(offset+20));
+ for(const x of r.matches){
+  const b=button($("hits"),x.english,()=>{selectHit(b);showID(x.id)},"hit");
+  add(b,"small",x.id+" · "+tag(x.categoryHint))
+ }
+ $("hits").scrollTop=0;
+ if(r.matches.length===1&&!r.more&&!offset&&r.status!=="hold")$("hits").firstChild.click();
+ else msg("Select the intended record","Several sources can use the same words. Select a record to check its meaning and evidence.")
+ }catch{if(ticket===current)msg("Search unavailable","Check that the local reader is running.")}
+}
+function sample(label,query,method){button($("quick"),label,()=>{input.value=query;mode.value=method||"prefix";lookup()})}
+$("finder").onsubmit=e=>{e.preventDefault();lookup()};
+if(mainReader){
+ try{
+ const m=await ask({op:"metadata"});
+ if(!m.chemicalReview){mode.querySelector('option[value="chemical_text"]').remove()}
+ if(!m.supportVersion){mode.querySelector('option[value="context"]').remove()}
+ $("edition").textContent="Local English edition · "+(m.supportVersion||m.edition);
+ $("instructions").textContent=m.count.toLocaleString("en-US")+" scientific records · "+m.references.toLocaleString("en-US")+" separate references. Select a result to check its source.";
+ mode.hidden=false;input.placeholder="Search the installed dictionary";
+ sample("Cast","cast","exact");sample("BRCA1","BRCA1","symbol");sample("DNA repair","GO:0006281","id");if(m.chemicalReview)sample("Wax ester","wax ester","chemical_text");if(m.supportVersion)sample("Ring finger proteins","ring finger proteins","context");
+ add($("quick"),"a","Full reader","").href="/";$("quick").lastChild.style.color="#96f4dc";
+ input.value="cast";mode.value="exact";lookup();
+ }catch{msg("Could not open the local reader","Check that the English edition is installed.")}
+}else{
+ document.querySelector("h1").textContent="English practice dictionary";
+ document.title="English practice dictionary | OMEP";
+ $("instructions").textContent="Try a term and change its qualifier. For all 574,120 IDs, open Open-Dictionary.command in the full OMEP download.";
+ $("edition").textContent=all.length+" practice entries · Offline";
+ for(const word of ["asthma","headache","insulin","neuron"])sample(word,word);
+ sample("All entries","");
+ input.oninput=demo;demo()
+}
+</script>
+</body></html>

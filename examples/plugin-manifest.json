@@ -1,0 +1,12 @@
+{
+  "schema": "omep-extension-1",
+  "capability": "illustrate-label",
+  "version": "1.0.0",
+  "intent": "display-only",
+  "confirmation": "explicit per call",
+  "allowedFields": ["id"],
+  "allowedIds": ["demo:headache"],
+  "transport": "in-process",
+  "provenance": "fictional teaching fixture",
+  "errors": ["not_enabled", "outside_scope", "unsupported_version"]
+}

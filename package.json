@@ -1,0 +1,51 @@
+{
+  "name": "@brockstar3540/omep-dictionary",
+  "version": "0.1.0",
+  "description": "OMEP Dictionary SDK for exchanging structured medical terminology, qualifiers and source evidence in Python and JavaScript. Includes offline teaching packs for developer evaluation.",
+  "type": "module",
+  "author": "Carl B. Brock, BrockStar Media Corp. (https://www.BrockStarMedia.com)",
+  "homepage": "https://openmedicalexpressionprotocol.com/",
+  "license": "MIT",
+  "main": "./js/index.mjs",
+  "types": "./js/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./js/index.d.mts",
+      "default": "./js/index.mjs"
+    },
+    "./browser": {
+      "types": "./js/browser.d.mts",
+      "default": "./js/browser.mjs"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "js",
+    "omep_dictionary/packs/*.json",
+    "LICENSES/MIT.txt",
+    "NOTICE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/translate.test.mjs"
+  },
+  "keywords": [
+    "omep",
+    "medical-terminology",
+    "medical-dictionary",
+    "healthcare",
+    "health-informatics",
+    "clinical-informatics",
+    "structured-data",
+    "javascript",
+    "sdk",
+    "offline-first"
+  ],
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrockStar3540/Open-Medical-Expression-Protocol.git"
+  }
+}

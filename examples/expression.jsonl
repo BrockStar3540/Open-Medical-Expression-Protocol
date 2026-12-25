@@ -1,0 +1,1 @@
+{"origin":{"source":"example","release":"1","id":"sample"},"items":[{"id":"a","concept":"asthma","qualifier":"suspected"},{"id":"b","concept":"pneumonia","qualifier":"confirmed"},{"id":"p","concept":"pain","qualifier":"reported"},{"id":"k","concept":"knee","qualifier":"left"}],"links":[{"subject":"p","predicate":"located_at","target":"k"}]}

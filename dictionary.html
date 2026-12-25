@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OMEP English Medical Dictionary | Open Medical Expression Protocol</title>
+<meta name="description" content="Try 29 English medical terms offline. Compare suspected and confirmed findings, inspect their source evidence and explore the OMEP Dictionary teaching vocabulary.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRoZSBPcGVuIE1lZGljYWwgRXhwcmVzc2lvbiBQcm90b2NvbCI+PHRpdGxlPlRoZSBPcGVuIE1lZGljYWwgRXhwcmVzc2lvbiBQcm90b2NvbDwvdGl0bGU+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwQTI5NDAiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3IDcpIHNjYWxlKDAuMzkwNjI1KSI+PHBhdGggZD0iTTU0IDEzIEg0NiBDMjIgMTMgNSAzMSA1IDU1IFY3MCBDNSA4MyAxMSA5NSAyMCAxMDIgTDE3IDExOSBRMTYgMTI0IDIyIDEyMSBMNDYgMTA4IEg1NCBWODggSDQ2IEMzNCA4OCAyNiA4MCAyNiA2OCBWNTQgQzI2IDQyIDM0IDMzIDQ2IDMzIEg1NCBaIiBmaWxsPSIjNjJFNUMzIi8+PHBhdGggdHJhbnNmb3JtPSJyb3RhdGUoMTgwIDY0IDY0KSIgZD0iTTU0IDEzIEg0NiBDMjIgMTMgNSAzMSA1IDU1IFY3MCBDNSA4MyAxMSA5NSAyMCAxMDIgTDE3IDExOSBRMTYgMTI0IDIyIDEyMSBMNDYgMTA4IEg1NCBWODggSDQ2IEMzNCA4OCAyNiA4MCAyNiA2OCBWNTQgQzI2IDQyIDM0IDMzIDQ2IDMzIEg1NCBaIiBmaWxsPSIjRkZGRkZGIi8+PHBhdGggZmlsbD0iI0ZGQkM1NSIgZD0iTTY0IDQwIEM2OCA1MyA3NSA2MCA4OCA2NCBDNzUgNjggNjggNzUgNjQgODggQzYwIDc1IDUzIDY4IDQwIDY0IEM1MyA2MCA2MCA1MyA2NCA0MFoiLz48L2c+PC9zdmc+Cg==">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f6;color:#0a2940;font:16px/1.5 system-ui,-apple-system,sans-serif}header{background:white;border-bottom:1px solid #d6e4e2}
+header>div,main,footer{max-width:1160px;margin:auto;padding:0 32px}header>div,.row{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header img{width:214px;max-width:52%;height:70px}header span{font-weight:600;font-size:13px;color:#486171}
+a,.accent{color:#006861}a{font-weight:600;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font:normal clamp(30px,4.5vw,48px)/1.12 Georgia,serif;letter-spacing:-1.5px}
+.hero{margin:28px 0 22px;padding:28px 32px 24px;border-radius:17px;background:#0a2940;color:white}
+.hero p{color:#c5d8df;font-size:14px;margin-top:8px}.mode{display:inline-flex;color:#7ff2d3;border:1px solid #437378;border-radius:40px;padding:6px 12px;font-size:12px;font-weight:600;white-space:nowrap}
+form{display:flex;align-items:stretch;gap:8px;margin:22px 0 12px}input,button,select{font:inherit;color:inherit;background:white;border:1px solid #d0dfdf;border-radius:9px;padding:11px 14px;min-width:0}
+input{flex:1;font-size:17px;background:white;color:#0a2940}select{max-width:100%;color:#0a2940;font-size:15px}button{cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid #dd9218;outline-offset:2px}
+form button{background:#62e5c3;color:#0a2940;border:none;padding:12px 26px}form button:hover{background:#adf9e4}
+.chips{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:13px}.chips button{padding:4px 10px;border:1px solid #486477;background:#12374f;color:white}.chips button:hover{border-color:#62e5c3}
+.grid{display:grid;grid-template-columns:minmax(240px,32%) minmax(0,1fr);gap:18px;align-items:start}
+section,article{background:#fff;border-radius:15px;border:1px solid #d6e3e4;min-width:0}
+section{overflow:hidden}section .row{padding:16px 17px;border-bottom:1px solid #dde8e7}section .row button{padding:2px 6px;font-size:12px}
+#count,.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#00756e;font-weight:750}
+#hits{max-height:464px;overflow:auto}.hit{width:100%;display:block;text-align:left;border:0;border-bottom:1px solid #e1e9e9;padding:12px 18px;border-radius:0;line-height:1.35;overflow-wrap:anywhere}
+.hit:focus-visible{outline-offset:-4px}.hit:hover{background:#f3faf9}.hit[aria-pressed=true]{background:#ddf7ef;box-shadow:inset 4px 0 #00756e}
+.hit small{display:block;font-size:12px;color:#496475;font-weight:500;margin-top:4px}
+article{padding:26px 30px;overflow-wrap:anywhere}article h2{font:normal clamp(29px,4vw,40px)/1.2 Georgia,serif;letter-spacing:-.6px;margin:10px 0}
+.lead{font-size:18px;line-height:1.6;margin-bottom:14px}.eyebrow{display:block;margin-bottom:6px}
+.group{margin:17px 0 0;padding-top:15px;border-top:1px solid #dbe9e7}.group p{margin:5px 0 10px}
+.hint,footer{font-size:13px;color:#4c6675}.callout{background:#edf9f6;padding:14px 16px;margin:14px 0 6px;border-radius:10px;border-left:3px solid #00756e}
+.warn{background:#fff5df;color:#754800;padding:10px 14px;border-radius:8px;margin:14px 0 5px;font-size:14px}
+#detail select{font-size:15px;font-weight:600;min-width:190px;padding:8px 10px}
+details{margin:16px 0 0}summary{font-weight:600;font-size:14px;color:#00756e;cursor:pointer}
+pre{white-space:pre-wrap;font-size:12px;background:#f1f6f6;padding:14px;max-height:380px;overflow:auto}
+footer{padding-top:22px;padding-bottom:32px}footer p{margin-bottom:10px}
+[hidden]{display:none!important}
+@media(max-width:740px){header>div,main,footer{padding-left:14px;padding-right:14px}header img{height:58px}header span{font-size:11px;text-align:right}.hero{margin:14px 0;padding:18px}.hero .row{display:block}.mode{margin-top:10px;padding:3px 8px}form{flex-wrap:wrap;gap:6px;margin-top:14px}input{flex:1 1 100%}form button,form select{flex:auto;padding:10px}.grid{grid-template-columns:minmax(0,1fr);gap:13px}#hits{max-height:164px}article{padding:20px}.hit{padding:10px 14px}.lead{font-size:17px}}
+</style></head>
+<body>
+<header><div><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NjQiIGhlaWdodD0iMTI4IiB2aWV3Qm94PSIwIDAgNzY0IDEyOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgT3BlbiBNZWRpY2FsIEV4cHJlc3Npb24gUHJvdG9jb2wiPjx0aXRsZT5UaGUgT3BlbiBNZWRpY2FsIEV4cHJlc3Npb24gUHJvdG9jb2w8L3RpdGxlPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMCkgc2NhbGUoMSkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMCkgc2NhbGUoMS4wMDAwMDApIj48cGF0aCBkPSJNNTQgMTMgSDQ2IEMyMiAxMyA1IDMxIDUgNTUgVjcwIEM1IDgzIDExIDk1IDIwIDEwMiBMMTcgMTE5IFExNiAxMjQgMjIgMTIxIEw0NiAxMDggSDU0IFY4OCBINDYgQzM0IDg4IDI2IDgwIDI2IDY4IFY1NCBDMjYgNDIgMzQgMzMgNDYgMzMgSDU0IFoiIGZpbGw9IiMwMDc1NkUiLz48cGF0aCB0cmFuc2Zvcm09InJvdGF0ZSgxODAgNjQgNjQpIiBkPSJNNTQgMTMgSDQ2IEMyMiAxMyA1IDMxIDUgNTUgVjcwIEM1IDgzIDExIDk1IDIwIDEwMiBMMTcgMTE5IFExNiAxMjQgMjIgMTIxIEw0NiAxMDggSDU0IFY4OCBINDYgQzM0IDg4IDI2IDgwIDI2IDY4IFY1NCBDMjYgNDIgMzQgMzMgNDYgMzMgSDU0IFoiIGZpbGw9IiMwQTI5NDAiLz48cGF0aCBmaWxsPSIjRkZCQzU1IiBkPSJNNjQgNDAgQzY4IDUzIDc1IDYwIDg4IDY0IEM3NSA2OCA2OCA3NSA2NCA4OCBDNjAgNzUgNTMgNjggNDAgNjQgQzUzIDYwIDYwIDUzIDY0IDQwWiIvPjwvZz48ZyBmaWxsPSIjMEEyOTQwIiBhcmlhLWxhYmVsPSJPTUVQIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDcgOTgpIHNjYWxlKDAuMDk1MDAwIC0wLjA5NTAwMCkiPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDApIiBkPSJNMzM4IC0xNFEyMDYgLTE0IDEyOC4wIDU4LjVRNTAgMTMxIDUwIDI2NlY0MzRRNTAgNTY5IDEyOC4wIDY0MS41UTIwNiA3MTQgMzM4IDcxNFE0NzAgNzE0IDU0OC4wIDY0MS41UTYyNiA1NjkgNjI2IDQzNFYyNjZRNjI2IDEzMSA1NDguMCA1OC41UTQ3MCAtMTQgMzM4IC0xNFpNMzM4IDEwNFE0MTIgMTA0IDQ1My4wIDE0Ny4wUTQ5NCAxOTAgNDk0IDI2MlY0MzhRNDk0IDUxMCA0NTMuMCA1NTMuMFE0MTIgNTk2IDMzOCA1OTZRMjY1IDU5NiAyMjMuNSA1NTMuMFExODIgNTEwIDE4MiA0MzhWMjYyUTE4MiAxOTAgMjIzLjUgMTQ3LjBRMjY1IDEwNCAzMzggMTA0WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzMy45KSIgZD0iTTY2IDBWNzAwSDMxMUw0MzIgOTBINDUwTDU3MSA3MDBIODE2VjBINjg4VjYwM0g2NzBMNTUwIDBIMzMyTDIxMiA2MDNIMTk0VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ3My44KSIgZD0iTTY2IDBWNzAwSDUxNlY1ODBIMTk4VjQxM0g0ODhWMjkzSDE5OFYxMjBINTIyVjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTk4NS43KSIgZD0iTTY2IDBWNzAwSDM1NFE0MjAgNzAwIDQ3MC41IDY3My41UTUyMSA2NDcgNTQ5LjUgNTk5LjBRNTc4IDU1MSA1NzggNDg1VjQ3MVE1NzggNDA2IDU0OC41IDM1Ny41UTUxOSAzMDkgNDY4LjUgMjgyLjVRNDE4IDI1NiAzNTQgMjU2SDE5OFYwWk0xOTggMzc2SDM0MVEzODggMzc2IDQxNy4wIDQwMi4wUTQ0NiA0MjggNDQ2IDQ3M1Y0ODNRNDQ2IDUyOCA0MTcuMCA1NTQuMFEzODggNTgwIDM0MSA1ODBIMTk4WiIvPjwvZz48cmVjdCB4PSI0MjciIHk9IjIxIiB3aWR0aD0iMiIgaGVpZ2h0PSI4NiIgcng9IjAiIGZpbGw9IiMwMDc1NkUiLz48ZyBmaWxsPSIjMEEyOTQwIiBhcmlhLWxhYmVsPSJPcGVuIE1lZGljYWwiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ1MSA1Nykgc2NhbGUoMC4wMzUwMDAgLTAuMDM1MDAwKSI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCkiIGQ9Ik0zOTIgLTEyUTI5MCAtMTIgMjEyLjAgMzQuMFExMzQgODAgOTAuMCAxNjEuNVE0NiAyNDMgNDYgMzUwUTQ2IDQ1NyA5MC4wIDUzOC41UTEzNCA2MjAgMjEyLjAgNjY2LjBRMjkwIDcxMiAzOTIgNzEyUTQ5NSA3MTIgNTczLjAgNjY2LjBRNjUxIDYyMCA2OTQuNSA1MzguNVE3MzggNDU3IDczOCAzNTBRNzM4IDI0MyA2OTQuNSAxNjEuNVE2NTEgODAgNTczLjAgMzQuMFE0OTUgLTEyIDM5MiAtMTJaTTM5MiAxMDlRNDU2IDEwOSA1MDIuNSAxMzguNVE1NDkgMTY4IDU3NS4wIDIyMi4wUTYwMSAyNzYgNjAxIDM1MFE2MDEgNDI1IDU3NS4wIDQ3OC41UTU0OSA1MzIgNTAyLjUgNTYxLjBRNDU2IDU5MCAzOTIgNTkwUTMyOSA1OTAgMjgyLjAgNTYxLjBRMjM1IDUzMiAyMDkuMCA0NzguNVExODMgNDI1IDE4MyAzNTBRMTgzIDI3NiAyMDkuMCAyMjIuMFEyMzUgMTY4IDI4Mi4wIDEzOC41UTMyOSAxMDkgMzkyIDEwOVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NTUuNCkiIGQ9Ik02NiAtMjIwVjUwNEgxODZMMjAxIDQzNFEyMTcgNDU2IDIzOS4wIDQ3NC41UTI2MSA0OTMgMjkxLjUgNTA0LjVRMzIyIDUxNiAzNjMgNTE2UTQzNCA1MTYgNDg4LjAgNDgxLjBRNTQyIDQ0NiA1NzMuNSAzODYuNVE2MDUgMzI3IDYwNSAyNTFRNjA1IDE3NSA1NzMuMCAxMTUuNVE1NDEgNTYgNDg3LjAgMjIuMFE0MzMgLTEyIDM2NCAtMTJRMzA4IC0xMiAyNjcuNSA4LjVRMjI3IDI5IDIwMSA2NVYtMjIwWk0zMzIgMTA2UTM3MiAxMDYgNDAyLjUgMTI0LjBRNDMzIDE0MiA0NTAuMCAxNzUuMFE0NjcgMjA4IDQ2NyAyNTFRNDY3IDI5NCA0NTAuMCAzMjcuNVE0MzMgMzYxIDQwMi41IDM3OS41UTM3MiAzOTggMzMyIDM5OFEyOTMgMzk4IDI2Mi41IDM3OS41UTIzMiAzNjEgMjE0LjUgMzI4LjBRMTk3IDI5NSAxOTcgMjUyUTE5NyAyMDkgMjE0LjUgMTc1LjVRMjMyIDE0MiAyNjIuNSAxMjQuMFEyOTMgMTA2IDMzMiAxMDZaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM4MS45KSIgZD0iTTMwOCAtMTJRMjMyIC0xMiAxNzMuNSAyMC41UTExNSA1MyA4Mi41IDExMS41UTUwIDE3MCA1MCAyNDdRNTAgMzI2IDgyLjUgMzg2LjVRMTE1IDQ0NyAxNzMuMCA0ODEuNVEyMzEgNTE2IDMwOCA1MTZRMzgzIDUxNiA0MzkuMCA0ODMuMFE0OTUgNDUwIDUyNi4wIDM5NC4wUTU1NyAzMzggNTU3IDI2N1E1NTcgMjU3IDU1Ny4wIDI0NC41UTU1NyAyMzIgNTU1IDIxOUgxNDZWMzAxSDQyMVE0MTggMzUwIDM4Ni41IDM3OC4wUTM1NSA0MDYgMzA4IDQwNlEyNzQgNDA2IDI0NS4wIDM5MC41UTIxNiAzNzUgMTk5LjUgMzQzLjBRMTgzIDMxMSAxODMgMjYyVjIzM1ExODMgMTkyIDE5OC41IDE2MS41UTIxNCAxMzEgMjQyLjAgMTE0LjVRMjcwIDk4IDMwNyA5OFEzNDQgOTggMzY4LjUgMTE0LjBRMzkzIDEzMCA0MDUgMTU1SDU0M1E1MjkgMTA4IDQ5Ni4wIDcwLjBRNDYzIDMyIDQxNS4wIDEwLjBRMzY3IC0xMiAzMDggLTEyWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5NTUuMykiIGQ9Ik02NiAwVjUwNEgxODVMMTk1IDQyMlEyMTggNDY0IDI2MC41IDQ5MC4wUTMwMyA1MTYgMzYyIDUxNlE0MjUgNTE2IDQ2OC4wIDQ5MC4wUTUxMSA0NjQgNTMzLjUgNDE0LjBRNTU2IDM2NCA1NTYgMjkxVjBINDIyVjI3OFE0MjIgMzM4IDM5Ni41IDM3MC4wUTM3MSA0MDIgMzE4IDQwMlEyODQgNDAyIDI1Ny41IDM4Ni4wUTIzMSAzNzAgMjE2LjAgMzQwLjVRMjAxIDMxMSAyMDEgMjY5VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjc1MC4xKSIgZD0iTTY5IDBWNzAwSDIzMEw0NDQgMjYzTDY1NiA3MDBIODE3VjBINjgyVjQ3MEw0OTcgOThIMzkwTDIwNCA0NzBWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNjA3LjYpIiBkPSJNMzA4IC0xMlEyMzIgLTEyIDE3My41IDIwLjVRMTE1IDUzIDgyLjUgMTExLjVRNTAgMTcwIDUwIDI0N1E1MCAzMjYgODIuNSAzODYuNVExMTUgNDQ3IDE3My4wIDQ4MS41UTIzMSA1MTYgMzA4IDUxNlEzODMgNTE2IDQzOS4wIDQ4My4wUTQ5NSA0NTAgNTI2LjAgMzk0LjBRNTU3IDMzOCA1NTcgMjY3UTU1NyAyNTcgNTU3LjAgMjQ0LjVRNTU3IDIzMiA1NTUgMjE5SDE0NlYzMDFINDIxUTQxOCAzNTAgMzg2LjUgMzc4LjBRMzU1IDQwNiAzMDggNDA2UTI3NCA0MDYgMjQ1LjAgMzkwLjVRMjE2IDM3NSAxOTkuNSAzNDMuMFExODMgMzExIDE4MyAyNjJWMjMzUTE4MyAxOTIgMTk4LjUgMTYxLjVRMjE0IDEzMSAyNDIuMCAxMTQuNVEyNzAgOTggMzA3IDk4UTM0NCA5OCAzNjguNSAxMTQuMFEzOTMgMTMwIDQwNSAxNTVINTQzUTUyOSAxMDggNDk2LjAgNzAuMFE0NjMgMzIgNDE1LjAgMTAuMFEzNjcgLTEyIDMwOCAtMTJaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDE4MS4wKSIgZD0iTTI5MCAtMTJRMjIxIC0xMiAxNjYuNSAyMi4wUTExMiA1NiA4MS4wIDExNi4wUTUwIDE3NiA1MCAyNTFRNTAgMzI4IDgxLjUgMzg3LjVRMTEzIDQ0NyAxNjguNSA0ODEuNVEyMjQgNTE2IDI5MyA1MTZRMzQ3IDUxNiAzODguMCA0OTYuMFE0MjkgNDc2IDQ1NCA0MzlWNzIwSDU4OVYwSDQ2OUw0NTQgNjlRNDM5IDQ4IDQxNi41IDI5LjBRMzk0IDEwIDM2My4wIC0xLjBRMzMyIC0xMiAyOTAgLTEyWk0zMjIgMTA2UTM2MiAxMDYgMzkyLjUgMTI0LjVRNDIzIDE0MyA0NDAuMCAxNzYuMFE0NTcgMjA5IDQ1NyAyNTJRNDU3IDI5NSA0NDAuMCAzMjguMFE0MjMgMzYxIDM5Mi41IDM3OS41UTM2MiAzOTggMzIyIDM5OFEyODQgMzk4IDI1My4wIDM3OS41UTIyMiAzNjEgMjA0LjUgMzI4LjBRMTg3IDI5NSAxODcgMjUzUTE4NyAyMDkgMjA0LjUgMTc2LjBRMjIyIDE0MyAyNTIuNSAxMjQuNVEyODMgMTA2IDMyMiAxMDZaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDgwNy40KSIgZD0iTTY5IDBWNTA0SDIwNFYwWk0xMzcgNTczUTEwMSA1NzMgNzcuNSA1OTQuNVE1NCA2MTYgNTQgNjQ5UTU0IDY4MiA3Ny41IDcwMy41UTEwMSA3MjUgMTM3IDcyNVExNzQgNzI1IDE5Ny41IDcwMy41UTIyMSA2ODIgMjIxIDY0OVEyMjEgNjE2IDE5Ny41IDU5NC41UTE3NCA1NzMgMTM3IDU3M1oiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDUyLjkpIiBkPSJNMzEwIC0xMlEyMzQgLTEyIDE3NS4wIDIyLjBRMTE2IDU2IDgzLjAgMTE1LjBRNTAgMTc0IDUwIDI1MFE1MCAzMjggODMuMCAzODcuNVExMTYgNDQ3IDE3NS4wIDQ4MS41UTIzNCA1MTYgMzEwIDUxNlE0MDcgNTE2IDQ3My4wIDQ2NS4wUTUzOSA0MTQgNTU3IDMyNUg0MTRRNDA1IDM2MCAzNzYuNSAzODAuMFEzNDggNDAwIDMwOSA0MDBRMjc0IDQwMCAyNDYuNSAzODIuNVEyMTkgMzY1IDIwMy41IDMzMS41UTE4OCAyOTggMTg4IDI1MlExODggMjE3IDE5Ny4wIDE4OS41UTIwNiAxNjIgMjIyLjAgMTQyLjVRMjM4IDEyMyAyNjAuNSAxMTMuMFEyODMgMTAzIDMwOSAxMDNRMzM1IDEwMyAzNTYuNSAxMTIuMFEzNzggMTIxIDM5My4wIDEzNy41UTQwOCAxNTQgNDE0IDE3OEg1NTdRNTM5IDkxIDQ3Mi41IDM5LjVRNDA2IC0xMiAzMTAgLTEyWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU2MzEuMykiIGQ9Ik0yMzYgLTEyUTE3MyAtMTIgMTMyLjAgOC41UTkxIDI5IDcxLjUgNjMuNVE1MiA5OCA1MiAxNDBRNTIgMTg2IDc1LjUgMjIxLjBROTkgMjU2IDE0Ni41IDI3Ni4wUTE5NCAyOTYgMjY2IDI5NkgzOTFRMzkxIDMzMyAzODEuMCAzNTcuNVEzNzEgMzgyIDM1MC4wIDM5NC4wUTMyOSA0MDYgMjk0IDQwNlEyNTYgNDA2IDIyOS41IDM4OS41UTIwMyAzNzMgMTk3IDMzOUg2NlE3MSAzOTMgMTAxLjUgNDMyLjVRMTMyIDQ3MiAxODIuNSA0OTQuMFEyMzMgNTE2IDI5NSA1MTZRMzY2IDUxNiA0MTguMCA0OTIuMFE0NzAgNDY4IDQ5OC4wIDQyMy4wUTUyNiAzNzggNTI2IDMxMlYwSDQxMkwzOTcgNzdRMzg2IDU3IDM3MS4wIDQxLjBRMzU2IDI1IDMzNi4wIDEzLjBRMzE2IDEgMjkxLjAgLTUuNVEyNjYgLTEyIDIzNiAtMTJaTTI2OCA5MlEyOTQgOTIgMzE0LjUgMTAxLjVRMzM1IDExMSAzNTAuMCAxMjcuNVEzNjUgMTQ0IDM3My41IDE2NS41UTM4MiAxODcgMzg1IDIxMlYyMTNIMjgyUTI1MSAyMTMgMjMxLjUgMjA1LjVRMjEyIDE5OCAyMDMuMCAxODQuMFExOTQgMTcwIDE5NCAxNTJRMTk0IDEzMiAyMDMuMCAxMTkuMFEyMTIgMTA2IDIyOS4wIDk5LjBRMjQ2IDkyIDI2OCA5MloiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MTg4LjcpIiBkPSJNNjYgMFY3MjBIMjAxVjBaIi8+PC9nPjxnIGZpbGw9IiMwQTI5NDAiIGFyaWEtbGFiZWw9IkV4cHJlc3Npb24gUHJvdG9jb2wiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ1MSA5Nykgc2NhbGUoMC4wMzAwMDAgLTAuMDMwMDAwKSI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCkiIGQ9Ik02OSAwVjcwMEg1MjlWNTkxSDIwNFY0MDhINDk5VjMwM0gyMDRWMTA5SDUyOVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU1NC43KSIgZD0iTTE5IDAgMjAwIDI1MiAxOSA1MDRIMTY1TDI4NiAzMzFMNDA3IDUwNEg1NTJMMzcxIDI1Mkw1NTIgMEg0MDdMMjg2IDE3NEwxNjUgMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDk3LjMpIiBkPSJNNjYgLTIyMFY1MDRIMTg2TDIwMSA0MzRRMjE3IDQ1NiAyMzkuMCA0NzQuNVEyNjEgNDkzIDI5MS41IDUwNC41UTMyMiA1MTYgMzYzIDUxNlE0MzQgNTE2IDQ4OC4wIDQ4MS4wUTU0MiA0NDYgNTczLjUgMzg2LjVRNjA1IDMyNyA2MDUgMjUxUTYwNSAxNzUgNTczLjAgMTE1LjVRNTQxIDU2IDQ4Ny4wIDIyLjBRNDMzIC0xMiAzNjQgLTEyUTMwOCAtMTIgMjY3LjUgOC41UTIyNyAyOSAyMDEgNjVWLTIyMFpNMzMyIDEwNlEzNzIgMTA2IDQwMi41IDEyNC4wUTQzMyAxNDIgNDUwLjAgMTc1LjBRNDY3IDIwOCA0NjcgMjUxUTQ2NyAyOTQgNDUwLjAgMzI3LjVRNDMzIDM2MSA0MDIuNSAzNzkuNVEzNzIgMzk4IDMzMiAzOThRMjkzIDM5OCAyNjIuNSAzNzkuNVEyMzIgMzYxIDIxNC41IDMyOC4wUTE5NyAyOTUgMTk3IDI1MlExOTcgMjA5IDIxNC41IDE3NS41UTIzMiAxNDIgMjYyLjUgMTI0LjBRMjkzIDEwNiAzMzIgMTA2WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3MjQuMCkiIGQ9Ik02NiAwVjUwNEgxODZMMTk5IDQxMVEyMTcgNDQ0IDI0NC41IDQ2Ny4wUTI3MiA0OTAgMzA3LjUgNTAzLjBRMzQzIDUxNiAzODYgNTE2VjM3M0gzNDBRMzEwIDM3MyAyODQuNSAzNjYuMFEyNTkgMzU5IDI0MC4wIDM0My41UTIyMSAzMjggMjExLjAgMzAxLjBRMjAxIDI3NCAyMDEgMjMzVjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjEwNC43KSIgZD0iTTMwOCAtMTJRMjMyIC0xMiAxNzMuNSAyMC41UTExNSA1MyA4Mi41IDExMS41UTUwIDE3MCA1MCAyNDdRNTAgMzI2IDgyLjUgMzg2LjVRMTE1IDQ0NyAxNzMuMCA0ODEuNVEyMzEgNTE2IDMwOCA1MTZRMzgzIDUxNiA0MzkuMCA0ODMuMFE0OTUgNDUwIDUyNi4wIDM5NC4wUTU1NyAzMzggNTU3IDI2N1E1NTcgMjU3IDU1Ny4wIDI0NC41UTU1NyAyMzIgNTU1IDIxOUgxNDZWMzAxSDQyMVE0MTggMzUwIDM4Ni41IDM3OC4wUTM1NSA0MDYgMzA4IDQwNlEyNzQgNDA2IDI0NS4wIDM5MC41UTIxNiAzNzUgMTk5LjUgMzQzLjBRMTgzIDMxMSAxODMgMjYyVjIzM1ExODMgMTkyIDE5OC41IDE2MS41UTIxNCAxMzEgMjQyLjAgMTE0LjVRMjcwIDk4IDMwNyA5OFEzNDQgOTggMzY4LjUgMTE0LjBRMzkzIDEzMCA0MDUgMTU1SDU0M1E1MjkgMTA4IDQ5Ni4wIDcwLjBRNDYzIDMyIDQxNS4wIDEwLjBRMzY3IC0xMiAzMDggLTEyWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI2NzguMykiIGQ9Ik0yNzIgLTEyUTIwMyAtMTIgMTUyLjAgMTAuMFExMDEgMzIgNzIuMCA3MS4wUTQzIDExMCAzOSAxNTlIMTczUTE3OCAxNDAgMTkwLjAgMTI0LjVRMjAyIDEwOSAyMjIuMCAxMDAuMFEyNDIgOTEgMjcwIDkxUTI5NyA5MSAzMTQuMCA5OC41UTMzMSAxMDYgMzM5LjUgMTE5LjBRMzQ4IDEzMiAzNDggMTQ2UTM0OCAxNjcgMzM2LjAgMTc4LjVRMzI0IDE5MCAzMDEuMCAxOTcuMFEyNzggMjA0IDI0NSAyMTFRMjA5IDIxOCAxNzQuNSAyMjguNVExNDAgMjM5IDExMy4wIDI1NS4wUTg2IDI3MSA3MC4wIDI5Ni4wUTU0IDMyMSA1NCAzNThRNTQgNDAzIDc4LjAgNDM4LjVRMTAyIDQ3NCAxNDguMCA0OTUuMFExOTQgNTE2IDI1OSA1MTZRMzUwIDUxNiA0MDMuMCA0NzUuMFE0NTYgNDM0IDQ2NiAzNjJIMzM5UTMzMyAzODUgMzEyLjUgMzk4LjVRMjkyIDQxMiAyNTggNDEyUTIyMiA0MTIgMjAzLjAgMzk5LjBRMTg0IDM4NiAxODQgMzY1UTE4NCAzNTEgMTk2LjUgMzQwLjBRMjA5IDMyOSAyMzIuMCAzMjEuNVEyNTUgMzE0IDI4OCAzMDdRMzQ2IDI5NSAzOTAuMCAyNzkuNVE0MzQgMjY0IDQ1OS4wIDIzNS41UTQ4NCAyMDcgNDg0IDE1M1E0ODQgMTA1IDQ1OC4wIDY3LjVRNDMyIDMwIDM4NC41IDkuMFEzMzcgLTEyIDI3MiAtMTJaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzE4Mi4wKSIgZD0iTTI3MiAtMTJRMjAzIC0xMiAxNTIuMCAxMC4wUTEwMSAzMiA3Mi4wIDcxLjBRNDMgMTEwIDM5IDE1OUgxNzNRMTc4IDE0MCAxOTAuMCAxMjQuNVEyMDIgMTA5IDIyMi4wIDEwMC4wUTI0MiA5MSAyNzAgOTFRMjk3IDkxIDMxNC4wIDk4LjVRMzMxIDEwNiAzMzkuNSAxMTkuMFEzNDggMTMyIDM0OCAxNDZRMzQ4IDE2NyAzMzYuMCAxNzguNVEzMjQgMTkwIDMwMS4wIDE5Ny4wUTI3OCAyMDQgMjQ1IDIxMVEyMDkgMjE4IDE3NC41IDIyOC41UTE0MCAyMzkgMTEzLjAgMjU1LjBRODYgMjcxIDcwLjAgMjk2LjBRNTQgMzIxIDU0IDM1OFE1NCA0MDMgNzguMCA0MzguNVExMDIgNDc0IDE0OC4wIDQ5NS4wUTE5NCA1MTYgMjU5IDUxNlEzNTAgNTE2IDQwMy4wIDQ3NS4wUTQ1NiA0MzQgNDY2IDM2MkgzMzlRMzMzIDM4NSAzMTIuNSAzOTguNVEyOTIgNDEyIDI1OCA0MTJRMjIyIDQxMiAyMDMuMCAzOTkuMFExODQgMzg2IDE4NCAzNjVRMTg0IDM1MSAxOTYuNSAzNDAuMFEyMDkgMzI5IDIzMi4wIDMyMS41UTI1NSAzMTQgMjg4IDMwN1EzNDYgMjk1IDM5MC4wIDI3OS41UTQzNCAyNjQgNDU5LjAgMjM1LjVRNDg0IDIwNyA0ODQgMTUzUTQ4NCAxMDUgNDU4LjAgNjcuNVE0MzIgMzAgMzg0LjUgOS4wUTMzNyAtMTIgMjcyIC0xMloiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNjg1LjcpIiBkPSJNNjkgMFY1MDRIMjA0VjBaTTEzNyA1NzNRMTAxIDU3MyA3Ny41IDU5NC41UTU0IDYxNiA1NCA2NDlRNTQgNjgyIDc3LjUgNzAzLjVRMTAxIDcyNSAxMzcgNzI1UTE3NCA3MjUgMTk3LjUgNzAzLjVRMjIxIDY4MiAyMjEgNjQ5UTIyMSA2MTYgMTk3LjUgNTk0LjVRMTc0IDU3MyAxMzcgNTczWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM5MzEuMykiIGQ9Ik0zMDQgLTEyUTIzMiAtMTIgMTc0LjUgMjEuNVExMTcgNTUgODMuNSAxMTQuNVE1MCAxNzQgNTAgMjUxUTUwIDMzMCA4My41IDM4OS41UTExNyA0NDkgMTc1LjAgNDgyLjVRMjMzIDUxNiAzMDUgNTE2UTM3OCA1MTYgNDM1LjUgNDgyLjVRNDkzIDQ0OSA1MjYuNSAzODkuNVE1NjAgMzMwIDU2MCAyNTJRNTYwIDE3NCA1MjYuNSAxMTQuNVE0OTMgNTUgNDM1LjAgMjEuNVEzNzcgLTEyIDMwNCAtMTJaTTMwNCAxMDVRMzM4IDEwNSAzNjQuNSAxMjEuMFEzOTEgMTM3IDQwNi41IDE3MC4wUTQyMiAyMDMgNDIyIDI1MlE0MjIgMzAxIDQwNi41IDMzMy41UTM5MSAzNjYgMzY0LjUgMzgyLjVRMzM4IDM5OSAzMDUgMzk5UTI3MyAzOTkgMjQ2LjAgMzgyLjVRMjE5IDM2NiAyMDMuNSAzMzMuNVExODggMzAxIDE4OCAyNTJRMTg4IDIwMyAyMDMuNSAxNzAuMFEyMTkgMTM3IDI0NS41IDEyMS4wUTI3MiAxMDUgMzA0IDEwNVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NTEzLjApIiBkPSJNNjYgMFY1MDRIMTg1TDE5NSA0MjJRMjE4IDQ2NCAyNjAuNSA0OTAuMFEzMDMgNTE2IDM2MiA1MTZRNDI1IDUxNiA0NjguMCA0OTAuMFE1MTEgNDY0IDUzMy41IDQxNC4wUTU1NiAzNjQgNTU2IDI5MVYwSDQyMlYyNzhRNDIyIDMzOCAzOTYuNSAzNzAuMFEzNzEgNDAyIDMxOCA0MDJRMjg0IDQwMiAyNTcuNSAzODYuMFEyMzEgMzcwIDIxNi4wIDM0MC41UTIwMSAzMTEgMjAxIDI2OVYwWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUzMDguMykiIGQ9Ik02OSAwVjcwMEgzMzFRNDE2IDcwMCA0NzIuMCA2NzEuMFE1MjggNjQyIDU1NS4wIDU5My4wUTU4MiA1NDQgNTgyIDQ4MVE1ODIgNDIzIDU1Ni4wIDM3NC4wUTUzMCAzMjUgNDc0LjAgMjk0LjVRNDE4IDI2NCAzMzEgMjY0SDIwNFYwWk0yMDQgMzczSDMyM1EzODggMzczIDQxNi41IDQwMi41UTQ0NSA0MzIgNDQ1IDQ4MVE0NDUgNTMzIDQxNi41IDU2MS41UTM4OCA1OTAgMzIzIDU5MEgyMDRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTg5NC4wKSIgZD0iTTY2IDBWNTA0SDE4NkwxOTkgNDExUTIxNyA0NDQgMjQ0LjUgNDY3LjBRMjcyIDQ5MCAzMDcuNSA1MDMuMFEzNDMgNTE2IDM4NiA1MTZWMzczSDM0MFEzMTAgMzczIDI4NC41IDM2Ni4wUTI1OSAzNTkgMjQwLjAgMzQzLjVRMjIxIDMyOCAyMTEuMCAzMDEuMFEyMDEgMjc0IDIwMSAyMzNWMFoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2Mjc0LjcpIiBkPSJNMzA0IC0xMlEyMzIgLTEyIDE3NC41IDIxLjVRMTE3IDU1IDgzLjUgMTE0LjVRNTAgMTc0IDUwIDI1MVE1MCAzMzAgODMuNSAzODkuNVExMTcgNDQ5IDE3NS4wIDQ4Mi41UTIzMyA1MTYgMzA1IDUxNlEzNzggNTE2IDQzNS41IDQ4Mi41UTQ5MyA0NDkgNTI2LjUgMzg5LjVRNTYwIDMzMCA1NjAgMjUyUTU2MCAxNzQgNTI2LjUgMTE0LjVRNDkzIDU1IDQzNS4wIDIxLjVRMzc3IC0xMiAzMDQgLTEyWk0zMDQgMTA1UTMzOCAxMDUgMzY0LjUgMTIxLjBRMzkxIDEzNyA0MDYuNSAxNzAuMFE0MjIgMjAzIDQyMiAyNTJRNDIyIDMwMSA0MDYuNSAzMzMuNVEzOTEgMzY2IDM2NC41IDM4Mi41UTMzOCAzOTkgMzA1IDM5OVEyNzMgMzk5IDI0Ni4wIDM4Mi41UTIxOSAzNjYgMjAzLjUgMzMzLjVRMTg4IDMwMSAxODggMjUyUTE4OCAyMDMgMjAzLjUgMTcwLjBRMjE5IDEzNyAyNDUuNSAxMjEuMFEyNzIgMTA1IDMwNCAxMDVaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjg1Ni4zKSIgZD0iTTI5MyAwUTI0MCAwIDIwMC41IDE2LjVRMTYxIDMzIDEzOS4wIDcxLjVRMTE3IDExMCAxMTcgMTc3VjM5MUgzMVY1MDRIMTE3TDEzMiA2NDFIMjUyVjUwNEgzODVWMzkxSDI1MlYxNzVRMjUyIDE0MSAyNjcuMCAxMjguMFEyODIgMTE1IDMxOCAxMTVIMzg0VjBaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzI2MS4wKSIgZD0iTTMwNCAtMTJRMjMyIC0xMiAxNzQuNSAyMS41UTExNyA1NSA4My41IDExNC41UTUwIDE3NCA1MCAyNTFRNTAgMzMwIDgzLjUgMzg5LjVRMTE3IDQ0OSAxNzUuMCA0ODIuNVEyMzMgNTE2IDMwNSA1MTZRMzc4IDUxNiA0MzUuNSA0ODIuNVE0OTMgNDQ5IDUyNi41IDM4OS41UTU2MCAzMzAgNTYwIDI1MlE1NjAgMTc0IDUyNi41IDExNC41UTQ5MyA1NSA0MzUuMCAyMS41UTM3NyAtMTIgMzA0IC0xMlpNMzA0IDEwNVEzMzggMTA1IDM2NC41IDEyMS4wUTM5MSAxMzcgNDA2LjUgMTcwLjBRNDIyIDIwMyA0MjIgMjUyUTQyMiAzMDEgNDA2LjUgMzMzLjVRMzkxIDM2NiAzNjQuNSAzODIuNVEzMzggMzk5IDMwNSAzOTlRMjczIDM5OSAyNDYuMCAzODIuNVEyMTkgMzY2IDIwMy41IDMzMy41UTE4OCAzMDEgMTg4IDI1MlExODggMjAzIDIwMy41IDE3MC4wUTIxOSAxMzcgMjQ1LjUgMTIxLjBRMjcyIDEwNSAzMDQgMTA1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc4NDIuNykiIGQ9Ik0zMTAgLTEyUTIzNCAtMTIgMTc1LjAgMjIuMFExMTYgNTYgODMuMCAxMTUuMFE1MCAxNzQgNTAgMjUwUTUwIDMyOCA4My4wIDM4Ny41UTExNiA0NDcgMTc1LjAgNDgxLjVRMjM0IDUxNiAzMTAgNTE2UTQwNyA1MTYgNDczLjAgNDY1LjBRNTM5IDQxNCA1NTcgMzI1SDQxNFE0MDUgMzYwIDM3Ni41IDM4MC4wUTM0OCA0MDAgMzA5IDQwMFEyNzQgNDAwIDI0Ni41IDM4Mi41UTIxOSAzNjUgMjAzLjUgMzMxLjVRMTg4IDI5OCAxODggMjUyUTE4OCAyMTcgMTk3LjAgMTg5LjVRMjA2IDE2MiAyMjIuMCAxNDIuNVEyMzggMTIzIDI2MC41IDExMy4wUTI4MyAxMDMgMzA5IDEwM1EzMzUgMTAzIDM1Ni41IDExMi4wUTM3OCAxMjEgMzkzLjAgMTM3LjVRNDA4IDE1NCA0MTQgMTc4SDU1N1E1MzkgOTEgNDcyLjUgMzkuNVE0MDYgLTEyIDMxMCAtMTJaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQyMS4zKSIgZD0iTTMwNCAtMTJRMjMyIC0xMiAxNzQuNSAyMS41UTExNyA1NSA4My41IDExNC41UTUwIDE3NCA1MCAyNTFRNTAgMzMwIDgzLjUgMzg5LjVRMTE3IDQ0OSAxNzUuMCA0ODIuNVEyMzMgNTE2IDMwNSA1MTZRMzc4IDUxNiA0MzUuNSA0ODIuNVE0OTMgNDQ5IDUyNi41IDM4OS41UTU2MCAzMzAgNTYwIDI1MlE1NjAgMTc0IDUyNi41IDExNC41UTQ5MyA1NSA0MzUuMCAyMS41UTM3NyAtMTIgMzA0IC0xMlpNMzA0IDEwNVEzMzggMTA1IDM2NC41IDEyMS4wUTM5MSAxMzcgNDA2LjUgMTcwLjBRNDIyIDIwMyA0MjIgMjUyUTQyMiAzMDEgNDA2LjUgMzMzLjVRMzkxIDM2NiAzNjQuNSAzODIuNVEzMzggMzk5IDMwNSAzOTlRMjczIDM5OSAyNDYuMCAzODIuNVEyMTkgMzY2IDIwMy41IDMzMy41UTE4OCAzMDEgMTg4IDI1MlExODggMjAzIDIwMy41IDE3MC4wUTIxOSAxMzcgMjQ1LjUgMTIxLjBRMjcyIDEwNSAzMDQgMTA1WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkwMDMuMCkiIGQ9Ik02NiAwVjcyMEgyMDFWMFoiLz48L2c+PC9nPjwvc3ZnPgo=" alt="OMEP · Open Medical Expression Protocol"><span>OMEP Dictionary &nbsp; / &nbsp; Developer preview</span></div></header>
+<main>
+<div class="hero">
+<div class="row"><h1>English medical dictionary</h1><span class="mode" id="edition">Loading English plugin</span></div>
+<p id="instructions">Find a term, then see how changing one qualifier affects its meaning.</p>
+<form id="finder"><input type="search" id="query" aria-label="Medical term or source ID" placeholder="Search a term, alias or definition" maxlength="240" autocomplete="off"><select id="mode" aria-label="Search mode" hidden><option value="prefix">Name starts with</option><option value="exact">Exact name</option><option value="symbol">Gene symbol</option><option value="definition">Definition words</option><option value="context">Review context</option><option value="chemical_text">Chemical wording</option><option value="id">Source ID</option></select><button>Search</button></form>
+<div class="chips" id="quick"><span>Try</span></div>
+</div>
+<div class="grid">
+<section aria-label="Search results"><div class="row"><span id="count" aria-live="polite"></span><div id="pages"></div></div><div id="hits"></div></section>
+<article id="detail" aria-live="polite"></article>
+</div>
+<footer><p>For terminology review. A match cannot confirm a diagnosis, treatment or translation. Use sample terms and keep patient details out of searches.</p>
+Designed by Carl B. Brock, <a href="https://www.BrockStarMedia.com/">BrockStar Media Corp.</a> (2026) &nbsp; · &nbsp; <a href="https://github.com/BrockStar3540">GitHub</a> &nbsp; · &nbsp; <a href="https://medcodeboss.com/">Med Code Boss</a> &nbsp; · &nbsp; <a href="https://medcodeboss.com/">Rdactor</a> &nbsp; · &nbsp; <a href="https://pdactor.com/">Pdactor</a></footer>
+</main>
+<script type="module">
+// OMEP Dictionary | Carl B. Brock, BrockStar Media Corp.
+export const PIN =
+  "852bd5ca7e32d57d0f41b3f51d25cb7ec06794ab02c5c54fdadce36ddf1df3cb";
+export function createTranslator(index, packs) {
+  const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  const isObject = (o) =>
+    o !== null && typeof o === "object" && !Array.isArray(o);
+  const exact = (o, cols) =>
+    isObject(o) &&
+    Object.keys(o).length === cols.length &&
+    cols.every((c) => has(o, c));
+  const norm = (s) => s.normalize("NFC").trim().replace(/\s+/gu, " ");
+  const copy = (x) => JSON.parse(JSON.stringify(x));
+  const en = packs.en,
+    languages = Object.freeze(Object.keys(index.sha256));
+  const lookups = new Map();
+  const flags = { reviewRequired: true, allowAutomaticUse: false };
+  const hold = (reason) => ({
+    status: "hold",
+    reason,
+    ...flags,
+    text: null,
+    lines: [],
+    boxes: null,
+  });
+  function prefix(l, q) {
+    return q === null
+      ? ""
+      : packs[l].qualifiers[q].label + (["zh", "ja"].includes(l) ? "：" : ": ");
+  }
+  const display = (l, k, q) => prefix(l, q) + packs[l].terms[k].label;
+  function lookup(l) {
+    if (!languages.includes(l)) throw Error("Unknown language");
+    if (lookups.has(l)) return lookups.get(l);
+    const p = packs[l],
+      map = new Map();
+    if (
+      p.language !== l ||
+      p.profile !== index.profile ||
+      p.masterVersion !== index.version ||
+      p.role !== (l === "en" ? "master" : "overlay") ||
+      p.review !== "unreviewed" ||
+      (l !== "en" && p.masterSha256 !== index.sha256.en)
+    )
+      throw Error("Master mismatch");
+    for (const group of ["terms", "qualifiers"]) {
+      if (!exact(p[group], Object.keys(en[group])))
+        throw Error("Incomplete pack");
+      for (const [key, t] of Object.entries(p[group])) {
+        if (
+          t.english !== en[group][key].label ||
+          t.definition !== en[group][key].definition
+        )
+          throw Error("Reference mismatch");
+      }
+    }
+    for (const [k, v] of Object.entries(en.terms)) {
+      for (const q of [null, ...v.allowed]) {
+        for (const word of [p.terms[k].label, ...p.terms[k].aliases]) {
+          const name = norm(prefix(l, q) + word),
+            old = map.get(name);
+          if (!name || (old && (old[0] !== k || old[1] !== q)))
+            throw Error("Ambiguous expression");
+          map.set(name, [k, q]);
+        }
+      }
+    }
+    lookups.set(l, map);
+    return map;
+  }
+  function catalog(language = "en") {
+    lookup(language);
+    return copy(packs[language]);
+  }
+  function about(language = "en") {
+    lookup(language);
+    const p = packs[language];
+    return {
+      ...p.about,
+      language,
+      role: p.role,
+      version: p.version,
+      masterVersion: p.masterVersion,
+      review: p.review,
+    };
+  }
+  function translate(request, target = null, source = "en") {
+    if (typeof request === "string")
+      request = { source, target, items: [{ id: "1", text: request }] };
+    else if (target !== null || source !== "en") return hold("invalid_request");
+    if (!exact(request, ["source", "target", "items"]))
+      return hold("invalid_request");
+    const { source: src, target: dst, items } = request;
+    if (!languages.includes(src) || !languages.includes(dst))
+      return hold("unsupported_language");
+    if (!Array.isArray(items) || items.length < 1 || items.length > 64)
+      return hold("invalid_items");
+    const table = lookup(src);
+    lookup(dst);
+    lookup("en");
+    const boxes = Object.fromEntries(
+      Array.from({ length: 10 }, (_, i) => ["T" + (i + 1), []]),
+    );
+    const lines = [],
+      seen = new Set();
+    function emit(tag, owner, field, values) {
+      const ref = tag + "." + (boxes[tag].length + 1);
+      boxes[tag].push({ ref, owner, field, ...values });
+      boxes.T10.push({
+        claim: ref,
+        owner,
+        field,
+        method: "controlled_lookup",
+        verification: "unreviewed",
+        source: src,
+        target: dst,
+        sourceRelease: packs[src].version,
+        targetRelease: packs[dst].version,
+        masterRelease: en.version,
+        masterSha256: index.sha256.en,
+      });
+      return ref;
+    }
+    for (const x of items) {
+      if (
+        !isObject(x) ||
+        typeof x.id !== "string" ||
+        !/^[a-zA-Z0-9_-]{1,48}$/u.test(x.id) ||
+        seen.has(x.id)
+      )
+        return hold("invalid_owner");
+      seen.add(x.id);
+      let match;
+      if (
+        exact(x, ["id", "text"]) &&
+        typeof x.text === "string" &&
+        [...x.text].length <= 512 &&
+        !/[\n\r]/.test(x.text)
+      )
+        match = table.get(norm(x.text));
+      else if (
+        exact(x, ["id", "concept"]) ||
+        exact(x, ["id", "concept", "qualifier"])
+      ) {
+        const q = has(x, "qualifier") ? x.qualifier : null;
+        if (
+          typeof x.concept === "string" &&
+          has(en.terms, x.concept) &&
+          (q === null || en.terms[x.concept].allowed.includes(q))
+        )
+          match = [x.concept, q];
+      }
+      if (!match) return hold("unsupported_expression");
+      const [k, q] = match,
+        control = en.terms[k],
+        field = has(x, "text") ? "text" : "concept";
+      const ref = emit(control.category, x.id, field, { concept: k });
+      if (q !== null)
+        emit("T9", x.id, field === "text" ? "text" : "qualifier", {
+          subjectRef: ref,
+          predicate: "qualified_by",
+          value: q,
+        });
+      lines.push({
+        id: x.id,
+        concept: k,
+        qualifier: q,
+        sourceText: field === "text" ? x.text : display(src, k, q),
+        translation: display(dst, k, q),
+        englishControl: {
+          text: display("en", k, q),
+          definition: control.definition,
+          qualification: q ? en.qualifiers[q].definition : null,
+        },
+      });
+    }
+    return {
+      profile: index.profile,
+      version: index.version,
+      source: src,
+      target: dst,
+      status: "needs_review",
+      ...flags,
+      text: lines.map((x) => x.translation).join("\n"),
+      lines,
+      boxes,
+    };
+  }
+  function verify(request, proposed) {
+    const a = translate(request);
+    if (a.status === "hold") return a;
+    if (
+      !Array.isArray(proposed) ||
+      proposed.some((x) => !exact(x, ["id", "text"]))
+    )
+      return hold("invalid_candidate");
+    const b = translate({ source: a.target, target: "en", items: proposed });
+    if (b.status === "hold") return b;
+    const m = new Map(b.lines.map((x) => [x.id, x]));
+    if (
+      m.size !== a.lines.length ||
+      a.lines.some(
+        (x) =>
+          m.get(x.id)?.concept !== x.concept ||
+          m.get(x.id)?.qualifier !== x.qualifier,
+      )
+    )
+      return hold("meaning_or_owner_changed");
+    return { status: "matched_for_review", ...flags };
+  }
+  const links = {
+    located_at: "T3/T1",
+    uses_device: "T4/T6",
+    care_setting: "T4/T7",
+    involves_substance: "T4/T5",
+    observed_in: "T3/T8",
+  };
+  const token = (t) => typeof t === "string" && /^[a-zA-Z0-9_-]{1,48}$/.test(t);
+  function express(record) {
+    if (!exact(record, ["origin", "items", "links"]))
+      return hold("invalid_record");
+    const { origin, items } = record;
+    if (
+      !exact(origin, ["source", "release", "id"]) ||
+      !Object.values(origin).every(token)
+    )
+      return hold("invalid_origin");
+    if (
+      !Array.isArray(items) ||
+      items.length < 1 ||
+      items.length > 64 ||
+      !Array.isArray(record.links) ||
+      record.links.length > 128
+    )
+      return hold("invalid_record");
+    const boxes = Object.fromEntries(
+      Array.from({ length: 10 }, (_, i) => ["T" + (i + 1), []]),
+    );
+    const refs = new Map(),
+      seen = new Set();
+    function emit(tag, owner, field, values) {
+      const ref = tag + "." + (boxes[tag].length + 1);
+      boxes[tag].push({ ref, owner, field, ...values });
+      boxes.T10.push({
+        claim: ref,
+        owner,
+        field,
+        origin: { ...origin },
+        method: "declared",
+        verification: "unreviewed",
+        masterRelease: en.version,
+        masterSha256: index.sha256.en,
+      });
+      return ref;
+    }
+    for (const [n, item] of items.entries()) {
+      if (!isObject(item) || has(item, "text")) return hold("invalid_item");
+      const { id, concept } = item;
+      if (!token(id) || refs.has(id)) return hold("invalid_owner");
+      const q = has(item, "qualifier") ? item.qualifier : null;
+      if (
+        !(
+          exact(item, ["id", "concept"]) ||
+          exact(item, ["id", "concept", "qualifier"])
+        ) ||
+        typeof concept !== "string" ||
+        !has(en.terms, concept) ||
+        (q !== null && !en.terms[concept].allowed.includes(q))
+      )
+        return hold("unsupported_expression");
+      const ref = emit(
+        en.terms[concept].category,
+        id,
+        "/items/" + n + "/concept",
+        { concept },
+      );
+      refs.set(id, ref);
+      if (q !== null)
+        emit("T9", id, "/items/" + n + "/qualifier", {
+          subjectRef: ref,
+          predicate: "qualified_by",
+          value: q,
+        });
+    }
+    for (const [n, l] of record.links.entries()) {
+      if (
+        !exact(l, ["subject", "predicate", "target"]) ||
+        !Object.values(l).every(token)
+      )
+        return hold("invalid_link");
+      const { subject: a, predicate: r, target: b } = l;
+      const key = [a, r, b].join("/"),
+        s = refs.get(a),
+        t = refs.get(b);
+      if (
+        !s ||
+        !t ||
+        !has(links, r) ||
+        links[r] !== s.split(".")[0] + "/" + t.split(".")[0] ||
+        seen.has(key)
+      )
+        return hold("invalid_link");
+      seen.add(key);
+      emit("T9", a, "/links/" + n, {
+        subjectRef: s,
+        predicate: r,
+        targetRef: t,
+      });
+    }
+    return {
+      profile: index.profile,
+      kind: "expression",
+      record: copy(record),
+      boxes,
+      status: "needs_review",
+      ...flags,
+    };
+  }
+  function equal(a, b) {
+    if (a === b) return true;
+    if (Array.isArray(a))
+      return (
+        Array.isArray(b) &&
+        a.length === b.length &&
+        a.every((x, i) => equal(x, b[i]))
+      );
+    if (!isObject(a) || !exact(b, Object.keys(a))) return false;
+    return Object.keys(a).every((k) => equal(a[k], b[k]));
+  }
+  function consistent(p) {
+    if (!isObject(p) || p.kind !== "expression") return false;
+    const original = express(p.record);
+    return original.status !== "hold" && equal(original, p);
+  }
+  function checkExpression(trusted, candidate) {
+    if (!consistent(trusted) || !consistent(candidate))
+      return hold("invalid_packet");
+    if (!equal(trusted, candidate)) return hold("expression_changed");
+    return { status: "matched_for_review", ...flags };
+  }
+  function render(packet, language) {
+    if (!consistent(packet)) return hold("invalid_packet");
+    const r = translate({
+      source: "en",
+      target: language,
+      items: packet.record.items,
+    });
+    if (r.status === "hold") return r;
+    return {
+      status: "needs_review",
+      ...flags,
+      language,
+      expression: copy(packet),
+      lines: r.lines,
+      labelEvidence: r.boxes.T10,
+    };
+  }
+  return Object.freeze({
+    express,
+    render,
+    checkExpression,
+    catalog,
+    about,
+    translate,
+    verify,
+    languages,
+  });
+}
+
+const runtime=createTranslator({"version":"0.1.0","master":"en","profile":"omep/ten-1","about":{"project":"OMEP Dictionary","plugin":"OMEP English Plugin","architecture":"The Open Medical Expression Protocol (OMEP)","credit":"Designed by Carl B. Brock, BrockStar Media Corp (2026).","website":"https://www.BrockStarMedia.com","github":"https://github.com/BrockStar3540","message":"Visit us for updates or more medical software solutions."},"sha256":{"en":"92213b131459d3cc6e21615c4281109b1264ba055fe2ddec37935327902b8b35"}},{en:{"profile":"omep/ten-1","language":"en","name":"English","role":"master","version":"0.1.0","masterVersion":"0.1.0","about":{"project":"OMEP Dictionary","plugin":"OMEP English Plugin","architecture":"The Open Medical Expression Protocol (OMEP)","credit":"Designed by Carl B. Brock, BrockStar Media Corp (2026).","website":"https://www.BrockStarMedia.com","github":"https://github.com/BrockStar3540","message":"Visit us for updates or more medical software solutions."},"review":"unreviewed","categories":{"T1":"Anatomy","T2":"Pathology","T3":"Observation","T4":"Intervention","T5":"Substance","T6":"Technology","T7":"Context","T8":"Biological entity","T9":"Logic and relationships","T10":"Evidence and provenance"},"terms":{"knee":{"label":"knee","aliases":[],"english":"knee","definition":"The joint between the thigh and lower leg.","category":"T1","allowed":["left","right","unilateral","bilateral"]},"elbow":{"label":"elbow","aliases":[],"english":"elbow","definition":"The joint between the upper arm and forearm.","category":"T1","allowed":["left","right","unilateral","bilateral"]},"heart":{"label":"heart","aliases":[],"english":"heart","definition":"The organ that pumps blood.","category":"T1","allowed":[]},"kidney":{"label":"kidney","aliases":[],"english":"kidney","definition":"An organ that filters blood and produces urine.","category":"T1","allowed":["left","right","unilateral","bilateral"]},"asthma":{"label":"asthma","aliases":[],"english":"asthma","definition":"An airway condition in which breathing can become difficult.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"pneumonia":{"label":"pneumonia","aliases":[],"english":"pneumonia","definition":"An infection affecting the lungs.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"migraine":{"label":"migraine","aliases":[],"english":"migraine","definition":"A neurological disorder that can cause recurrent attacks of headache.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"appendicitis":{"label":"appendicitis","aliases":[],"english":"appendicitis","definition":"Inflammation of the appendix.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"tuberculosis":{"label":"tuberculosis","aliases":[],"english":"tuberculosis","definition":"An infectious disease also known as TB.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"influenza":{"label":"influenza","aliases":[],"english":"influenza","definition":"The viral illness commonly called flu.","category":"T2","allowed":["suspected","confirmed","ruled_out","not_known","no_recall","not_recorded"]},"cough":{"label":"cough","aliases":[],"english":"cough","definition":"A cough as a reported or observed symptom.","category":"T3","allowed":["reported","denied"]},"headache":{"label":"headache","aliases":["pain in the head"],"english":"headache","definition":"Pain in the head.","category":"T3","allowed":["reported","denied"]},"pain":{"label":"pain","aliases":[],"english":"pain","definition":"Pain as a symptom, without a specified location.","category":"T3","allowed":["reported","denied"]},"electrocardiography":{"label":"electrocardiography","aliases":[],"english":"electrocardiography","definition":"Recording the electrical activity of the heart.","category":"T4","allowed":["planned","performed"]},"blood_transfusion":{"label":"blood transfusion","aliases":[],"english":"blood transfusion","definition":"Giving blood or blood components to a person.","category":"T4","allowed":["planned","performed"]},"ibuprofen":{"label":"ibuprofen","aliases":[],"english":"ibuprofen","definition":"The substance ibuprofen, with no dose or formulation specified.","category":"T5","allowed":["prescribed","administered","not_known","no_recall","not_recorded"]},"amoxicillin":{"label":"amoxicillin","aliases":[],"english":"amoxicillin","definition":"The substance amoxicillin, with no dose or formulation specified.","category":"T5","allowed":["prescribed","administered","not_known","no_recall","not_recorded"]},"metformin":{"label":"metformin","aliases":[],"english":"metformin","definition":"The substance metformin, with no dose or formulation specified.","category":"T5","allowed":["prescribed","administered","not_known","no_recall","not_recorded"]},"insulin":{"label":"insulin","aliases":[],"english":"insulin","definition":"Insulin, with no particular preparation specified.","category":"T5","allowed":["prescribed","administered","not_known","no_recall","not_recorded"]},"wheelchair":{"label":"wheelchair","aliases":[],"english":"wheelchair","definition":"A wheeled chair used for mobility.","category":"T6","allowed":["requested","delivered"]},"infusion_pump":{"label":"infusion pump","aliases":[],"english":"infusion pump","definition":"A device that delivers fluid at a controlled rate.","category":"T6","allowed":["requested","delivered"]},"syringe":{"label":"syringe","aliases":[],"english":"syringe","definition":"A device used to draw in or expel fluid.","category":"T6","allowed":["requested","delivered"]},"home_care":{"label":"home care","aliases":[],"english":"home care","definition":"Care in a home setting.","category":"T7","allowed":["previous","current"]},"outpatient_care":{"label":"outpatient care","aliases":[],"english":"outpatient care","definition":"Care in an outpatient setting.","category":"T7","allowed":["previous","current"]},"erythrocyte":{"label":"erythrocyte","aliases":["red blood cell"],"english":"erythrocyte","definition":"A red blood cell.","category":"T8","allowed":[]},"neuron":{"label":"neuron","aliases":["nerve cell"],"english":"neuron","definition":"A nerve cell.","category":"T8","allowed":[]},"t_cell":{"label":"T cell","aliases":[],"english":"T cell","definition":"A T lymphocyte.","category":"T8","allowed":[]},"e_coli":{"label":"Escherichia coli","aliases":[],"english":"Escherichia coli","definition":"The organism Escherichia coli, without a specified strain.","category":"T8","allowed":["detected","undetected"]},"s_aureus":{"label":"Staphylococcus aureus","aliases":[],"english":"Staphylococcus aureus","definition":"The organism Staphylococcus aureus, without a specified strain.","category":"T8","allowed":["detected","undetected"]}},"qualifiers":{"left":{"label":"left","english":"left","definition":"Left side only."},"right":{"label":"right","english":"right","definition":"Right side only."},"unilateral":{"label":"unilateral","english":"unilateral","definition":"One side, unspecified."},"bilateral":{"label":"bilateral","english":"bilateral","definition":"Both sides."},"suspected":{"label":"suspected","english":"suspected","definition":"Suspected, without confirmation."},"confirmed":{"label":"confirmed","english":"confirmed","definition":"Recorded as confirmed."},"ruled_out":{"label":"ruled out","english":"ruled out","definition":"Recorded as ruled out."},"reported":{"label":"reported","english":"reported","definition":"The symptom is reported."},"denied":{"label":"denied","english":"denied","definition":"The symptom is denied."},"planned":{"label":"planned","english":"planned","definition":"Planned. Completion is unspecified."},"performed":{"label":"performed","english":"performed","definition":"Recorded as performed."},"prescribed":{"label":"prescribed","english":"prescribed","definition":"Prescribed. Administration is unspecified."},"administered":{"label":"administered","english":"administered","definition":"Recorded as given."},"requested":{"label":"requested","english":"requested","definition":"Requested. Delivery is unspecified."},"delivered":{"label":"delivered","english":"delivered","definition":"Recorded as delivered."},"previous":{"label":"previous care","english":"previous care","definition":"Earlier care setting."},"current":{"label":"current care","english":"current care","definition":"Current care setting."},"detected":{"label":"culture positive for","english":"culture positive for","definition":"Detected in a culture."},"undetected":{"label":"culture negative for","english":"culture negative for","definition":"Not detected in a culture."},"not_known":{"label":"patient does not know","english":"patient does not know","definition":"The patient does not know."},"no_recall":{"label":"patient cannot recall","english":"patient cannot recall","definition":"The patient cannot remember."},"not_recorded":{"label":"not recorded","english":"not recorded","definition":"No entry was recorded."}}}}), en=runtime.catalog("en");
+const $=id=>document.getElementById(id),detail=$("detail"),input=$("query"),mode=$("mode");
+const mainReader=location.pathname==="/dictionary" && location.hostname==="127.0.0.1" && location.protocol==="http:";
+const all=Object.entries(en.terms).sort((a,b)=>a[1].label.localeCompare(b[1].label,"en"));
+const tag=k=>en.categories[k]?k+" · "+en.categories[k]:"Category pending";
+function add(el,type,text,cls){const x=document.createElement(type);if(text!=null)x.textContent=text;if(cls)x.className=cls;el.append(x);return x}
+function button(el,name,fn,cls){let b=add(el,"button",name,cls);b.type="button";b.onclick=fn;return b}
+function group(name){const el=add(detail,"div",null,"group");add(el,"div",name,"eyebrow");return el}
+function jsonPanel(result){const d=add(detail,"details");add(d,"summary","Inspect plugin output · JSON");add(d,"pre",JSON.stringify(result,null,2))}
+function msg(head,desc){detail.replaceChildren();add(detail,"h2",head);add(detail,"p",desc,"hint")}
+function selectHit(hit){for(const btn of $("hits").children)btn.setAttribute("aria-pressed",String(btn===hit))}
+function localTerm(key,qual=""){
+ const active=document.activeElement?.matches("#detail select");
+ const item=en.terms[key];detail.replaceChildren();
+ add(detail,"span",tag(item.category),"eyebrow");add(detail,"h2",item.label);
+ add(detail,"p",item.definition,"lead");if(item.aliases.length)add(detail,"p","Also indexed as "+item.aliases.join(", "),"hint");
+ const g=group("T9 · Logic and relationships");
+ if(item.allowed.length){
+   const sel=add(g,"select");sel.setAttribute("aria-label","Qualification");
+   sel.add(new Option("Unqualified",""));
+   for(const q of item.allowed)sel.add(new Option(en.qualifiers[q].label,q));
+   sel.value=qual;if(active)sel.focus({preventScroll:true});sel.onchange=()=>localTerm(key,sel.value);
+ }else add(g,"p","This practice entry has no qualification choices.");
+ const owner={id:"term1",concept:key};if(qual)owner.qualifier=qual;
+ const packet=runtime.translate({source:"en",target:"en",items:[owner]});
+ const box=add(g,"div",null,"callout");add(box,"strong",packet.text);
+ add(box,"p",qual?en.qualifiers[qual].definition:"The expression carries no added qualifier.");
+ add(box,"div","English control · "+item.definition,"hint");
+ const src=group("T10 · Evidence and provenance");add(src,"p","OMEP English practice pack "+en.version+" · demo:"+key,"hint");
+ add(src,"p","Unreviewed example. This offline edition contains "+all.length+" teaching entries.","hint");jsonPanel(packet)
+}
+const fold=s=>s.normalize("NFKD").replace(/\p{Mark}/gu,"").toLowerCase().replace(/[^\p{Letter}\p{Number}]+/gu," ").trim();
+function demo(){
+ const q=fold(input.value);
+ const matches=all.map(([k,v])=>{
+ const names=[v.label,...v.aliases,k].map(fold);
+ const corpus=[...names,fold(v.definition),fold(tag(v.category))].join(" ");
+ const score=names.includes(q)?0:names.some(n=>n.startsWith(q))?1:corpus.includes(q)?2:q.split(" ").every(w=>corpus.includes(w))?3:9;
+ return {k,v,score}
+ }).filter(x=>x.score<9).sort((a,b)=>a.score-b.score);
+ $("count").textContent=matches.length+" "+(matches.length===1?"entry":"entries");
+ $("hits").replaceChildren();$("hits").scrollTop=0;
+ if(!matches.length){msg("No practice match","Try asthma, pain in the head or T5. A missing example says nothing about the full dictionary.");return}
+ for(const {k,v} of matches){const b=button($("hits"),v.label,()=>{selectHit(b);localTerm(k)},"hit");add(b,"small",tag(v.category))}
+ $("hits").firstChild.click()
+}
+async function ask(obj){
+ const response=await fetch("/request",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(obj)});
+ if(!response.ok)throw Error();return response.json()
+}
+let ticket=0;
+async function showID(id){
+ const current=++ticket;
+ try{
+ const r=await ask({op:"entry",ref:id,language:"en"});
+ if(ticket!==current)return;
+ if(!r.englishControl){msg("Entry unavailable","Check the source ID and data edition.");return}
+ detail.replaceChildren();add(detail,"div",tag(r.categoryHint)+"  /  "+id,"eyebrow");
+ const w=r.definitionReview;
+ add(detail,"h2",w?.displayTitle||r.englishControl.text);add(detail,"p",w?.displayDefinition||r.englishControl.definition||"The source has no written definition.","lead");
+ if(r.status==="hold")add(detail,"p","Hold · "+r.reason.replaceAll("_"," "),"warn");
+ if(w){
+  const panel=add(detail,"div",null,"callout");
+  add(panel,"strong",w.wordingStatus==="needs_review"?"Wording review only":"Wording on hold");
+  if(w.classTrace){
+   add(panel,"p",w.classTrace.nodes.length>1?"The wording matches a broader class through "+(w.classTrace.nodes.length===2?"two":"three")+" recorded links.":"The wording matches a directly linked class.");
+   add(panel,"p",[id,...w.classTrace.nodes.map(n=>n.label+" ("+n.id+")")].join(" → "));
+   if(w.classAlias) add(panel,"p","Publisher’s exact class synonym · "+w.classAlias.text);
+   if(w.registryCheck){
+    const x=w.registryCheck;
+    add(panel,"p",x.route==="alternate"?"The original structure string could not be read. A second notation from the same source matched a registry record. The original warning stays visible.":"The class uses "+x.locant.phrase+" to describe position or ring size. A structure check supports this use.");
+    add(panel,"p",x.citations.map(c=>c.id+" · "+c.release).join(" / ")+" · Private wording review only. Stereochemistry remains on hold.");
+   }
+   if(w.independentRecord) add(panel,"p","Mixture wording only · "+w.independentRecord.id+" also describes a racemic mixture. Both structures stay on hold.");
+   add(panel,"p","Review evidence · "+w.classTrace.basis.map(x=>x.replaceAll("_"," ")).join(" · "),"hint");
+  }else if(w.wordingStatus==="needs_review")add(panel,"p","The opening matches the recorded class "+w.openingParents[0]+". Verify the full source text before reuse.");
+  if(w.reasons.length)add(panel,"p",w.reasons.map(x=>x.replaceAll("_"," ")).join(" · "));
+  add(panel,"p","Structure on hold · "+w.structureFlags.map(x=>x.replaceAll("_"," ")).join(" · "));
+  add(panel,"p","Source notation is available in the original English control below.","hint");
+ }
+ const card=r.englishSupport;
+ if(r.draftControl){
+  const note=add(detail,"div",null,"callout");
+  add(note,"strong","Provisional dictionary draft · "+tag(r.draftControl.category));
+  if(card.definitionSource)add(note,"p",r.draftControl.englishControl.definition+" ("+card.definitionSource+")")
+ }
+ if(card?.explanation)add(detail,"p",card.explanation);
+ if(card?.facts?.length||r.englishSummary?.facts?.length){
+ const facts=group("Source fields");for(const [k,v] of card?.facts||r.englishSummary.facts.map(x=>[x.field,x.value])){
+ const row=add(facts,"p");add(row,"strong",k+" · ");add(row,"span",v)}
+ }
+ if(card?.broaderTerm){const bt=card.broaderTerm;const g=group("Broader term · separate definition");add(g,"strong",bt.text);add(g,"p",bt.definition)}
+ const links=r.outgoing?.links||[];
+ if(links.length){const g=group("T9 · Relationships");for(const l of links.slice(0,6))add(g,"p",l.predicate.replaceAll("_"," ")+" → "+l.english+" ("+l.target+")")}
+ const src=group("T10 · Evidence and provenance");add(src,"p",[r.evidence.publisher.authority,r.evidence.edition].filter(Boolean).join(" · "),"hint");
+ add(src,"p","Review required. Original controls are preserved.","hint");jsonPanel(r)
+ }catch{if(current===ticket)msg("Reader unavailable","Keep the English reader running and try again.")}
+}
+async function lookup(offset=0){
+ if(!mainReader){demo();return}
+ const q=input.value.trim(),current=++ticket;
+ $("hits").replaceChildren();$("pages").replaceChildren();$("count").textContent="Search";
+ if(!q){msg("Enter a term","Choose a sample or search the English edition.");return}
+ if(mode.value==="id"){$("count").textContent="Source ID";add($("hits"),"div",q,"hit");return showID(q)}
+ msg("Searching…","Reading the local English index.");
+ try{
+ let r=await ask({op:"find",term:q,mode:mode.value,limit:20,offset});
+ if(current!==ticket)return;
+ if(!r.matches?.length){msg("No matches","Try a different search mode or a shorter phrase.");return}
+ $("count").textContent="Results "+(offset+1)+"–"+(offset+r.matches.length);
+ if(offset)button($("pages"),"Previous",()=>lookup(offset-20));
+ if(r.more)button($("pages"),"Next",()=>lookup(offset+20));
+ for(const x of r.matches){
+  const b=button($("hits"),x.english,()=>{selectHit(b);showID(x.id)},"hit");
+  add(b,"small",x.id+" · "+tag(x.categoryHint))
+ }
+ $("hits").scrollTop=0;
+ if(r.matches.length===1&&!r.more&&!offset&&r.status!=="hold")$("hits").firstChild.click();
+ else msg("Select the intended record","Several sources can use the same words. Select a record to check its meaning and evidence.")
+ }catch{if(ticket===current)msg("Search unavailable","Check that the local reader is running.")}
+}
+function sample(label,query,method){button($("quick"),label,()=>{input.value=query;mode.value=method||"prefix";lookup()})}
+$("finder").onsubmit=e=>{e.preventDefault();lookup()};
+if(mainReader){
+ try{
+ const m=await ask({op:"metadata"});
+ if(!m.chemicalReview){mode.querySelector('option[value="chemical_text"]').remove()}
+ if(!m.supportVersion){mode.querySelector('option[value="context"]').remove()}
+ $("edition").textContent="Local English edition · "+(m.supportVersion||m.edition);
+ $("instructions").textContent=m.count.toLocaleString("en-US")+" scientific records · "+m.references.toLocaleString("en-US")+" separate references. Select a result to check its source.";
+ mode.hidden=false;input.placeholder="Search the installed dictionary";
+ sample("Cast","cast","exact");sample("BRCA1","BRCA1","symbol");sample("DNA repair","GO:0006281","id");if(m.chemicalReview)sample("Wax ester","wax ester","chemical_text");if(m.supportVersion)sample("Ring finger proteins","ring finger proteins","context");
+ add($("quick"),"a","Full reader","").href="/";$("quick").lastChild.style.color="#96f4dc";
+ input.value="cast";mode.value="exact";lookup();
+ }catch{msg("Could not open the local reader","Check that the English edition is installed.")}
+}else{
+ document.querySelector("h1").textContent="English practice dictionary";
+ document.title="English practice dictionary | OMEP";
+ $("instructions").textContent="Try a term and change its qualifier. For all 574,120 IDs, open Open-Dictionary.command in the full OMEP download.";
+ $("edition").textContent=all.length+" practice entries · Offline";
+ for(const word of ["asthma","headache","insulin","neuron"])sample(word,word);
+ sample("All entries","");
+ input.oninput=demo;demo()
+}
+</script>
+</body></html>
